@@ -1,0 +1,21 @@
+A long-standing intuition holds that every invention is a novel recombination of elements
+that already exist, and that what has been missing is a smarter way to combine them. We test
+this claim directly on a ground-truth literature-based-discovery testbed (\scimon, 160 real
+\emph{problem $\to$ invented building block} instances), representing existing knowledge as
+40{,}000 retrievable atomic concepts and asking strong open-weights models to recombine them.
+Across two models (\qwensm and \qwenlg) and two judge families we find that the \emph{ingredients}
+are not the lever: naively retrieving the relevant atoms and prompting the model to recombine them
+does \emph{not} beat undirected generation. It significantly lowers judged feasibility
+($6.30$ vs.\ $6.86$, $\pholm{=}3\times10^{-8}$), lowers fidelity to the real invention, and
+collapses idea diversity, because the supplied atoms \emph{anchor} the model---it copies a
+supplied atom in $16$--$20\%$ of cases versus $1\%$ at baseline (design fixation). We then build
+a \emph{structured} recombination operator---abstract each atom to its transferable principle,
+recombine at the principle level with surface forms hidden, then self-critique---and re-run the
+identical contrasts. Structure \emph{completely eliminates} anchoring (echo $15.6\%\to0\%$,
+McNemar $p{=}6\times10^{-8}$) and is the only condition that makes the model genuinely more
+inventive (judged novelty $6.62$ vs.\ $5.97$, $\pholm{=}4\times10^{-12}$; proposals further from
+all known atoms) while preserving relevance. The catch is that this novelty is bought with
+feasibility ($6.96$ vs.\ $7.81$, $\pholm{=}4\times10^{-15}$). Inventing by recombination is thus
+real but \emph{operator-bound}: a smarter operator moves the model along a novelty--feasibility
+frontier rather than dominating it, reframing ``systematizing invention'' as a well-posed
+optimization on that frontier.

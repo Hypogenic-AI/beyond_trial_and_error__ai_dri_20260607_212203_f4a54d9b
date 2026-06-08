@@ -1,0 +1,47 @@
+\section{Related Work}
+\label{sec:related}
+
+\para{Combinatorial creativity as recombination of atoms.} The theoretical backbone of our study
+is the view of creativity as recombination of existing concepts \citep{boden2004creative}. Recent
+work formalizes this computationally: \citet{combinatorial2025frontier} cast a conceptual space as a
+labeled graph whose nodes are atomic concepts and whose edges are relations, define continuous
+novelty and utility objectives over constrained walks, and show that combinatorial creativity scales
+predictably with model size. \citet{formal2024creativity} give learning-theoretic definitions of
+novelty and transformativeness. These works supply the formal target---invention as constrained
+recombination of atoms---but evaluate on synthetic graphs. We take the same \emph{(concept, relation,
+concept)} shape to real scientific data, where the ground-truth invention is known.
+
+\para{LLM scientific idea generation.} The empirical heart of the field instantiates a common
+pipeline: \emph{atomize $\to$ retrieve cross-domain $\to$ recombine $\to$ score novelty/utility
+$\to$ iterate}. \scimon \citep{wang2024scimon} retrieves inspirations via semantic, knowledge-graph,
+and citation neighbors and adds an explicit novelty-boosting loop. \textsc{ResearchAgent}
+\citep{baek2024researchagent} treats \emph{entities} as the atomic units and shows entity retrieval
+drives its largest gains, with a random-entity ablation we mirror. \citet{lu2024combinatorial} add
+\emph{multi-level generalization}: each atom is abstracted to four levels from implementation to
+universal principle before cross-domain retrieval and structured decompose-then-recombine, beating
+direct generation by $7$--$10\%$ on per-field similarity. \textsc{Scideator} \citep{scideator2024}
+recombines purpose/mechanism/evaluation facets retrieved at controlled distances. The AI Scientist
+\citep{lu2024aiscientist} closes the loop to executed experiments. Crucially, every system that
+reports gains bundles retrieval with abstraction, novelty loops, or reviewing agents---so the causal
+role of retrieval alone is confounded. Our \secref{sec:results} isolates it, finding that naive
+retrieval \emph{hurts}, while a minimal structured operator---abstraction plus de-anchoring plus
+self-critique, distilled from \citet{lu2024combinatorial} and \citet{baek2024researchagent}---is what
+recovers and surpasses the baseline.
+
+\para{Over-generation and idea diversity.} \citet{si2024novel} run the largest blind human study and
+report two failure modes central to us: massive over-generation collapses to roughly $5\%$ unique
+ideas, and LLM-as-judge novelty scores are unreliable. We reproduce the duplication collapse and show
+that naive recombination makes it \emph{worse}, because shared atoms anchor every sample to the same
+handful of concepts. \citet{zhou2024hypogenic} frame the search as a bandit to escape pure
+trial-and-error.
+
+\para{Evaluating novelty.} \textsc{RINoBench} \citep{schopf2026rinobench} shows that LLM novelty
+\emph{scores} diverge from human gold even when reasoning aligns. This motivates our dual reporting of
+embedding metrics and a judge, our use of a different-family judge in Experiment~4, and our finding
+that embedding-novelty and judged-novelty diverge under cross-domain reach. Surveys
+\citep{survey2025hypothesis, scillm2024survey} and adjacent recombination paradigms---compositional
+program synthesis \citep{compositional2025synthesis}, cross-modal blending \citep{blender2025}, and
+literal-atom materials design \citep{materials2025review, elementbert2025}---confirm that ``recombine
+existing units'' is the dominant operationalization of machine invention across modalities. Unlike
+these works, we ask not whether recombination \emph{can} work but whether the \emph{ingredients or the
+operator} carries the effect, and we answer it with matched controls on ground truth.

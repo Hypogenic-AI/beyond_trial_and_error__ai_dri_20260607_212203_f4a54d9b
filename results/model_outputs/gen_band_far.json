@@ -1,0 +1,1122 @@
+[
+  {
+    "qid": 0,
+    "condition": "band_far",
+    "name": "embedding's content",
+    "why": "By using embedding's content, we can capture the hierarchical structure and semantic relationships within the table, thereby enabling more effective symbolic reasoning for hierarchical data.",
+    "raw": "NAME: embedding's content\nWHY: By using embedding's content, we can capture the hierarchical structure and semantic relationships within the table, thereby enabling more effective symbolic reasoning for hierarchical data."
+  },
+  {
+    "qid": 1,
+    "condition": "band_far",
+    "name": "Curriculum Design and Teaching",
+    "why": "By gradually exposing the model to increasingly complex and diverse data through a structured learning path, it can better generalize and perform out-of-distribution.",
+    "raw": "NAME: Curriculum Design and Teaching\nWHY: By gradually exposing the model to increasingly complex and diverse data through a structured learning path, it can better generalize and perform out-of-distribution."
+  },
+  {
+    "qid": 2,
+    "condition": "band_far",
+    "name": "theoretical linguistic research",
+    "why": "Combining theoretical linguistic research with the available small data can enhance the accuracy of personality profiling models by providing deeper insights into language use patterns associated with different personality traits.",
+    "raw": "NAME: theoretical linguistic research\nWHY: Combining theoretical linguistic research with the available small data can enhance the accuracy of personality profiling models by providing deeper insights into language use patterns associated with different personality traits."
+  },
+  {
+    "qid": 3,
+    "condition": "band_far",
+    "name": "Hierarchical Attention Neural Model",
+    "why": "Combining the hierarchical attention neural model can effectively capture nuanced personality traits from small, noisy data by focusing on relevant information across different levels of text, improving accuracy without relying heavily on expensive self-reporting data.",
+    "raw": "NAME: Hierarchical Attention Neural Model\nWHY: Combining the hierarchical attention neural model can effectively capture nuanced personality traits from small, noisy data by focusing on relevant information across different levels of text, improving accuracy without relying heavily on expensive self-reporting data."
+  },
+  {
+    "qid": 4,
+    "condition": "band_far",
+    "name": "Pre-training Objectives",
+    "why": "Combining pre-training objectives with emotion recognition tasks can enhance computational models' ability to perceive and understand emotions in a more human-like manner by leveraging large-scale data to capture nuanced emotional expressions.",
+    "raw": "NAME: Pre-training Objectives\nWHY: Combining pre-training objectives with emotion recognition tasks can enhance computational models' ability to perceive and understand emotions in a more human-like manner by leveraging large-scale data to capture nuanced emotional expressions."
+  },
+  {
+    "qid": 5,
+    "condition": "band_far",
+    "name": "uncertainty detection",
+    "why": "Combining uncertainty detection with biased prompts can help identify instances where the model's output is uncertain and potentially biased, allowing for targeted mitigation strategies.",
+    "raw": "NAME: uncertainty detection\nWHY: Combining uncertainty detection with biased prompts can help identify instances where the model's output is uncertain and potentially biased, allowing for targeted mitigation strategies."
+  },
+  {
+    "qid": 6,
+    "condition": "band_far",
+    "name": "Feature Space Data Augmentation Methods",
+    "why": "Combining feature space data augmentation methods can artificially expand the training corpus, thereby improving the model's ability to learn nuanced differences in text formality and simplicity without requiring an extensive parallel dataset.",
+    "raw": "NAME: Feature Space Data Augmentation Methods\nWHY: Combining feature space data augmentation methods can artificially expand the training corpus, thereby improving the model's ability to learn nuanced differences in text formality and simplicity without requiring an extensive parallel dataset."
+  },
+  {
+    "qid": 7,
+    "condition": "band_far",
+    "name": "textual entailment paradigm",
+    "why": "Combining the textual entailment paradigm can enhance the model's ability to understand and infer relationships between text segments, thereby improving performance on downstream tasks that require nuanced understanding beyond simple finetuning.",
+    "raw": "NAME: textual entailment paradigm\nWHY: Combining the textual entailment paradigm can enhance the model's ability to understand and infer relationships between text segments, thereby improving performance on downstream tasks that require nuanced understanding beyond simple finetuning."
+  },
+  {
+    "qid": 8,
+    "condition": "band_far",
+    "name": "discrimination - and robustness - oriented learning algorithm",
+    "why": "Combining this algorithm with existing embedding models can enhance their performance on downstream tasks by promoting robustness against overfitting to similarity evaluations, thereby improving generalization.",
+    "raw": "NAME: discrimination - and robustness - oriented learning algorithm\nWHY: Combining this algorithm with existing embedding models can enhance their performance on downstream tasks by promoting robustness against overfitting to similarity evaluations, thereby improving generalization."
+  },
+  {
+    "qid": 9,
+    "condition": "band_far",
+    "name": "Anchor HMMs",
+    "why": "Combining Anchor HMMs with CTC can help bridge the gap between text-only corpora and speech recognition by leveraging the structural knowledge of Hidden Markov Models to improve adaptation without needing paired audio-text data.",
+    "raw": "NAME: Anchor HMMs\nWHY: Combining Anchor HMMs with CTC can help bridge the gap between text-only corpora and speech recognition by leveraging the structural knowledge of Hidden Markov Models to improve adaptation without needing paired audio-text data."
+  },
+  {
+    "qid": 10,
+    "condition": "band_far",
+    "name": "Dynamic Routing Policies",
+    "why": "Combining dynamic routing policies can enable the model to adaptively weigh and integrate sentence-level representations within a passage, addressing the issue of internal representation conflicts due to varying semantic content.",
+    "raw": "NAME: Dynamic Routing Policies\nWHY: Combining dynamic routing policies can enable the model to adaptively weigh and integrate sentence-level representations within a passage, addressing the issue of internal representation conflicts due to varying semantic content."
+  },
+  {
+    "qid": 11,
+    "condition": "band_far",
+    "name": "vivisect",
+    "why": "Combining vivisect allows for detailed analysis and manipulation of dialogue interactions, enabling the creation of more realistic and diverse incoherent conversation samples for training metrics.",
+    "raw": "NAME: vivisect\nWHY: Combining vivisect allows for detailed analysis and manipulation of dialogue interactions, enabling the creation of more realistic and diverse incoherent conversation samples for training metrics."
+  },
+  {
+    "qid": 12,
+    "condition": "band_far",
+    "name": "Cumulative Priming",
+    "why": "Combining cumulative priming with transformer-based models can enhance language understanding by leveraging contextual information accumulated over time to improve the model's ability to comprehend and generate coherent responses.",
+    "raw": "NAME: Cumulative Priming\nWHY: Combining cumulative priming with transformer-based models can enhance language understanding by leveraging contextual information accumulated over time to improve the model's ability to comprehend and generate coherent responses."
+  },
+  {
+    "qid": 13,
+    "condition": "band_far",
+    "name": "Coherent Clustering",
+    "why": "Combining coherent clustering can help group similar questions and answers across languages, thereby improving the training efficiency and effectiveness of multilingual BERT-based QA systems in low-resource settings by leveraging structural similarities.",
+    "raw": "NAME: Coherent Clustering\nWHY: Combining coherent clustering can help group similar questions and answers across languages, thereby improving the training efficiency and effectiveness of multilingual BERT-based QA systems in low-resource settings by leveraging structural similarities."
+  },
+  {
+    "qid": 14,
+    "condition": "band_far",
+    "name": "Neural Model Hypervec",
+    "why": "Combining neural model hypervec can enhance the vector representation of questions and answers, thereby improving the precision of question retrieval while maintaining a fast inference speed.",
+    "raw": "NAME: Neural Model Hypervec\n\nWHY: Combining neural model hypervec can enhance the vector representation of questions and answers, thereby improving the precision of question retrieval while maintaining a fast inference speed."
+  },
+  {
+    "qid": 15,
+    "condition": "band_far",
+    "name": "Reflection Dictionary (Ref)",
+    "why": "Combining the Reflection Dictionary with the generative model allows for a more consistent optimization objective by reflecting and correcting biases in the model's entity recognition process, thereby improving its performance across all three subtasks of named entity recognition.",
+    "raw": "NAME: Reflection Dictionary (Ref)\nWHY: Combining the Reflection Dictionary with the generative model allows for a more consistent optimization objective by reflecting and correcting biases in the model's entity recognition process, thereby improving its performance across all three subtasks of named entity recognition."
+  },
+  {
+    "qid": 16,
+    "condition": "band_far",
+    "name": "Neural Transformer",
+    "why": "Combining the neural transformer with the sentiment classifier can improve its ability to handle out-of-distribution examples by leveraging its strong contextual understanding and generalization capabilities.",
+    "raw": "NAME: Neural Transformer\nWHY: Combining the neural transformer with the sentiment classifier can improve its ability to handle out-of-distribution examples by leveraging its strong contextual understanding and generalization capabilities."
+  },
+  {
+    "qid": 17,
+    "condition": "band_far",
+    "name": "Disambiguation and Clustering Techniques",
+    "why": "Combining disambiguation and clustering techniques can help categorize and group datasets of varying sizes, thereby enabling a more nuanced analysis of how dataset size impacts the effectiveness of fine-tuning in probing studies.",
+    "raw": "NAME: Disambiguation and Clustering Techniques\nWHY: Combining disambiguation and clustering techniques can help categorize and group datasets of varying sizes, thereby enabling a more nuanced analysis of how dataset size impacts the effectiveness of fine-tuning in probing studies."
+  },
+  {
+    "qid": 18,
+    "condition": "band_far",
+    "name": "Alignment of Two Type Systems",
+    "why": "By aligning two type systems, one representing the features used by predictive models and another representing human-understandable attributes, we can create a structured approach to evaluate and target the effectiveness of explanatory features in question answering.",
+    "raw": "NAME: Alignment of Two Type Systems\nWHY: By aligning two type systems, one representing the features used by predictive models and another representing human-understandable attributes, we can create a structured approach to evaluate and target the effectiveness of explanatory features in question answering."
+  },
+  {
+    "qid": 19,
+    "condition": "band_far",
+    "name": "speech recognition module",
+    "why": "Combining a speech recognition module with machine translation can enhance the system's ability to process and translate spoken Armenian, addressing the challenge of low-resource language data and improving accessibility for both speakers and non-speakers of Armenian.",
+    "raw": "NAME: speech recognition module\nWHY: Combining a speech recognition module with machine translation can enhance the system's ability to process and translate spoken Armenian, addressing the challenge of low-resource language data and improving accessibility for both speakers and non-speakers of Armenian."
+  },
+  {
+    "qid": 20,
+    "condition": "band_far",
+    "name": "Sequential Modelling of Word Vectors",
+    "why": "Combining sequential modelling of word vectors can capture temporal dynamics and contextual nuances in social media posts, enabling automatic detection and verification of misinformation related to COVID-19 by analyzing patterns and anomalies in text data over time.",
+    "raw": "NAME: Sequential Modelling of Word Vectors\nWHY: Combining sequential modelling of word vectors can capture temporal dynamics and contextual nuances in social media posts, enabling automatic detection and verification of misinformation related to COVID-19 by analyzing patterns and anomalies in text data over time."
+  },
+  {
+    "qid": 21,
+    "condition": "band_far",
+    "name": "retrieval system",
+    "why": "Combining a retrieval system with morphosyntactic changes allows for efficient identification and comparison of word usage patterns over time, thereby enhancing the prediction of meaning changes.",
+    "raw": "NAME: retrieval system\nWHY: Combining a retrieval system with morphosyntactic changes allows for efficient identification and comparison of word usage patterns over time, thereby enhancing the prediction of meaning changes."
+  },
+  {
+    "qid": 22,
+    "condition": "band_far",
+    "name": "Platform Agnostic Formats",
+    "why": "Combining platform agnostic formats with the existing text mining models will enable consistent and scalable processing of depression-related text data across different environments and systems, improving the scale of depression analysis.",
+    "raw": "NAME: Platform Agnostic Formats\nWHY: Combining platform agnostic formats with the existing text mining models will enable consistent and scalable processing of depression-related text data across different environments and systems, improving the scale of depression analysis."
+  },
+  {
+    "qid": 23,
+    "condition": "band_far",
+    "name": "Closed-loop feature mining",
+    "why": "Combining closed-loop feature mining with the retriever-reader framework can dynamically identify and incorporate relevant features from heterogeneous knowledge sources, thereby enhancing answer reasoning by ensuring comprehensive and contextually relevant information retrieval.",
+    "raw": "NAME: Closed-loop feature mining\nWHY: Combining closed-loop feature mining with the retriever-reader framework can dynamically identify and incorporate relevant features from heterogeneous knowledge sources, thereby enhancing answer reasoning by ensuring comprehensive and contextually relevant information retrieval."
+  },
+  {
+    "qid": 24,
+    "condition": "band_far",
+    "name": "Joint Segmentation and Classification Framework (JSC)",
+    "why": "Combining JSC can help identify and classify biased argumentative structures and their segments, enabling intrinsic bias mitigation in computational argumentation.",
+    "raw": "NAME: Joint Segmentation and Classification Framework (JSC)\nWHY: Combining JSC can help identify and classify biased argumentative structures and their segments, enabling intrinsic bias mitigation in computational argumentation."
+  },
+  {
+    "qid": 25,
+    "condition": "band_far",
+    "name": "Feature Set Selection",
+    "why": "Combining feature set selection with natural language processing techniques can identify the most relevant abusive patterns and linguistic features, thereby improving the accuracy of detecting abusive comments.",
+    "raw": "NAME: Feature Set Selection\nWHY: Combining feature set selection with natural language processing techniques can identify the most relevant abusive patterns and linguistic features, thereby improving the accuracy of detecting abusive comments."
+  },
+  {
+    "qid": 26,
+    "condition": "band_far",
+    "name": "mt output",
+    "why": "Using machine translation outputs can help bridge the granularity gap by generating sentence-level variations that capture document-level inconsistencies, making them more detectable by NLI models.",
+    "raw": "NAME: mt output\nWHY: Using machine translation outputs can help bridge the granularity gap by generating sentence-level variations that capture document-level inconsistencies, making them more detectable by NLI models."
+  },
+  {
+    "qid": 27,
+    "condition": "band_far",
+    "name": "visual learning task",
+    "why": "Combining visual learning task with troll meme classification can effectively identify visual patterns and contexts unique to trolling behavior, improving the accuracy of detecting and classifying troll memes.",
+    "raw": "NAME: visual learning task\nWHY: Combining visual learning task with troll meme classification can effectively identify visual patterns and contexts unique to trolling behavior, improving the accuracy of detecting and classifying troll memes."
+  },
+  {
+    "qid": 28,
+    "condition": "band_far",
+    "name": "joint learning approach",
+    "why": "Combining a joint learning approach can simultaneously model multiple linguistic levels, such as morpheme and word levels, improving the handling of data sparsity in Shipibo-Konibo.",
+    "raw": "NAME: joint learning approach\nWHY: Combining a joint learning approach can simultaneously model multiple linguistic levels, such as morpheme and word levels, improving the handling of data sparsity in Shipibo-Konibo."
+  },
+  {
+    "qid": 29,
+    "condition": "band_far",
+    "name": "Automated NLP-based Approaches",
+    "why": "Combining automated NLP-based approaches allows for the recognition and appropriate response to emotional cues in dialogue, enhancing empathetic communication.",
+    "raw": "NAME: Automated NLP-based Approaches\nWHY: Combining automated NLP-based approaches allows for the recognition and appropriate response to emotional cues in dialogue, enhancing empathetic communication."
+  },
+  {
+    "qid": 30,
+    "condition": "band_far",
+    "name": "Enthymeme Reconstruction",
+    "why": "Combining enthymeme reconstruction allows the classifier to infer missing premises in arguments, thereby improving its ability to understand and categorize nuanced, long-form answers comprehensively.",
+    "raw": "NAME: Enthymeme Reconstruction\nWHY: Combining enthymeme reconstruction allows the classifier to infer missing premises in arguments, thereby improving its ability to understand and categorize nuanced, long-form answers comprehensively."
+  },
+  {
+    "qid": 31,
+    "condition": "band_far",
+    "name": "Memory Mechanism",
+    "why": "Incorporating a memory mechanism allows the model to dynamically store and retrieve information from previous parts of the input stream, thereby reducing the position bias by enabling the model to consider earlier and later source words more equitably during translation.",
+    "raw": "NAME: Memory Mechanism\nWHY: Incorporating a memory mechanism allows the model to dynamically store and retrieve information from previous parts of the input stream, thereby reducing the position bias by enabling the model to consider earlier and later source words more equitably during translation."
+  },
+  {
+    "qid": 32,
+    "condition": "band_far",
+    "name": "Bootstrapping Methods",
+    "why": "Combining bootstrapping methods with pre-trained language models can iteratively improve model performance by generating high-quality training data, enhancing the robustness and generalization of the language model across various NLP tasks.",
+    "raw": "NAME: Bootstrapping Methods\nWHY: Combining bootstrapping methods with pre-trained language models can iteratively improve model performance by generating high-quality training data, enhancing the robustness and generalization of the language model across various NLP tasks."
+  },
+  {
+    "qid": 33,
+    "condition": "band_far",
+    "name": "Hybrid Lattices",
+    "why": "Combining hybrid lattices can provide a structured way to model and predict the coverage of relational tuples within a document, thereby enhancing the precision of relation extraction for knowledge base construction.",
+    "raw": "NAME: Hybrid Lattices\nWHY: Combining hybrid lattices can provide a structured way to model and predict the coverage of relational tuples within a document, thereby enhancing the precision of relation extraction for knowledge base construction."
+  },
+  {
+    "qid": 34,
+    "condition": "band_far",
+    "name": "Automatic Morphological Analyzer",
+    "why": "Combining an automatic morphological analyzer with caption evaluation can identify the root meanings and importance of words, thereby refining metrics to better reflect the significance of content for deaf and hard of hearing viewers.",
+    "raw": "NAME: Automatic Morphological Analyzer\nWHY: Combining an automatic morphological analyzer with caption evaluation can identify the root meanings and importance of words, thereby refining metrics to better reflect the significance of content for deaf and hard of hearing viewers."
+  },
+  {
+    "qid": 35,
+    "condition": "band_far",
+    "name": "Neural Network Based Method",
+    "why": "Combining a neural network based method allows for the creation of a more flexible and efficient decoder-only architecture tailored for auto-regressive tasks like code completion, thereby improving code representation.",
+    "raw": "NAME: Neural Network Based Method\nWHY: Combining a neural network based method allows for the creation of a more flexible and efficient decoder-only architecture tailored for auto-regressive tasks like code completion, thereby improving code representation."
+  },
+  {
+    "qid": 36,
+    "condition": "band_far",
+    "name": "thematic fit estimates",
+    "why": "Combining thematic fit estimates with discriminative PLMs like ELECTRA can help refine the model's understanding of task-specific contexts, thereby improving its performance in prompt-tuning scenarios.",
+    "raw": "NAME: thematic fit estimates  \nWHY: Combining thematic fit estimates with discriminative PLMs like ELECTRA can help refine the model's understanding of task-specific contexts, thereby improving its performance in prompt-tuning scenarios."
+  },
+  {
+    "qid": 37,
+    "condition": "band_far",
+    "name": "Bayesian framework",
+    "why": "Incorporating a Bayesian framework can help efficiently manage model uncertainty and enable more effective aggregation of updates from diverse devices, thus mitigating the challenges posed by communication and computational constraints in cross-device federated learning.",
+    "raw": "NAME: Bayesian framework\nWHY: Incorporating a Bayesian framework can help efficiently manage model uncertainty and enable more effective aggregation of updates from diverse devices, thus mitigating the challenges posed by communication and computational constraints in cross-device federated learning."
+  },
+  {
+    "qid": 38,
+    "condition": "band_far",
+    "name": "control mechanism",
+    "why": "Incorporating a control mechanism allows for direct manipulation of sensitive attributes, thereby enabling the creation of disentangled representations without the need for complex adversarial training or nested optimization loops.",
+    "raw": "NAME: control mechanism\nWHY: Incorporating a control mechanism allows for direct manipulation of sensitive attributes, thereby enabling the creation of disentangled representations without the need for complex adversarial training or nested optimization loops."
+  },
+  {
+    "qid": 39,
+    "condition": "band_far",
+    "name": "Storium Dataset",
+    "why": "Combining the Storium Dataset with multi-party dialogue models can provide rich, nuanced emotional contexts and interactions necessary for improving empathetic responses in complex group conversations.",
+    "raw": "NAME: Storium Dataset\nWHY: Combining the Storium Dataset with multi-party dialogue models can provide rich, nuanced emotional contexts and interactions necessary for improving empathetic responses in complex group conversations."
+  },
+  {
+    "qid": 40,
+    "condition": "band_far",
+    "name": "Relation-aware Attention",
+    "why": "Combining relation-aware attention with graph neural networks can dynamically focus on relevant textual relationships, enabling better generalization to unseen data in the inductive text classification setting.",
+    "raw": "NAME: Relation-aware Attention\nWHY: Combining relation-aware attention with graph neural networks can dynamically focus on relevant textual relationships, enabling better generalization to unseen data in the inductive text classification setting."
+  },
+  {
+    "qid": 41,
+    "condition": "band_far",
+    "name": "memory-augmented neural agent",
+    "why": "Combining a memory-augmented neural agent with existing multilingual datasets can dynamically adapt and incorporate local dialogue entities, enhancing large-scale multilingual TOD dataset coverage and relevance.",
+    "raw": "NAME: memory-augmented neural agent\n\nWHY: Combining a memory-augmented neural agent with existing multilingual datasets can dynamically adapt and incorporate local dialogue entities, enhancing large-scale multilingual TOD dataset coverage and relevance."
+  },
+  {
+    "qid": 42,
+    "condition": "band_far",
+    "name": "neural-network-based approaches",
+    "why": "Combining neural-network-based approaches with pre-trained foundation models can enhance their ability to understand and generate chemistry-specific language and concepts, thereby improving performance in science applications like chemistry.",
+    "raw": "NAME: neural-network-based approaches\nWHY: Combining neural-network-based approaches with pre-trained foundation models can enhance their ability to understand and generate chemistry-specific language and concepts, thereby improving performance in science applications like chemistry."
+  },
+  {
+    "qid": 43,
+    "condition": "band_far",
+    "name": "domain taxonomies",
+    "why": "Combining domain taxonomies with deep reinforcement learning can improve sample efficiency and manage the large action space by providing structured knowledge and reducing the complexity of the decision-making process in text-based games.",
+    "raw": "NAME: domain taxonomies\nWHY: Combining domain taxonomies with deep reinforcement learning can improve sample efficiency and manage the large action space by providing structured knowledge and reducing the complexity of the decision-making process in text-based games."
+  },
+  {
+    "qid": 44,
+    "condition": "band_far",
+    "name": "grounded textual summaries of georeferenced data",
+    "why": "Combining grounded textual summaries of georeferenced data can provide contextualized, location-specific insights that help mitigate biases and ensure AI tasks are more equitable and considerate of marginalized communities.",
+    "raw": "NAME: grounded textual summaries of georeferenced data\nWHY: Combining grounded textual summaries of georeferenced data can provide contextualized, location-specific insights that help mitigate biases and ensure AI tasks are more equitable and considerate of marginalized communities."
+  },
+  {
+    "qid": 45,
+    "condition": "band_far",
+    "name": "Dual Attention Network",
+    "why": "Combining dual attention mechanisms can enhance the model's ability to focus on relevant parts of the input text, thereby improving the effectiveness of data augmentation techniques in NLP tasks.",
+    "raw": "NAME: Dual Attention Network\nWHY: Combining dual attention mechanisms can enhance the model's ability to focus on relevant parts of the input text, thereby improving the effectiveness of data augmentation techniques in NLP tasks."
+  },
+  {
+    "qid": 46,
+    "condition": "band_far",
+    "name": "Contextualised Embeddings",
+    "why": "Combining contextualised embeddings can capture nuanced user and item-specific details, leading to more personalized and precise explanations in recommender systems.",
+    "raw": "NAME: Contextualised Embeddings\nWHY: Combining contextualised embeddings can capture nuanced user and item-specific details, leading to more personalized and precise explanations in recommender systems."
+  },
+  {
+    "qid": 47,
+    "condition": "band_far",
+    "name": "Deep Generative Model",
+    "why": "Combining a deep generative model with existing scientific datasets can automatically generate additional atomic and verifiable claims, thereby increasing the amount of training data available for automated scientific fact-checking systems.",
+    "raw": "NAME: Deep Generative Model\nWHY: Combining a deep generative model with existing scientific datasets can automatically generate additional atomic and verifiable claims, thereby increasing the amount of training data available for automated scientific fact-checking systems."
+  },
+  {
+    "qid": 48,
+    "condition": "band_far",
+    "name": "Vector-Based Recurrence",
+    "why": "Combining vector-based recurrence can enable dynamic and context-aware code representation learning by capturing temporal dependencies and variations in code expressions within EMRs.",
+    "raw": "NAME: Vector-Based Recurrence\nWHY: Combining vector-based recurrence can enable dynamic and context-aware code representation learning by capturing temporal dependencies and variations in code expressions within EMRs."
+  },
+  {
+    "qid": 49,
+    "condition": "band_far",
+    "name": "hierarchical bayesian models",
+    "why": "Hierarchical Bayesian models can capture the nuanced structure of educational content and student understanding, allowing for the generation of targeted questions that enhance narrative comprehension.",
+    "raw": "NAME: hierarchical bayesian models\nWHY: Hierarchical Bayesian models can capture the nuanced structure of educational content and student understanding, allowing for the generation of targeted questions that enhance narrative comprehension."
+  },
+  {
+    "qid": 50,
+    "condition": "band_far",
+    "name": "ai-driven approach",
+    "why": "An AI-driven approach can recognize and interpret sign language gestures, enabling users to perform lookups for sign language learning without needing deep prior knowledge of the language.",
+    "raw": "NAME: ai-driven approach\nWHY: An AI-driven approach can recognize and interpret sign language gestures, enabling users to perform lookups for sign language learning without needing deep prior knowledge of the language."
+  },
+  {
+    "qid": 51,
+    "condition": "band_far",
+    "name": "Data Preparation Systems",
+    "why": "Combining data preparation systems can enable the systematic collection and organization of sign language gestures, facilitating easier lookup and learning for language learners.",
+    "raw": "NAME: Data Preparation Systems\nWHY: Combining data preparation systems can enable the systematic collection and organization of sign language gestures, facilitating easier lookup and learning for language learners."
+  },
+  {
+    "qid": 52,
+    "condition": "band_far",
+    "name": "ensembles of classifiers",
+    "why": "Combining ensembles of classifiers can improve the accuracy and reliability of assessing MT engine quality by aggregating predictions from multiple models, providing a more robust evaluation metric.",
+    "raw": "NAME: ensembles of classifiers\nWHY: Combining ensembles of classifiers can improve the accuracy and reliability of assessing MT engine quality by aggregating predictions from multiple models, providing a more robust evaluation metric."
+  },
+  {
+    "qid": 53,
+    "condition": "band_far",
+    "name": "S2SA+C",
+    "why": "Combining S2SA+C with the existing prompting techniques can automate the generation of diverse and effective prompt templates, reducing manual effort and improving health outcome generation efficiency.",
+    "raw": "NAME: S2SA+C\nWHY: Combining S2SA+C with the existing prompting techniques can automate the generation of diverse and effective prompt templates, reducing manual effort and improving health outcome generation efficiency."
+  },
+  {
+    "qid": 54,
+    "condition": "band_far",
+    "name": "embedding prediction framework",
+    "why": "Combining the embedding prediction framework with positional information can automate and generalize the creation of prompt templates, reducing the reliance on manually designed linguistic patterns and improving the efficiency of probing factual knowledge in pre-trained language models.",
+    "raw": "NAME: embedding prediction framework\nWHY: Combining the embedding prediction framework with positional information can automate and generalize the creation of prompt templates, reducing the reliance on manually designed linguistic patterns and improving the efficiency of probing factual knowledge in pre-trained language models."
+  },
+  {
+    "qid": 55,
+    "condition": "band_far",
+    "name": "multitask neural model",
+    "why": "Combining a multitask neural model allows the OIE algorithm to adaptively learn and extract diverse types of information required for different OIE tasks, enhancing its flexibility and performance across various scenarios.",
+    "raw": "NAME: multitask neural model\nWHY: Combining a multitask neural model allows the OIE algorithm to adaptively learn and extract diverse types of information required for different OIE tasks, enhancing its flexibility and performance across various scenarios."
+  },
+  {
+    "qid": 56,
+    "condition": "band_far",
+    "name": "Combined Recognizers",
+    "why": "Combining multiple recognizers can effectively parse and extract relevant information from semi-structured data formats, thereby enhancing the accuracy and reliability of product question answering systems.",
+    "raw": "NAME: Combined Recognizers\nWHY: Combining multiple recognizers can effectively parse and extract relevant information from semi-structured data formats, thereby enhancing the accuracy and reliability of product question answering systems."
+  },
+  {
+    "qid": 57,
+    "condition": "band_far",
+    "name": "Universal Data Translator / Verifier",
+    "why": "Combining the universal data translator/verifier with fake news detection allows for the integration and analysis of diverse external news environment data, providing a comprehensive view of mainstream media opinions and public attention trends to better identify fabricated stories.",
+    "raw": "NAME: Universal Data Translator / Verifier\nWHY: Combining the universal data translator/verifier with fake news detection allows for the integration and analysis of diverse external news environment data, providing a comprehensive view of mainstream media opinions and public attention trends to better identify fabricated stories."
+  },
+  {
+    "qid": 58,
+    "condition": "band_far",
+    "name": "Generic Paraphrase-Based Approach",
+    "why": "Combining this approach allows for flexible and context-aware translation between English speech and written text in German, Japanese, and Chinese by generating equivalent meanings across languages.",
+    "raw": "NAME: Generic Paraphrase-Based Approach\nWHY: Combining this approach allows for flexible and context-aware translation between English speech and written text in German, Japanese, and Chinese by generating equivalent meanings across languages."
+  },
+  {
+    "qid": 59,
+    "condition": "band_far",
+    "name": "optimization model",
+    "why": "Combining an optimization model with sentiment analysis and content filtering can precisely target and mitigate homophobia-related content, thereby improving inclusivity and reducing hostility in online communities.",
+    "raw": "NAME: optimization model\nWHY: Combining an optimization model with sentiment analysis and content filtering can precisely target and mitigate homophobia-related content, thereby improving inclusivity and reducing hostility in online communities."
+  },
+  {
+    "qid": 60,
+    "condition": "band_far",
+    "name": "Supervisory Signals",
+    "why": "Combining supervisory signals with hope-speech generation can guide models to produce supportive and encouraging content, counteracting the negative effects of hate speech, especially in low-resource languages where data is scarce.",
+    "raw": "NAME: Supervisory Signals\nWHY: Combining supervisory signals with hope-speech generation can guide models to produce supportive and encouraging content, counteracting the negative effects of hate speech, especially in low-resource languages where data is scarce."
+  },
+  {
+    "qid": 61,
+    "condition": "band_far",
+    "name": "Pragmatic Constraints",
+    "why": "Combining pragmatic constraints with CLIP's pre-trained capabilities can guide the model to better understand and generate contextually appropriate answers in VQA tasks, thereby improving its few-shot performance.",
+    "raw": "NAME: Pragmatic Constraints\nWHY: Combining pragmatic constraints with CLIP's pre-trained capabilities can guide the model to better understand and generate contextually appropriate answers in VQA tasks, thereby improving its few-shot performance."
+  },
+  {
+    "qid": 62,
+    "condition": "band_far",
+    "name": "Categorical Metadata Representation",
+    "why": "Combining categorical metadata representation allows the ASR system to effectively capture and utilize regional linguistic variations as distinct categories, improving recognition accuracy for less-common languages and speaker variations.",
+    "raw": "NAME: Categorical Metadata Representation\n\nWHY: Combining categorical metadata representation allows the ASR system to effectively capture and utilize regional linguistic variations as distinct categories, improving recognition accuracy for less-common languages and speaker variations."
+  },
+  {
+    "qid": 63,
+    "condition": "band_far",
+    "name": "vector differences",
+    "why": "Combining vector differences with transformer models can quantitatively represent and analyze extracted unstructured sentences, enabling large-scale studies by converting textual outcomes into numerical data.",
+    "raw": "NAME: vector differences\nWHY: Combining vector differences with transformer models can quantitatively represent and analyze extracted unstructured sentences, enabling large-scale studies by converting textual outcomes into numerical data."
+  },
+  {
+    "qid": 64,
+    "condition": "band_far",
+    "name": "Reasoning Analysis",
+    "why": "Combining reasoning analysis with word-prediction models can enhance the model's ability to understand and predict commonsense knowledge by explicitly incorporating logical and contextual reasoning processes.",
+    "raw": "NAME: Reasoning Analysis\nWHY: Combining reasoning analysis with word-prediction models can enhance the model's ability to understand and predict commonsense knowledge by explicitly incorporating logical and contextual reasoning processes."
+  },
+  {
+    "qid": 65,
+    "condition": "band_far",
+    "name": "Aggregation Network",
+    "why": "Combining an aggregation network can effectively integrate information across multiple domains while addressing class imbalances through weighted aggregation strategies.",
+    "raw": "NAME: Aggregation Network\nWHY: Combining an aggregation network can effectively integrate information across multiple domains while addressing class imbalances through weighted aggregation strategies."
+  },
+  {
+    "qid": 66,
+    "condition": "band_far",
+    "name": "fully quantized transformer",
+    "why": "Combining the fully quantized transformer can enhance sentence retrieval accuracy and efficiency across different languages in multilingual corpora, improving alignment for machine translation tasks.",
+    "raw": "NAME: fully quantized transformer\nWHY: Combining the fully quantized transformer can enhance sentence retrieval accuracy and efficiency across different languages in multilingual corpora, improving alignment for machine translation tasks."
+  },
+  {
+    "qid": 67,
+    "condition": "band_far",
+    "name": "Ontological Analysis of Frames and Frame Relations",
+    "why": "Combining ontological analysis with frame semantics can provide a structured framework to simultaneously discover words and segment text by understanding the relationships and contexts within Chinese open-domain texts.",
+    "raw": "NAME: Ontological Analysis of Frames and Frame Relations\nWHY: Combining ontological analysis with frame semantics can provide a structured framework to simultaneously discover words and segment text by understanding the relationships and contexts within Chinese open-domain texts."
+  },
+  {
+    "qid": 68,
+    "condition": "band_far",
+    "name": "Marker-based Filtering",
+    "why": "Combining marker-based filtering with NLP models can help identify and mitigate spurious correlations by filtering out irrelevant linguistic information based on predefined markers, thus improving the reliability of the model.",
+    "raw": "NAME: Marker-based Filtering\nWHY: Combining marker-based filtering with NLP models can help identify and mitigate spurious correlations by filtering out irrelevant linguistic information based on predefined markers, thus improving the reliability of the model."
+  },
+  {
+    "qid": 69,
+    "condition": "band_far",
+    "name": "Fully Quantized Transformer",
+    "why": "Combining the Fully Quantized Transformer with mathematical language understanding can provide a more efficient and scalable model capable of capturing complex relationships within mathematical variables and their contexts, thereby improving the interpretation of mathematical knowledge in natural language.",
+    "raw": "NAME: Fully Quantized Transformer\nWHY: Combining the Fully Quantized Transformer with mathematical language understanding can provide a more efficient and scalable model capable of capturing complex relationships within mathematical variables and their contexts, thereby improving the interpretation of mathematical knowledge in natural language."
+  },
+  {
+    "qid": 70,
+    "condition": "band_far",
+    "name": "deep learning approaches",
+    "why": "Deep learning approaches can model complex emotional dynamics and predict coherent story continuations based on emotional cues and narrative context.",
+    "raw": "NAME: deep learning approaches\nWHY: Deep learning approaches can model complex emotional dynamics and predict coherent story continuations based on emotional cues and narrative context."
+  },
+  {
+    "qid": 71,
+    "condition": "band_far",
+    "name": "Multiword Expression Recognition",
+    "why": "Combining multiword expression recognition can improve the coherence and naturalness of German machine translation outputs by accurately identifying and translating fixed or semi-fixed expressions.",
+    "raw": "NAME: Multiword Expression Recognition\nWHY: Combining multiword expression recognition can improve the coherence and naturalness of German machine translation outputs by accurately identifying and translating fixed or semi-fixed expressions."
+  },
+  {
+    "qid": 72,
+    "condition": "band_far",
+    "name": "automated dialogue system",
+    "why": "Combining an automated dialogue system with policy analysis can facilitate better understanding and engagement with the legislative process, enabling stakeholders to provide informed feedback on state bills.",
+    "raw": "NAME: automated dialogue system\nWHY: Combining an automated dialogue system with policy analysis can facilitate better understanding and engagement with the legislative process, enabling stakeholders to provide informed feedback on state bills."
+  },
+  {
+    "qid": 73,
+    "condition": "band_far",
+    "name": "Lookup Algorithms",
+    "why": "Combining lookup algorithms with multi-class classification can help identify and correct false negatives by cross-referencing entities in the text against dynamic and diverse external sources in real-time.",
+    "raw": "NAME: Lookup Algorithms\nWHY: Combining lookup algorithms with multi-class classification can help identify and correct false negatives by cross-referencing entities in the text against dynamic and diverse external sources in real-time."
+  },
+  {
+    "qid": 74,
+    "condition": "band_far",
+    "name": "k2q",
+    "why": "k2q can be adapted to address the specific challenges of quantizing generative PLMs by fine-tuning the quantization process to preserve the heterogeneous nature of word embeddings and weight distributions, thereby improving the performance of quantized models on generative tasks.",
+    "raw": "NAME: k2q\nWHY: k2q can be adapted to address the specific challenges of quantizing generative PLMs by fine-tuning the quantization process to preserve the heterogeneous nature of word embeddings and weight distributions, thereby improving the performance of quantized models on generative tasks."
+  },
+  {
+    "qid": 75,
+    "condition": "band_far",
+    "name": "attention bottleneck",
+    "why": "Combining the attention bottleneck with comment handling can prioritize and manage the flow of information in collaborative documents, ensuring that the most relevant comments receive attention first, thus improving overall communication dynamics.",
+    "raw": "NAME: attention bottleneck\nWHY: Combining the attention bottleneck with comment handling can prioritize and manage the flow of information in collaborative documents, ensuring that the most relevant comments receive attention first, thus improving overall communication dynamics."
+  },
+  {
+    "qid": 76,
+    "condition": "band_far",
+    "name": "apva - turbo approach",
+    "why": "The apva - turbo approach can iteratively refine phrase representations by leveraging both context-free and context-aware information, thereby improving the quality of topic mining without requiring extensive annotations.",
+    "raw": "NAME: apva - turbo approach\nWHY: The apva - turbo approach can iteratively refine phrase representations by leveraging both context-free and context-aware information, thereby improving the quality of topic mining without requiring extensive annotations."
+  },
+  {
+    "qid": 77,
+    "condition": "band_far",
+    "name": "detecting downward - entailing operators (deos)",
+    "why": "Combining detection of downward-entailing operators can help identify and preserve specific patterns of disfluency indicative of dementia status in speech transcripts, enhancing their predictive value.",
+    "raw": "NAME: detecting downward - entailing operators (deos)\nWHY: Combining detection of downward-entailing operators can help identify and preserve specific patterns of disfluency indicative of dementia status in speech transcripts, enhancing their predictive value."
+  },
+  {
+    "qid": 78,
+    "condition": "band_far",
+    "name": "emotion-enriched representations",
+    "why": "Combining emotion-enriched representations with sparse pattern-based methods can dynamically adjust the selection of words based on their emotional similarity, enhancing both efficiency and effectiveness in the transformer model.",
+    "raw": "NAME: emotion-enriched representations\nWHY: Combining emotion-enriched representations with sparse pattern-based methods can dynamically adjust the selection of words based on their emotional similarity, enhancing both efficiency and effectiveness in the transformer model."
+  },
+  {
+    "qid": 79,
+    "condition": "band_far",
+    "name": "Fairness Constraints in Distillation",
+    "why": "Incorporating fairness constraints during the knowledge distillation process ensures that gender biases are mitigated in the distilled model, leading to more equitable and unbiased text generation capabilities.",
+    "raw": "NAME: Fairness Constraints in Distillation\nWHY: Incorporating fairness constraints during the knowledge distillation process ensures that gender biases are mitigated in the distilled model, leading to more equitable and unbiased text generation capabilities."
+  },
+  {
+    "qid": 80,
+    "condition": "band_far",
+    "name": "Supervised Classification Algorithms",
+    "why": "Combining supervised classification algorithms with pre-trained contextual word embeddings can improve the accuracy of mental health assessments by effectively classifying nuanced language patterns indicative of mental health conditions.",
+    "raw": "NAME: Supervised Classification Algorithms\nWHY: Combining supervised classification algorithms with pre-trained contextual word embeddings can improve the accuracy of mental health assessments by effectively classifying nuanced language patterns indicative of mental health conditions."
+  },
+  {
+    "qid": 81,
+    "condition": "band_far",
+    "name": "Graph Partitioning Algorithms",
+    "why": "By applying graph partitioning algorithms to analyze and segment the data flow within AI models, we can identify and isolate stereotypical biases related to blindness, thereby enabling their mitigation or removal.",
+    "raw": "NAME: Graph Partitioning Algorithms\nWHY: By applying graph partitioning algorithms to analyze and segment the data flow within AI models, we can identify and isolate stereotypical biases related to blindness, thereby enabling their mitigation or removal."
+  },
+  {
+    "qid": 82,
+    "condition": "band_far",
+    "name": "Diversifiable Bootstrapping Algorithm",
+    "why": "Combining it with sentiment analysis models can iteratively improve the detection and classification of sentiments in code-switched texts by leveraging limited labeled data and enhancing model robustness to language irregularities.",
+    "raw": "NAME: Diversifiable Bootstrapping Algorithm\nWHY: Combining it with sentiment analysis models can iteratively improve the detection and classification of sentiments in code-switched texts by leveraging limited labeled data and enhancing model robustness to language irregularities."
+  },
+  {
+    "qid": 83,
+    "condition": "band_far",
+    "name": "Intermediate Stage",
+    "why": "Incorporating an intermediate stage can facilitate the processing of code-switched languages by breaking down the complex task into manageable components, thus improving the elm architecture's performance in sentiment analysis.",
+    "raw": "NAME: Intermediate Stage\nWHY: Incorporating an intermediate stage can facilitate the processing of code-switched languages by breaking down the complex task into manageable components, thus improving the elm architecture's performance in sentiment analysis."
+  },
+  {
+    "qid": 84,
+    "condition": "band_far",
+    "name": "albert - bilstm",
+    "why": "Combining ALBERT with BiLSTM can efficiently handle large-scale KG embeddings by reducing parameter size and capturing bidirectional dependencies, thereby optimizing gradients for NLP tasks.",
+    "raw": "NAME: albert - bilstm\nWHY: Combining ALBERT with BiLSTM can efficiently handle large-scale KG embeddings by reducing parameter size and capturing bidirectional dependencies, thereby optimizing gradients for NLP tasks."
+  },
+  {
+    "qid": 85,
+    "condition": "band_far",
+    "name": "Homomorphic Encryption Libraries",
+    "why": "Combining homomorphic encryption libraries with transformer models enables computations on encrypted data, thereby preserving privacy while performing downstream tasks.",
+    "raw": "NAME: Homomorphic Encryption Libraries\nWHY: Combining homomorphic encryption libraries with transformer models enables computations on encrypted data, thereby preserving privacy while performing downstream tasks."
+  },
+  {
+    "qid": 86,
+    "condition": "band_far",
+    "name": "Sequential Span Classification",
+    "why": "Combining sequential span classification with homomorphic encryption can enable transformers to process encrypted sequences while maintaining the necessary privacy, allowing for secure and accurate inference on sensitive user data.",
+    "raw": "NAME: Sequential Span Classification\nWHY: Combining sequential span classification with homomorphic encryption can enable transformers to process encrypted sequences while maintaining the necessary privacy, allowing for secure and accurate inference on sensitive user data."
+  },
+  {
+    "qid": 87,
+    "condition": "band_far",
+    "name": "Early Exit Decisions",
+    "why": "Integrating early exit decisions allows the model to stop translating as soon as it is confident about the output, reducing latency and improving the efficiency of simultaneous speech translation.",
+    "raw": "NAME: Early Exit Decisions\nWHY: Integrating early exit decisions allows the model to stop translating as soon as it is confident about the output, reducing latency and improving the efficiency of simultaneous speech translation."
+  },
+  {
+    "qid": 88,
+    "condition": "band_far",
+    "name": "cnn and lstm layers",
+    "why": "Combining convolutional neural network (CNN) and long short-term memory (LSTM) layers can effectively capture both local features and sequential dependencies in review texts, thereby improving the generation of representative opinions.",
+    "raw": "NAME: cnn and lstm layers\nWHY: Combining convolutional neural network (CNN) and long short-term memory (LSTM) layers can effectively capture both local features and sequential dependencies in review texts, thereby improving the generation of representative opinions."
+  },
+  {
+    "qid": 89,
+    "condition": "band_far",
+    "name": "bidirectional recurrent neural network based approach",
+    "why": "Combining a bidirectional recurrent neural network based approach with the existing small treebank can significantly enhance dependency parsing by leveraging contextual information from both directions in the sequence labeling task.",
+    "raw": "NAME: bidirectional recurrent neural network based approach\nWHY: Combining a bidirectional recurrent neural network based approach with the existing small treebank can significantly enhance dependency parsing by leveraging contextual information from both directions in the sequence labeling task."
+  },
+  {
+    "qid": 90,
+    "condition": "band_far",
+    "name": "Stochastic Constraint-Based Frameworks",
+    "why": "Combining stochastic constraint-based frameworks can dynamically adjust detection thresholds based on contextual cues, reducing false positives for minority group mentions while still identifying adversarial and implicit hate speech.",
+    "raw": "NAME: Stochastic Constraint-Based Frameworks\nWHY: Combining stochastic constraint-based frameworks can dynamically adjust detection thresholds based on contextual cues, reducing false positives for minority group mentions while still identifying adversarial and implicit hate speech."
+  },
+  {
+    "qid": 91,
+    "condition": "band_far",
+    "name": "Iteration Process",
+    "why": "Combining the iteration process with neural approaches can refine and improve the model's ability to perform numerical inferences like counting through repeated optimization and adjustment cycles.",
+    "raw": "NAME: Iteration Process\nWHY: Combining the iteration process with neural approaches can refine and improve the model's ability to perform numerical inferences like counting through repeated optimization and adjustment cycles."
+  },
+  {
+    "qid": 92,
+    "condition": "band_far",
+    "name": "variational autoencoders",
+    "why": "Variational autoencoders can capture complex distributions over mentions, enabling a more holistic approach to coreference resolution beyond pairwise decisions.",
+    "raw": "NAME: variational autoencoders\nWHY: Variational autoencoders can capture complex distributions over mentions, enabling a more holistic approach to coreference resolution beyond pairwise decisions."
+  },
+  {
+    "qid": 93,
+    "condition": "band_far",
+    "name": "attentive sequential context - response matching",
+    "why": "Combining attentive sequential context - response matching with commonsense transformers can enhance the model's ability to capture nuanced and diverse commonsense knowledge by focusing on relevant contextual information, thereby improving the quality of commonsense inference.",
+    "raw": "NAME: attentive sequential context - response matching\nWHY: Combining attentive sequential context - response matching with commonsense transformers can enhance the model's ability to capture nuanced and diverse commonsense knowledge by focusing on relevant contextual information, thereby improving the quality of commonsense inference."
+  },
+  {
+    "qid": 94,
+    "condition": "band_far",
+    "name": "lattice-based framework",
+    "why": "A lattice-based framework can systematically model different types of negation, enabling transformers to better understand and reason with negated statements by structuring the logical relationships involved.",
+    "raw": "NAME: lattice-based framework\nWHY: A lattice-based framework can systematically model different types of negation, enabling transformers to better understand and reason with negated statements by structuring the logical relationships involved."
+  },
+  {
+    "qid": 95,
+    "condition": "band_far",
+    "name": "Relation Scores",
+    "why": "Combining relation scores with BPE tokenization can enhance the identification and weighting of multi-word expressions, thereby improving neural machine translation accuracy and fluency.",
+    "raw": "NAME: Relation Scores\nWHY: Combining relation scores with BPE tokenization can enhance the identification and weighting of multi-word expressions, thereby improving neural machine translation accuracy and fluency."
+  },
+  {
+    "qid": 96,
+    "condition": "band_far",
+    "name": "Rational Noisy-Channel Model",
+    "why": "Combining the rational noisy-channel model can effectively rank and select relevant evidence by modeling the noisy process of information extraction from heterogeneous sources and optimizing for the most likely correct evidence given the observed data.",
+    "raw": "NAME: Rational Noisy-Channel Model\nWHY: Combining the rational noisy-channel model can effectively rank and select relevant evidence by modeling the noisy process of information extraction from heterogeneous sources and optimizing for the most likely correct evidence given the observed data."
+  },
+  {
+    "qid": 97,
+    "condition": "band_far",
+    "name": "lstm - networks",
+    "why": "LSTM networks can effectively capture long-term dependencies and contextual information from heterogeneous sources, improving the generation of accurate and coherent answers.",
+    "raw": "NAME: lstm - networks\nWHY: LSTM networks can effectively capture long-term dependencies and contextual information from heterogeneous sources, improving the generation of accurate and coherent answers."
+  },
+  {
+    "qid": 98,
+    "condition": "band_far",
+    "name": "Synthetic Data",
+    "why": "Combining synthetic data with vectorization techniques can generate diverse and representative samples of homophobia/transphobia content, improving the model's ability to accurately detect such sentiments in social media comments.",
+    "raw": "NAME: Synthetic Data\nWHY: Combining synthetic data with vectorization techniques can generate diverse and representative samples of homophobia/transphobia content, improving the model's ability to accurately detect such sentiments in social media comments."
+  },
+  {
+    "qid": 99,
+    "condition": "band_far",
+    "name": "Subsystem",
+    "why": "Integrating a specialized subsystem focused on rare entities can enhance the retrieval accuracy by providing targeted data and algorithms tailored to less common entity mentions.",
+    "raw": "NAME: Subsystem\nWHY: Integrating a specialized subsystem focused on rare entities can enhance the retrieval accuracy by providing targeted data and algorithms tailored to less common entity mentions."
+  },
+  {
+    "qid": 100,
+    "condition": "band_far",
+    "name": "Bayesian Deep Learning Method",
+    "why": "Combining Bayesian deep learning can effectively model uncertainties and improve the robustness of detecting abusive content across diverse and evolving language patterns.",
+    "raw": "NAME: Bayesian Deep Learning Method\nWHY: Combining Bayesian deep learning can effectively model uncertainties and improve the robustness of detecting abusive content across diverse and evolving language patterns."
+  },
+  {
+    "qid": 101,
+    "condition": "band_far",
+    "name": "dp generation",
+    "why": "Combining dp generation can synthesize additional labeled data to augment the scarce initial dataset, thereby improving the fine-tuning process of pre-trained models like BERT for better text classification performance under cold start conditions.",
+    "raw": "NAME: dp generation\nWHY: Combining dp generation can synthesize additional labeled data to augment the scarce initial dataset, thereby improving the fine-tuning process of pre-trained models like BERT for better text classification performance under cold start conditions."
+  },
+  {
+    "qid": 102,
+    "condition": "band_far",
+    "name": "bert-based hierarchical aggregation model",
+    "why": "Combining this model allows leveraging hierarchical structures to better utilize limited labeled data, improving topical classification performance in cold start scenarios.",
+    "raw": "NAME: bert-based hierarchical aggregation model\nWHY: Combining this model allows leveraging hierarchical structures to better utilize limited labeled data, improving topical classification performance in cold start scenarios."
+  },
+  {
+    "qid": 103,
+    "condition": "band_far",
+    "name": "Event Information",
+    "why": "Incorporating event information can enhance the contextual understanding and creativity in post-editing machine translations, leading to more natural and coherent creative text outputs.",
+    "raw": "NAME: Event Information\nWHY: Incorporating event information can enhance the contextual understanding and creativity in post-editing machine translations, leading to more natural and coherent creative text outputs."
+  },
+  {
+    "qid": 104,
+    "condition": "band_far",
+    "name": "Transductive Transfer Learning",
+    "why": "Combining transductive transfer learning allows leveraging labeled data from resource-rich languages to improve fine-grained entity typing in low-resource languages without requiring extensive manual labeling.",
+    "raw": "NAME: Transductive Transfer Learning\nWHY: Combining transductive transfer learning allows leveraging labeled data from resource-rich languages to improve fine-grained entity typing in low-resource languages without requiring extensive manual labeling."
+  },
+  {
+    "qid": 105,
+    "condition": "band_far",
+    "name": "Dynamic Parameters",
+    "why": "Combining dynamic parameters allows the model to adjust its matching granularity dynamically based on whether the text contains keywords or more abstract intents, thereby improving text semantic matching accuracy.",
+    "raw": "NAME: Dynamic Parameters\nWHY: Combining dynamic parameters allows the model to adjust its matching granularity dynamically based on whether the text contains keywords or more abstract intents, thereby improving text semantic matching accuracy."
+  },
+  {
+    "qid": 106,
+    "condition": "band_far",
+    "name": "bert's contextualized embeddings",
+    "why": "Combining bert's contextualized embeddings with data augmentation techniques can generate more semantically rich and contextually diverse labelled training data, enhancing model performance with limited original data.",
+    "raw": "NAME: bert's contextualized embeddings\nWHY: Combining bert's contextualized embeddings with data augmentation techniques can generate more semantically rich and contextually diverse labelled training data, enhancing model performance with limited original data."
+  },
+  {
+    "qid": 107,
+    "condition": "band_far",
+    "name": "Pointer-Generator Transformers",
+    "why": "Combining pointer-generator transformers can efficiently handle long inputs by copying words from the source text, thus improving the model's ability to summarize long dialogues accurately.",
+    "raw": "NAME: Pointer-Generator Transformers\nWHY: Combining pointer-generator transformers can efficiently handle long inputs by copying words from the source text, thus improving the model's ability to summarize long dialogues accurately."
+  },
+  {
+    "qid": 108,
+    "condition": "band_far",
+    "name": "SATM",
+    "why": "Combining SATM (Source-Aware Transformer Model) with NMT can effectively integrate bidirectional global context by leveraging source-side information, thus enhancing the model's ability to make more informed and contextually accurate translations.",
+    "raw": "NAME: SATM\nWHY: Combining SATM (Source-Aware Transformer Model) with NMT can effectively integrate bidirectional global context by leveraging source-side information, thus enhancing the model's ability to make more informed and contextually accurate translations."
+  },
+  {
+    "qid": 109,
+    "condition": "band_far",
+    "name": "Distance Modeling",
+    "why": "Combining distance modeling with text classification can reduce the computational complexity by efficiently measuring semantic similarities, thereby decreasing runtime overhead without sacrificing accuracy.",
+    "raw": "NAME: Distance Modeling\nWHY: Combining distance modeling with text classification can reduce the computational complexity by efficiently measuring semantic similarities, thereby decreasing runtime overhead without sacrificing accuracy."
+  },
+  {
+    "qid": 110,
+    "condition": "band_far",
+    "name": "variety adaptation",
+    "why": "Combining variety adaptation with text augmentation can dynamically generate more relevant and diverse training data that closely aligns with the needs of the downstream NLP task, thereby improving model performance and reducing overfitting.",
+    "raw": "NAME: variety adaptation\nWHY: Combining variety adaptation with text augmentation can dynamically generate more relevant and diverse training data that closely aligns with the needs of the downstream NLP task, thereby improving model performance and reducing overfitting."
+  },
+  {
+    "qid": 111,
+    "condition": "band_far",
+    "name": "Teacher-Student Training",
+    "why": "By using a teacher-student training framework, the dynamic adjustment of negative sample queues can be learned implicitly through the interaction between the teacher and student models, potentially optimizing the queue size and composition for better performance.",
+    "raw": "NAME: Teacher-Student Training\nWHY: By using a teacher-student training framework, the dynamic adjustment of negative sample queues can be learned implicitly through the interaction between the teacher and student models, potentially optimizing the queue size and composition for better performance."
+  },
+  {
+    "qid": 112,
+    "condition": "band_far",
+    "name": "modelling uncertainty",
+    "why": "Incorporating modelling uncertainty allows for better generalization by accounting for variability and unknowns in bilexical co-occurrence probabilities, leading to more robust estimates across different contexts.",
+    "raw": "NAME: modelling uncertainty\nWHY: Incorporating modelling uncertainty allows for better generalization by accounting for variability and unknowns in bilexical co-occurrence probabilities, leading to more robust estimates across different contexts."
+  },
+  {
+    "qid": 113,
+    "condition": "band_far",
+    "name": "Morphological, Phonological or Graphemic Variation",
+    "why": "Incorporating morphological, phonological, or graphemic variation into the training process can enhance the model's robustness to distribution shifts by exposing it to a wider range of named entity forms, thereby improving its regularization and generalization capabilities.",
+    "raw": "NAME: Morphological, Phonological or Graphemic Variation\n\nWHY: Incorporating morphological, phonological, or graphemic variation into the training process can enhance the model's robustness to distribution shifts by exposing it to a wider range of named entity forms, thereby improving its regularization and generalization capabilities."
+  },
+  {
+    "qid": 114,
+    "condition": "band_far",
+    "name": "cross-market model adaptation",
+    "why": "By adapting the model across different linguistic markets, it can better generalize and share information effectively across various language pairs, thus improving translation quality and enabling more effective use of shared parameters and vocabulary.",
+    "raw": "NAME: cross-market model adaptation\nWHY: By adapting the model across different linguistic markets, it can better generalize and share information effectively across various language pairs, thus improving translation quality and enabling more effective use of shared parameters and vocabulary."
+  },
+  {
+    "qid": 115,
+    "condition": "band_far",
+    "name": "representation learning",
+    "why": "Combining representation learning can capture nuanced differences between original and manipulated news articles by learning robust textual representations that highlight discrepancies introduced by entity manipulations.",
+    "raw": "NAME: representation learning\nWHY: Combining representation learning can capture nuanced differences between original and manipulated news articles by learning robust textual representations that highlight discrepancies introduced by entity manipulations."
+  },
+  {
+    "qid": 116,
+    "condition": "band_far",
+    "name": "type-based vsm",
+    "why": "Combining type-based vector space models can enable automatic dialog evaluation by capturing semantic similarities between dialog responses without requiring extensive human annotations.",
+    "raw": "NAME: type-based vsm\nWHY: Combining type-based vector space models can enable automatic dialog evaluation by capturing semantic similarities between dialog responses without requiring extensive human annotations."
+  },
+  {
+    "qid": 117,
+    "condition": "band_far",
+    "name": "Learning with Unlabeled Data",
+    "why": "Combining learning with unlabeled data enhances XLM-R's ability to leverage vast amounts of monolingual data for improved cross-lingual alignment and representation quality.",
+    "raw": "NAME: Learning with Unlabeled Data\nWHY: Combining learning with unlabeled data enhances XLM-R's ability to leverage vast amounts of monolingual data for improved cross-lingual alignment and representation quality."
+  },
+  {
+    "qid": 118,
+    "condition": "band_far",
+    "name": "External Knowledge",
+    "why": "Incorporating external knowledge into the copywriting generation process can provide richer, more detailed product descriptions that highlight key features and benefits, thereby enhancing user engagement and conversion rates.",
+    "raw": "NAME: External Knowledge\nWHY: Incorporating external knowledge into the copywriting generation process can provide richer, more detailed product descriptions that highlight key features and benefits, thereby enhancing user engagement and conversion rates."
+  },
+  {
+    "qid": 119,
+    "condition": "band_far",
+    "name": "Decoder Integration",
+    "why": "Integrating a sophisticated decoder can enable the model to generate coherent and engaging product descriptions by focusing on the nuanced aspects of product characteristics, thereby improving the quality of automatically generated advertising copy.",
+    "raw": "NAME: Decoder Integration\nWHY: Integrating a sophisticated decoder can enable the model to generate coherent and engaging product descriptions by focusing on the nuanced aspects of product characteristics, thereby improving the quality of automatically generated advertising copy."
+  },
+  {
+    "qid": 120,
+    "condition": "band_far",
+    "name": "Closure State",
+    "why": "Combining closure state with prompting algorithms can help create coherent and contextually appropriate instructional prompts that are easier for language models to follow by ensuring that prompts are logically complete and self-contained.",
+    "raw": "NAME: Closure State\nWHY: Combining closure state with prompting algorithms can help create coherent and contextually appropriate instructional prompts that are easier for language models to follow by ensuring that prompts are logically complete and self-contained."
+  },
+  {
+    "qid": 121,
+    "condition": "band_far",
+    "name": "Approximate Inference Procedures",
+    "why": "Combining approximate inference procedures can enable more flexible and robust learning of domain-related contextualized representations by better capturing the uncertainty and variability across different domains.",
+    "raw": "NAME: Approximate Inference Procedures\nWHY: Combining approximate inference procedures can enable more flexible and robust learning of domain-related contextualized representations by better capturing the uncertainty and variability across different domains."
+  },
+  {
+    "qid": 122,
+    "condition": "band_far",
+    "name": "feature-based representation",
+    "why": "Combining feature-based representation with machine reading can enhance the model's ability to accurately capture and utilize textual evidence, thereby reducing hallucination and improving faithfulness in generated answers.",
+    "raw": "NAME: feature-based representation\nWHY: Combining feature-based representation with machine reading can enhance the model's ability to accurately capture and utilize textual evidence, thereby reducing hallucination and improving faithfulness in generated answers."
+  },
+  {
+    "qid": 123,
+    "condition": "band_far",
+    "name": "Deep Adversarial Learning",
+    "why": "Combining deep adversarial learning with substructure distribution projection can generate realistic \"soft silver labels\" by training a model to mimic the distribution of high-quality labeled data while improving the projection accuracy between domains.",
+    "raw": "NAME: Deep Adversarial Learning\nWHY: Combining deep adversarial learning with substructure distribution projection can generate realistic \"soft silver labels\" by training a model to mimic the distribution of high-quality labeled data while improving the projection accuracy between domains."
+  },
+  {
+    "qid": 124,
+    "condition": "band_far",
+    "name": "dot1",
+    "why": "Combining dot1 with NLP classifiers can improve posterior calibration without sacrificing classification accuracy by leveraging its adaptive recalibration technique specifically designed for neural network outputs.",
+    "raw": "NAME: dot1\nWHY: Combining dot1 with NLP classifiers can improve posterior calibration without sacrificing classification accuracy by leveraging its adaptive recalibration technique specifically designed for neural network outputs."
+  },
+  {
+    "qid": 125,
+    "condition": "band_far",
+    "name": "information gain expectation",
+    "why": "Combining information gain expectation can help identify the most relevant visual and textual features by quantifying the importance of each feature in aligning medical images with radiology reports, thereby improving the accuracy and relevance of generated reports.",
+    "raw": "NAME: information gain expectation\nWHY: Combining information gain expectation can help identify the most relevant visual and textual features by quantifying the importance of each feature in aligning medical images with radiology reports, thereby improving the accuracy and relevance of generated reports."
+  },
+  {
+    "qid": 126,
+    "condition": "band_far",
+    "name": "multi-type multi-span network",
+    "why": "Combining a multi-type multi-span network can effectively capture complex cross-modal relationships between medical images and textual descriptions, improving the accuracy and relevance of generated radiology reports without requiring explicit alignment annotations.",
+    "raw": "NAME: multi-type multi-span network\nWHY: Combining a multi-type multi-span network can effectively capture complex cross-modal relationships between medical images and textual descriptions, improving the accuracy and relevance of generated radiology reports without requiring explicit alignment annotations."
+  },
+  {
+    "qid": 127,
+    "condition": "band_far",
+    "name": "Multimodal Learning",
+    "why": "Combining multimodal learning with variational autoencoders (VAEs) can enhance isotropy by leveraging multiple data types to better utilize the representation space, leading to more evenly distributed embeddings.",
+    "raw": "NAME: Multimodal Learning\nWHY: Combining multimodal learning with variational autoencoders (VAEs) can enhance isotropy by leveraging multiple data types to better utilize the representation space, leading to more evenly distributed embeddings."
+  },
+  {
+    "qid": 128,
+    "condition": "band_far",
+    "name": "Transfer Learning (TL)",
+    "why": "Combining transfer learning with BEEDS leverages pre-trained models on large datasets to improve the accuracy and efficiency of event structure extraction from biomedical literature.",
+    "raw": "NAME: Transfer Learning (TL)\nWHY: Combining transfer learning with BEEDS leverages pre-trained models on large datasets to improve the accuracy and efficiency of event structure extraction from biomedical literature."
+  },
+  {
+    "qid": 129,
+    "condition": "band_far",
+    "name": "Junction Tree Algorithm",
+    "why": "The Junction Tree Algorithm can be adapted to model dependencies between words in shuffled text, thereby enabling the capture and utilization of word order information through its graphical model framework.",
+    "raw": "NAME: Junction Tree Algorithm\nWHY: The Junction Tree Algorithm can be adapted to model dependencies between words in shuffled text, thereby enabling the capture and utilization of word order information through its graphical model framework."
+  },
+  {
+    "qid": 130,
+    "condition": "band_far",
+    "name": "modality annotations",
+    "why": "Combining modality annotations with Twitter NLP preprints allows for the structured tagging of diverse data types, enhancing the analysis and integration of multi-modal information in NLP research dissemination.",
+    "raw": "NAME: modality annotations\nWHY: Combining modality annotations with Twitter NLP preprints allows for the structured tagging of diverse data types, enhancing the analysis and integration of multi-modal information in NLP research dissemination."
+  },
+  {
+    "qid": 131,
+    "condition": "band_far",
+    "name": "classification of filipino speech rhythm",
+    "why": "Combining the classification of Filipino speech rhythm can provide a nuanced understanding of linguistic properties, thereby addressing methodological limitations by offering a more granular analysis of speech patterns.",
+    "raw": "NAME: classification of filipino speech rhythm\nWHY: Combining the classification of Filipino speech rhythm can provide a nuanced understanding of linguistic properties, thereby addressing methodological limitations by offering a more granular analysis of speech patterns."
+  },
+  {
+    "qid": 132,
+    "condition": "band_far",
+    "name": "Multimodal Automatic and Human Evaluation Schema",
+    "why": "Combining this schema with NER models allows for both automated detection and human verification, improving accuracy in identifying ambiguous names within the noisy text of escort ads.",
+    "raw": "NAME: Multimodal Automatic and Human Evaluation Schema\nWHY: Combining this schema with NER models allows for both automated detection and human verification, improving accuracy in identifying ambiguous names within the noisy text of escort ads."
+  },
+  {
+    "qid": 133,
+    "condition": "band_far",
+    "name": "Automation Rules",
+    "why": "Combining automation rules can enable the seamless integration of task-oriented functionalities within a chit-chat framework, allowing the dialogue system to switch contexts naturally and efficiently based on user input.",
+    "raw": "NAME: Automation Rules\nWHY: Combining automation rules can enable the seamless integration of task-oriented functionalities within a chit-chat framework, allowing the dialogue system to switch contexts naturally and efficiently based on user input."
+  },
+  {
+    "qid": 134,
+    "condition": "band_far",
+    "name": "subsequential transducers",
+    "why": "Combining subsequential transducers can enable the unified management of both chit-chat and task-oriented dialogue flows, allowing for a seamless transition between casual conversation and task execution within the same dialogue system.",
+    "raw": "NAME: subsequential transducers\nWHY: Combining subsequential transducers can enable the unified management of both chit-chat and task-oriented dialogue flows, allowing for a seamless transition between casual conversation and task execution within the same dialogue system."
+  },
+  {
+    "qid": 135,
+    "condition": "band_far",
+    "name": "contextualised word embeddings",
+    "why": "Combining contextualised word embeddings can enable diverse hidden representations within each model of the ensemble while maintaining efficiency, thereby preserving the benefits of model diversity without significantly increasing memory and inference costs.",
+    "raw": "NAME: contextualised word embeddings\nWHY: Combining contextualised word embeddings can enable diverse hidden representations within each model of the ensemble while maintaining efficiency, thereby preserving the benefits of model diversity without significantly increasing memory and inference costs."
+  },
+  {
+    "qid": 136,
+    "condition": "band_far",
+    "name": "Mapped Embedding",
+    "why": "Combining mapped embedding with personality trait information allows for the generation of responses that are tailored to reflect specific personality characteristics, thus creating more personalized and nuanced conversational interactions.",
+    "raw": "NAME: Mapped Embedding\nWHY: Combining mapped embedding with personality trait information allows for the generation of responses that are tailored to reflect specific personality characteristics, thus creating more personalized and nuanced conversational interactions."
+  },
+  {
+    "qid": 137,
+    "condition": "band_far",
+    "name": "qa tempeval",
+    "why": "Combining qa tempeval with pretrained language models can create more challenging temporal reasoning tasks, thereby enhancing natural language understanding.",
+    "raw": "NAME: qa tempeval\nWHY: Combining qa tempeval with pretrained language models can create more challenging temporal reasoning tasks, thereby enhancing natural language understanding."
+  },
+  {
+    "qid": 138,
+    "condition": "band_far",
+    "name": "budgeted submodular maximization problem",
+    "why": "Combining the budgeted submodular maximization problem can help prioritize and select the most informative samples for continual learning, thus mitigating catastrophic forgetting while improving dialog state tracking over time.",
+    "raw": "NAME: budgeted submodular maximization problem\nWHY: Combining the budgeted submodular maximization problem can help prioritize and select the most informative samples for continual learning, thus mitigating catastrophic forgetting while improving dialog state tracking over time."
+  },
+  {
+    "qid": 139,
+    "condition": "band_far",
+    "name": "Data Rejuvenation",
+    "why": "Combining data rejuvenation with smoothed token representations from a pre-trained masked language model can improve text classification tasks by continuously refreshing and expanding the training data, thereby enhancing the model's ability to generalize and classify texts accurately.",
+    "raw": "NAME: Data Rejuvenation\n\nWHY: Combining data rejuvenation with smoothed token representations from a pre-trained masked language model can improve text classification tasks by continuously refreshing and expanding the training data, thereby enhancing the model's ability to generalize and classify texts accurately."
+  },
+  {
+    "qid": 140,
+    "condition": "band_far",
+    "name": "g2lc",
+    "why": "Combining g2lc with multi-task learning can enhance the contextual understanding of entities in biomedical texts, thereby improving named entity recognition accuracy.",
+    "raw": "NAME: g2lc\nWHY: Combining g2lc with multi-task learning can enhance the contextual understanding of entities in biomedical texts, thereby improving named entity recognition accuracy."
+  },
+  {
+    "qid": 141,
+    "condition": "band_far",
+    "name": "robust neural classifier",
+    "why": "Combining a robust neural classifier with contextualized embedding metrics can better distinguish high-quality AMR-to-text generation, mitigating issues of excess credit and overfitting while enhancing flexibility and reducing repetitiveness.",
+    "raw": "NAME: robust neural classifier\nWHY: Combining a robust neural classifier with contextualized embedding metrics can better distinguish high-quality AMR-to-text generation, mitigating issues of excess credit and overfitting while enhancing flexibility and reducing repetitiveness."
+  },
+  {
+    "qid": 142,
+    "condition": "band_far",
+    "name": "Recurrent Neural Network",
+    "why": "Combining a recurrent neural network can effectively analyze and predict relevant articles by understanding sequential patterns in text data, enhancing content recommendation for writers.",
+    "raw": "NAME: Recurrent Neural Network\nWHY: Combining a recurrent neural network can effectively analyze and predict relevant articles by understanding sequential patterns in text data, enhancing content recommendation for writers."
+  },
+  {
+    "qid": 143,
+    "condition": "band_far",
+    "name": "Semantically Typed Relational Triples",
+    "why": "Combining semantically typed relational triples can help capture nuanced relationships and contexts in social media texts, thereby improving the detection of imbalanced classes like offensive content amidst diverse and unstructured data.",
+    "raw": "NAME: Semantically Typed Relational Triples\nWHY: Combining semantically typed relational triples can help capture nuanced relationships and contexts in social media texts, thereby improving the detection of imbalanced classes like offensive content amidst diverse and unstructured data."
+  },
+  {
+    "qid": 144,
+    "condition": "band_far",
+    "name": "Acquisition Systems",
+    "why": "Combining acquisition systems can automate the collection and annotation of Nepal Bhasa complement clauses, significantly speeding up the documentation process for this endangered language.",
+    "raw": "NAME: Acquisition Systems\nWHY: Combining acquisition systems can automate the collection and annotation of Nepal Bhasa complement clauses, significantly speeding up the documentation process for this endangered language."
+  },
+  {
+    "qid": 145,
+    "condition": "band_far",
+    "name": "Generalized Maximum Spanning Arborescence Problem",
+    "why": "Combining it can help optimize the segmentation and feature labeling processes, reducing time intensity and improving consistency in morphological fieldwork annotation.",
+    "raw": "NAME: Generalized Maximum Spanning Arborescence Problem\nWHY: Combining it can help optimize the segmentation and feature labeling processes, reducing time intensity and improving consistency in morphological fieldwork annotation."
+  },
+  {
+    "qid": 146,
+    "condition": "band_far",
+    "name": "deeply embedded knowledge representation & reasoning",
+    "why": "Combining deeply embedded knowledge representation & reasoning allows for the creation of structured and rhyming lyrics that adhere to specific format constraints and melodic requirements, thereby meeting the nuanced demands of Chinese popular song lyric generation.",
+    "raw": "NAME: deeply embedded knowledge representation & reasoning\nWHY: Combining deeply embedded knowledge representation & reasoning allows for the creation of structured and rhyming lyrics that adhere to specific format constraints and melodic requirements, thereby meeting the nuanced demands of Chinese popular song lyric generation."
+  },
+  {
+    "qid": 147,
+    "condition": "band_far",
+    "name": "Neural Sequence Labeling",
+    "why": "Combining neural sequence labeling with a hierarchical or multi-level architecture can effectively handle the large number of entity types and the long-tail distribution of training examples, improving vaccine side-effect detection accuracy.",
+    "raw": "NAME: Neural Sequence Labeling\nWHY: Combining neural sequence labeling with a hierarchical or multi-level architecture can effectively handle the large number of entity types and the long-tail distribution of training examples, improving vaccine side-effect detection accuracy."
+  },
+  {
+    "qid": 148,
+    "condition": "band_far",
+    "name": "Interactive Learning Approach",
+    "why": "Combining it allows for direct engagement with speakers, enhancing resource development through active participation and feedback.",
+    "raw": "NAME: Interactive Learning Approach\nWHY: Combining it allows for direct engagement with speakers, enhancing resource development through active participation and feedback."
+  },
+  {
+    "qid": 149,
+    "condition": "band_far",
+    "name": "Sentence-BERT (SBERT)",
+    "why": "Combining SBERT with a fine-tuned bi-encoder architecture can effectively reduce computational complexity while maintaining high performance in identifying paraphrases due to its robust sentence embedding capabilities.",
+    "raw": "NAME: Sentence-BERT (SBERT)\nWHY: Combining SBERT with a fine-tuned bi-encoder architecture can effectively reduce computational complexity while maintaining high performance in identifying paraphrases due to its robust sentence embedding capabilities."
+  },
+  {
+    "qid": 150,
+    "condition": "band_far",
+    "name": "Continual Language Learning",
+    "why": "Combining continual language learning with the well-calibrated neural model can enable the model to adapt and improve its performance on NLU tasks over time, thereby enhancing its confidence and accuracy alignment.",
+    "raw": "NAME: Continual Language Learning\nWHY: Combining continual language learning with the well-calibrated neural model can enable the model to adapt and improve its performance on NLU tasks over time, thereby enhancing its confidence and accuracy alignment."
+  },
+  {
+    "qid": 151,
+    "condition": "band_far",
+    "name": "Transformation-based Paradigm",
+    "why": "Combining the transformation-based paradigm allows for the manipulation of input data to simulate hypothetical scenarios, thereby enhancing the model's ability to perform counterfactual reasoning and improve performance on hypothetical questions.",
+    "raw": "NAME: Transformation-based Paradigm\nWHY: Combining the transformation-based paradigm allows for the manipulation of input data to simulate hypothetical scenarios, thereby enhancing the model's ability to perform counterfactual reasoning and improve performance on hypothetical questions."
+  },
+  {
+    "qid": 152,
+    "condition": "band_far",
+    "name": "selfore",
+    "why": "Combining selfore with pre-trained language models can generate more realistic and robust augmented data by focusing on self-supervised learning methods that enhance the model's ability to understand natural language variations, thus improving its robustness against adversarial attacks.",
+    "raw": "NAME: selfore\nWHY: Combining selfore with pre-trained language models can generate more realistic and robust augmented data by focusing on self-supervised learning methods that enhance the model's ability to understand natural language variations, thus improving its robustness against adversarial attacks."
+  },
+  {
+    "qid": 153,
+    "condition": "band_far",
+    "name": "Tracing Facility",
+    "why": "Combining a tracing facility can enable detailed tracking of visual and phonological patterns, thereby improving the detection and correction of misspelled Chinese characters by capturing their specific nuances and relationships.",
+    "raw": "NAME: Tracing Facility\n\nWHY: Combining a tracing facility can enable detailed tracking of visual and phonological patterns, thereby improving the detection and correction of misspelled Chinese characters by capturing their specific nuances and relationships."
+  },
+  {
+    "qid": 154,
+    "condition": "band_far",
+    "name": "multilayered analysis system",
+    "why": "Combining a multilayered analysis system can help in processing and aligning diverse linguistic and visual features across multiple languages, thereby improving latent multilingual multimodal misalignment.",
+    "raw": "NAME: multilayered analysis system\nWHY: Combining a multilayered analysis system can help in processing and aligning diverse linguistic and visual features across multiple languages, thereby improving latent multilingual multimodal misalignment."
+  },
+  {
+    "qid": 155,
+    "condition": "band_far",
+    "name": "Key Information Guide Network (KIGN)",
+    "why": "KIGN can be adapted to highlight and preserve critical word dependencies and structures, thereby improving the neural model's sensitivity to word order.",
+    "raw": "NAME: Key Information Guide Network (KIGN)\nWHY: KIGN can be adapted to highlight and preserve critical word dependencies and structures, thereby improving the neural model's sensitivity to word order."
+  },
+  {
+    "qid": 156,
+    "condition": "band_far",
+    "name": "Adversarial Learning Approach",
+    "why": "By using an adversarial learning approach, we can train a model to generate positive reframes that not only preserve meaning but also effectively deceive a sentiment classifier, ensuring the semantic richness and accuracy of the reframed text.",
+    "raw": "NAME: Adversarial Learning Approach\nWHY: By using an adversarial learning approach, we can train a model to generate positive reframes that not only preserve meaning but also effectively deceive a sentiment classifier, ensuring the semantic richness and accuracy of the reframed text."
+  },
+  {
+    "qid": 157,
+    "condition": "band_far",
+    "name": "knowledge based approach",
+    "why": "Combining a knowledge-based approach allows for leveraging existing semantic and structural knowledge to infer appropriate responses for novel meaning representations, thereby improving pseudo-response selection in few-shot scenarios.",
+    "raw": "NAME: knowledge based approach\nWHY: Combining a knowledge-based approach allows for leveraging existing semantic and structural knowledge to infer appropriate responses for novel meaning representations, thereby improving pseudo-response selection in few-shot scenarios."
+  },
+  {
+    "qid": 158,
+    "condition": "band_far",
+    "name": "Embedding Learning Procedure",
+    "why": "Combining an embedding learning procedure with multimodal inputs can effectively capture the semantic and temporal relationships between events, thereby improving the sequencing of unordered procedural instructions.",
+    "raw": "NAME: Embedding Learning Procedure\n\nWHY: Combining an embedding learning procedure with multimodal inputs can effectively capture the semantic and temporal relationships between events, thereby improving the sequencing of unordered procedural instructions."
+  },
+  {
+    "qid": 159,
+    "condition": "band_far",
+    "name": "collexeme analysis",
+    "why": "Combining collexeme analysis with interpolation-based regularization can enhance similarity measures by capturing nuanced contextual relationships between generated virtual training samples.",
+    "raw": "NAME: collexeme analysis\nWHY: Combining collexeme analysis with interpolation-based regularization can enhance similarity measures by capturing nuanced contextual relationships between generated virtual training samples."
+  }
+]

@@ -1,0 +1,61 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\para{The ingredients are not the lever; the operator is.} The submitter's intuition---inventions are
+recombinations of existing elements---survives, but our results sharpen what ``a smarter way to
+combine'' must mean. For a strong modern LLM, the \emph{naive} smarter-way (retrieve relevant atoms,
+inject them, ask to recombine) is not smarter: it lowers fidelity to what real inventors did, lowers
+feasibility, and reduces idea diversity, all through anchoring. The model's own parametric knowledge
+already encodes the atoms; spoon-feeding a subset narrows its search rather than widening it. This is
+positive evidence that prior systems' reported gains \citep{wang2024scimon, baek2024researchagent,
+lu2024combinatorial} come from their \emph{structure}---multi-level abstraction, novelty loops,
+reviewing agents---not from retrieval-and-recombine. Experiment~4 confirms this directly: a minimal
+structured operator is the only condition that lifts judged novelty above free generation and
+de-anchors completely, vindicating the core intuition at the level that matters.
+
+\para{Why structure works, and what it costs.} Abstracting each atom to a transferable principle and
+hiding the surface strings removes the very handle the model was fixating on; recombining at the
+principle level and self-critiquing then yields proposals that are genuinely further from existing
+knowledge yet still on-topic. The catch is a clean novelty--feasibility frontier: the same tradeoff we
+see \emph{across retrieval distance} (Experiment~2) reappears \emph{across operator sophistication}
+(Experiment~4). Untuned, deliberate inventiveness arrives as novelty traded for feasibility. This is
+the constructive form of the open problem: ``systematizing invention'' reduces to an optimization on
+this frontier with a feasibility signal in the loop---a far more tractable, well-posed target than
+blind trial and error.
+
+\para{The novelty knob is real but must be aimed.} Cross-domain reach moves embedding-novelty
+monotonically ($\rho{=}0.85$), but uncontrolled reach buys novelty that is off-topic, not useful: both
+fidelity and human-proxy judgments fall, and the judge does not credit the embedding gain. A
+systematized inventor must optimize \emph{useful} novelty, which requires a novelty metric that tracks
+human judgment---an open problem highlighted by \textsc{RINoBench} \citep{schopf2026rinobench} and
+visible in our own divergence between embedding and judged novelty.
+
+\para{Error analysis and surprises.} \Direct fails by occasionally over-elaborating impressive but
+unfaithful names; \Naive fails by verbatim atom-copying when no supplied atom fits, and by off-problem
+drift when all atoms are far. Two findings surprised us. First, the random-atom control was not much
+worse than relevant on most metrics---the damage comes from injecting atoms \emph{at all}, not just
+irrelevant ones. Second, naive recombination makes outputs \emph{more grounded} (novelty-vs-context
+$0.16$ vs.\ $0.28$), the opposite of the ``creative recombination'' intuition.
+
+\para{Limitations.} (i) Experiments~1--3 tested only the simplest operator; Experiment~4's structured
+operator is still a \emph{minimal} version of leading pipelines---one critique round, no iterative
+novelty loop, no multi-agent review. A full structured pipeline, and tuning the
+novelty--feasibility tradeoff it exposes, is the clearest next step. (ii) Findings now replicate across
+\qwensm and \qwenlg and across a same-family and a different-family judge (\gemini), but both
+generators are Qwen; a non-Qwen generator would further test external validity. (iii) Experiment~4's
+OpenRouter generations are real but not guaranteed bit-identical under a fixed seed; all analysis over
+the saved outputs is deterministic and effect sizes are large ($\rbc$ $0.6$--$0.9$), so they are
+unlikely to be sampling noise. (iv) The leakage filter deliberately excludes the true target, biasing
+recombination toward near-but-not-the-answer atoms---this is the realistic invention setting and the
+mechanism of interest, not an artifact. (v) Qwen may have seen these mostly pre-2023 papers, but the
+design is relative (all conditions equally exposed), so contamination largely cancels in the
+contrasts, and novelty/distinctness use no ground truth. (vi) Single dataset and short-phrase
+embeddings (\specter compresses to $0.7$--$0.8$, hence we add \mpnet); cross-dataset replication is
+future work.
+
+\para{Broader implications.} If invention is a directed optimization rather than blind search, the
+practical recipe is clear: do not merely retrieve ingredients into the prompt---abstract them, hide
+their surface forms to avoid fixation, recombine at the principle level, and then optimize on the
+novelty--feasibility frontier with a utility constraint. The same caution applies to automated
+discovery tools: embedding-novelty alone rewards off-topic drift, so deployed systems need
+human-aligned novelty and feasibility signals before their ``novel'' proposals are trusted.

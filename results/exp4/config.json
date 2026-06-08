@@ -1,0 +1,26 @@
+{
+  "experiment": "Exp4 - structured recombination operator",
+  "seed": 42,
+  "generator_model": "qwen/qwen-2.5-72b-instruct (via OpenRouter)",
+  "judge_model": "google/gemini-2.5-flash (via OpenRouter; DIFFERENT family from generator)",
+  "embedding_models": [
+    "sentence-transformers/allenai-specter",
+    "sentence-transformers/all-mpnet-base-v2"
+  ],
+  "dataset": "SciMON LBD (forward=False subset) - same 160 instances + same retrieval as prior study",
+  "n_instances": 160,
+  "generation_temperature": 0.7,
+  "max_tokens": 180,
+  "conditions": [
+    "direct",
+    "recombine_relevant (naive)",
+    "recombine_structured (abstract->recombine->critique)"
+  ],
+  "structured_operator": {
+    "stepA": "abstract each of 6 near atoms to transferable principle",
+    "stepB": "principle-level recombination, surface atoms HIDDEN (de-anchor), analogical transfer",
+    "stepC": "self-critique + anti-echo + feasibility revise"
+  },
+  "note": "Prior study (results/) used local Qwen2.5-32B; weights no longer cached + overlay disk full, so Exp4 uses OpenRouter (sanctioned by domain guidance). All outputs are REAL model generations.",
+  "reproducibility_caveat": "OpenRouter providers do not guarantee deterministic decoding even with seed+temp; analysis over saved outputs is fully deterministic."
+}

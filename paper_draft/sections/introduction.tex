@@ -1,0 +1,77 @@
+\section{Introduction}
+\label{sec:intro}
+
+Invention has long looked like luck. New materials, medicines, and alloys arrive after a slow,
+expensive search over what one might combine with what. A recurring intuition---from Boden's
+taxonomy of creativity \citep{boden2004creative} to modern idea-generation agents---is that this
+search is not magic but \emph{combinatorial}: every new invention is, at bottom, the right
+combination of elements that already exist. If that is true, then the bottleneck was never the raw
+ingredients; it was the lack of a smarter way to combine them. An artificial inventor that
+represents existing knowledge as \emph{atomic building blocks} and \emph{deliberately recombines}
+them should then out-invent one that generates from scratch---turning discovery from blind
+trial and error into a directed, systematizable process.
+
+Large language models make this testable for the first time. Every leading idea-generation system
+follows the same pipeline---\emph{atomize a literature into reusable units, retrieve distant ones,
+recombine, score for novelty and utility, and iterate} \citep{wang2024scimon, baek2024researchagent,
+lu2024combinatorial, scideator2024}---and reports gains over direct generation. Yet the field rests
+on an untested causal premise. {\bf Is it the ingredients or the operator that matters?} The systems
+that win bundle retrieval together with heavy machinery (multi-level abstraction, novelty-optimization
+loops, reviewing agents), so we cannot tell whether handing a capable model the relevant existing
+atoms is what helps, or whether the structured operator around them is doing the work. The causal
+contribution of relevant-atom recombination, isolated against a random-atom control on data where
+the real invention is known, has rarely been measured \citep{baek2024researchagent, si2024novel}.
+
+We close that gap. We operationalize ``invention $=$ recombination of existing atoms'' literally on
+\scimon \citep{wang2024scimon}, a literature-based-discovery dataset in which each instance is a
+real \emph{(problem, ``used for'', target concept)} link mined from a published paper---so the
+target concept is exactly what real researchers invented. We mine $40{,}000$ atomic concepts from
+the training split, retrieve the most relevant ones for each held-out problem (with the answer and
+its near-duplicates filtered out to prevent leakage), and compare three matched conditions:
+\Direct (no atoms; the trial-and-error baseline), \Relevant (recombine the retrieved atoms), and
+\Random (recombine random atoms; the priming control). We measure not only judged quality but
+\emph{recombination fidelity}---how close the proposal is to the real invention---and idea
+\emph{distinctness} under over-generation.
+
+Our first result is negative and sharp. {\bf Naively handing a strong model the relevant atoms does
+not make it a better inventor}---it makes it worse. Relevant-atom recombination significantly lowers
+feasibility ($6.30$ vs.\ $6.86$ for \Direct, $\pholm{=}3\times10^{-8}$), lowers fidelity to the real
+invention ($0.206$ vs.\ $0.233$ in \mpnet cosine, $\pholm{=}0.043$), and collapses idea diversity
+($0.129$ vs.\ $0.206$ distinct rate, $p{=}6\times10^{-7}$). The mechanism is \emph{anchoring}: the
+model literally copied one of the six supplied atoms in $20\%$ of cases versus $1\%$ at baseline---a
+textbook case of design fixation. Reaching for more distant atoms is a genuine novelty knob
+(embedding-novelty rises monotonically, $\rho{=}0.85$), but the extra ``novelty'' is off-topic drift
+that human-proxy judges do not credit.
+
+This diagnosis points to the real lever. We build a {\bf structured recombination operator}---abstract
+each retrieved atom to its transferable principle, recombine at the principle level with the surface
+atom strings hidden (the key de-anchoring move), then self-critique for feasibility and reject mere
+renames---and re-run the identical contrasts on a \emph{second, larger} model (\qwenlg) judged by a
+\emph{different-family} model (\gemini), which doubles as a cross-model and cross-judge robustness
+check. Structure changes the outcome: it completely eliminates anchoring (echo $15.6\%\to0\%$,
+McNemar $p{=}6\times10^{-8}$) and is the \emph{only} condition that makes the model genuinely more
+inventive---judged novelty $6.62$ vs.\ $5.97$ for \Direct ($\rbc{=}{+}0.83$, $\pholm{=}4\times10^{-12}$),
+proposals further from all known atoms---while preserving relevance and erasing the fidelity penalty.
+The price is feasibility ($6.96$ vs.\ $7.81$, $\rbc{=}{-}0.89$, $\pholm{=}4\times10^{-15}$): the
+operator moves the model along a novelty--feasibility frontier rather than dominating the baseline.
+
+\para{Contributions.}
+\begin{itemize}[leftmargin=*,itemsep=1pt,topsep=2pt]
+    \item We give the first clean causal test of the recombination hypothesis on a ground-truth
+    invention testbed, with a random-atom control, and show that naive atomic recombination
+    \emph{loses} to undirected generation on fidelity, feasibility, and diversity for a strong
+    modern LLM.
+    \item We identify and quantify the mechanism---retrieval \emph{anchoring} (design fixation),
+    a $20\%$-vs-$1\%$ atom-copying rate---and show that cross-domain reach trades useful utility
+    for off-topic, judge-discredited novelty.
+    \item We propose a structured recombination operator (abstract $\to$ principle-recombine $\to$
+    critique) that completely de-anchors the model and is the only condition to raise judged novelty
+    above free generation while preserving relevance, demonstrating that prior systems' gains come
+    from \emph{structure}, not retrieval.
+    \item We replicate every finding across two models and two judge families, and characterize the
+    residual open problem as an explicit \emph{novelty--feasibility frontier} the operator exposes.
+\end{itemize}
+
+\noindent The rest of the paper reviews related work (\secref{sec:related}), details the testbed,
+operators, and metrics (\secref{sec:method}), reports the four experiments (\secref{sec:results}),
+and discusses interpretation and limits (\secref{sec:discussion}).

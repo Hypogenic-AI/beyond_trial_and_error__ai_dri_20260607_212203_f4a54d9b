@@ -1,0 +1,222 @@
+\section{Results}
+\label{sec:results}
+
+We organize results around four hypotheses. Experiments~1--3 test the \emph{naive} operator on
+\qwensm: H1 (does relevant-atom recombination beat direct generation?), H2 (cross-domain reach
+tradeoff), and H3 (distinctness under over-generation). Experiment~4 tests H4 (does a \emph{structured}
+operator cross the baseline?) on \qwenlg with a different-family judge. \tabref{tab:summary} reports
+condition means for Experiments~1--3.
+
+\begin{table}[t]
+    \centering
+    \caption{Condition means on \scimon ($N{=}160$). Higher is better for all columns except that
+    fidelity measures closeness to the real invention. Best per column in \textbf{bold}. Naive
+    recombination (\Relevant) never wins; \Direct leads on fidelity, feasibility, and relevance.}
+    \label{tab:summary}
+    \resizebox{\textwidth}{!}{%
+    \begin{tabular}{@{}lcccccc@{}}
+        \toprule
+        \textbf{Condition} & \textbf{Fid.\ \specter} & \textbf{Fid.\ \mpnet} & \textbf{Novelty vs ctx}
+        & \textbf{Judge Nov.} & \textbf{Judge Feas.} & \textbf{Judge Rel.} \\
+        \midrule
+        \Direct           & \textbf{0.777} & \textbf{0.233} & 0.284 & \textbf{6.67} & \textbf{6.86} & \textbf{7.56} \\
+        \Relevant         & 0.763 & 0.206 & 0.162 & 6.53 & 6.30 & 7.39 \\
+        \Random           & 0.770 & 0.181 & 0.317 & 6.60 & 6.14 & 7.02 \\
+        \BandMid          & 0.769 & 0.171 & 0.324 & 6.66 & 6.19 & 7.08 \\
+        \BandFar          & 0.741 & 0.155 & 0.390 & 6.66 & 6.16 & 6.95 \\
+        \bottomrule
+    \end{tabular}
+    }
+\end{table}
+
+\subsection{H1: relevant-atom recombination does not beat direct generation}
+The naive hypothesis is refuted. \tabref{tab:h1} gives the paired \Relevant-vs-\Direct contrasts.
+Recombination is \emph{significantly worse} on fidelity to the real invention ($0.206$ vs.\ $0.233$
+\mpnet cosine, $\pholm{=}0.043$) and on judged feasibility ($6.30$ vs.\ $6.86$, a large effect
+$\rbc{=}{-}0.68$, $\pholm{=}3\times10^{-8}$), and statistically tied on judged novelty and relevance.
+Its proposals are also far \emph{more grounded}, not more novel: novelty-vs-context falls from $0.284$
+to $0.162$ ($\rbc{=}{-}0.99$). Within the recombination regime, relevant atoms beat random ones only
+on judged relevance ($7.39$ vs.\ $7.02$, $\rbc{=}0.40$, $\pholm{=}0.005$)---as expected---but
+\emph{neither beats \Direct}. \Figref{fig:judge} and \figref{fig:embed} visualize the judged and
+embedding metrics.
+
+\begin{table}[t]
+    \centering
+    \caption{H1: \Relevant vs.\ \Direct (paired, $N{=}160$, Holm-corrected). Negative \rbc favors
+    \Direct. Naive recombination is significantly worse on fidelity and feasibility and far more
+    grounded (less novel), and never significantly better on any metric.}
+    \label{tab:h1}
+    \begin{tabular}{@{}lcccl@{}}
+        \toprule
+        \textbf{Metric} & \textbf{\Relevant} & \textbf{\Direct} & \textbf{\rbc} & \textbf{$\pholm$ / verdict} \\
+        \midrule
+        Fidelity (\mpnet)   & 0.206 & \textbf{0.233} & $-0.26$ & $0.043$~~recombine \emph{worse} \\
+        Fidelity (\specter) & 0.763 & \textbf{0.777} & $-0.24$ & $0.074$~~trend worse \\
+        Judge Feasibility   & 6.30  & \textbf{6.86}  & $-0.68$ & $3\times10^{-8}$~~recombine \emph{worse} \\
+        Judge Relevance     & 7.39  & \textbf{7.56}  & $-0.21$ & $0.34$~~n.s. \\
+        Judge Novelty       & 6.53  & \textbf{6.67}  & $-0.27$ & $0.24$~~n.s. \\
+        Novelty vs ctx      & 0.162 & \textbf{0.284} & $-0.99$ & $3\times10^{-26}$~~more grounded \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\para{Mechanism: retrieval anchoring (design fixation).} \Relevant's proposal literally contained one
+of the six supplied atoms in $20\%$ of cases, versus $1\%$ for \Direct (matched against the same,
+unshown atoms). The supplied atoms pull the model toward retrieved-but-suboptimal concepts. For
+instance, on a goal to debias prompts (true target ``beam search method''), the supplied atoms
+concerned question well-formedness; \Relevant echoed an off-target supplied atom (``Natural Question
+and Response Generation'') while \Direct proposed ``Counterfactual Data Augmentation''---an actually
+relevant debiasing method.
+
+\begin{figure}[t]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \includegraphics[width=\textwidth]{figures/fig1_judge_quality.png}
+        \caption{Judged quality (Novelty/Feasibility/Relevance).}
+        \label{fig:judge}
+    \end{subfigure}\hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \includegraphics[width=\textwidth]{figures/fig2_embedding_metrics.png}
+        \caption{Embedding fidelity and novelty.}
+        \label{fig:embed}
+    \end{subfigure}
+    \caption{Experiments~1--3 on \qwensm ($N{=}160$). \Direct (trial-and-error) leads on judged
+    feasibility and relevance and on embedding fidelity to the real invention; injecting atoms
+    (\Relevant, \Random) lowers both. The damage comes from injecting atoms at all, not merely from
+    irrelevant ones.}
+    \label{fig:exp1}
+\end{figure}
+
+\subsection{H2: cross-domain reach is a real but double-edged novelty knob}
+Reaching from \textsc{Near} to \textsc{Far} atoms (\tabref{tab:h2}) monotonically raises
+embedding-novelty ($\rho{=}{+}0.85$, $p{\approx}10^{-132}$) and monotonically lowers utility---fidelity
+($\rho{=}{-}0.14$) and judged relevance ($\rho{=}{-}0.20$)---the classic novelty--utility tradeoff.
+The twist: the \emph{judge does not perceive} the embedding-novelty gain (judged novelty is flat,
+$\rho{=}{+}0.08$, n.s.). The novelty of reaching far is largely off-topic drift, not useful novelty---a
+concrete instance of \textsc{RINoBench}'s warning \citep{schopf2026rinobench} that embedding and LLM
+novelty signals diverge. \Figref{fig:cross} shows the tradeoff.
+
+\begin{table}[t]
+    \centering
+    \caption{H2: cross-domain reach (Spearman trend over $N{=}160\times3$ bands). Distant atoms raise
+    embedding novelty while lowering fidelity and relevance; the judge does not register the novelty
+    gain.}
+    \label{tab:h2}
+    \begin{tabular}{@{}lcccccc@{}}
+        \toprule
+        \textbf{Metric} & \textbf{Near} & \textbf{Mid} & \textbf{Far} & \textbf{$\rho$} & \textbf{$p$} \\
+        \midrule
+        Novelty vs ctx (embed) & 0.162 & 0.324 & 0.390 & $+0.85$ & $10^{-132}$ \\
+        Fidelity (\mpnet)      & 0.206 & 0.171 & 0.155 & $-0.14$ & $0.002$ \\
+        Judge Relevance        & 7.39  & 7.08  & 6.95  & $-0.20$ & $10^{-5}$ \\
+        Judge Novelty          & 6.53  & 6.66  & 6.66  & $+0.08$ & $0.08$ (n.s.) \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\subsection{H3: recombination reduces, not increases, distinctness}
+Under over-generation ($M{=}8$, paired $n{=}60$), the distinct-idea rate is \emph{lower} for
+recombination: \Direct $0.206$ vs.\ \Relevant $0.129$ ($\rbc{=}{-}0.95$, $p{=}6\times10^{-7}$;
+\figref{fig:distinct}). Both are low---heavy duplication, echoing the $\sim$5\%-unique finding of
+\citet{si2024novel}---but the six shared atoms anchor all eight samples to the same handful of
+concepts, making recombination worse. H3 is refuted in the opposite direction.
+
+\begin{figure}[t]
+    \centering
+    \begin{subfigure}[b]{0.48\textwidth}
+        \includegraphics[width=\textwidth]{figures/fig3_crossdomain_tradeoff.png}
+        \caption{Cross-domain reach (H2).}
+        \label{fig:cross}
+    \end{subfigure}\hfill
+    \begin{subfigure}[b]{0.48\textwidth}
+        \includegraphics[width=\textwidth]{figures/fig4_distinctness.png}
+        \caption{Distinctness under over-generation (H3).}
+        \label{fig:distinct}
+    \end{subfigure}
+    \caption{\captiona Distant atoms raise embedding novelty but lower fidelity and relevance, and the
+    judge does not credit the novelty. \captionb Recombination produces \emph{fewer} distinct ideas
+    than \Direct because shared atoms anchor every sample.}
+    \label{fig:exp23}
+\end{figure}
+
+\subsection{Experiment 4: a structured operator is the lever---at a price}
+Experiments~1--3 diagnosed anchoring as the failure mode. Experiment~4 tests whether the
+\Structured operator (abstract $\to$ principle-recombine $\to$ critique) crosses the baseline, re-run
+on \qwenlg with a \gemini judge---also a cross-model, cross-judge robustness check. \tabref{tab:exp4}
+reports condition means.
+
+\begin{table}[t]
+    \centering
+    \caption{Experiment~4 on \qwenlg, judged by \gemini ($N{=}160$). Best per row in \textbf{bold}.
+    \Structured is the only operator that raises judged novelty and KB-novelty above \Direct and is
+    fully de-anchored, but it trades feasibility.}
+    \label{tab:exp4}
+    \begin{tabular}{@{}lccc@{}}
+        \toprule
+        \textbf{Metric} & \textbf{\Direct} & \textbf{\Naive} & \textbf{\Structured} \\
+        \midrule
+        Judge Novelty (1--10)     & 5.97  & 5.89  & \textbf{6.62} \\
+        Judge Feasibility         & \textbf{7.81} & 7.57 & 6.96 \\
+        Judge Relevance           & 8.28  & 8.12  & \textbf{8.33} \\
+        Fidelity to GT (\mpnet)   & \textbf{0.264} & 0.237 & 0.247 \\
+        Novelty vs KB ($1-\cos$)  & 0.041 & 0.023 & \textbf{0.066} \\
+        Anchoring / echo rate     & \textbf{0.00} & 0.156 & \textbf{0.00} \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\para{Finding 1: the naive failure replicates.} \Naive vs.\ \Direct reproduces Experiments~1--3 on a
+new model and judge: feasibility worse ($7.57$ vs.\ $7.81$, $\rbc{=}{-}0.49$, $\pholm{=}2.6\times10^{-3}$),
+no novelty gain ($5.89$ vs.\ $5.97$, n.s.), lower context/KB novelty, and anchoring $15.6\%$ vs.\ $0\%$
+($\pholm{=}8\times10^{-6}$). The central negative result is not an artifact of the $32$B model or
+self-judging.
+
+\para{Finding 2: structure eliminates anchoring.} Echo rate drops $15.6\%\to0\%$. On the paired echo
+flags, $25$ instances flipped naive-echo $\to$ structured-no-echo and $0$ flipped the other way
+(McNemar $p{=}6.0\times10^{-8}$). Hiding surface atoms and abstracting to principles works as designed:
+where \Naive copied the supplied atom ``Transferable Dialogue State Generator (TRADE),'' \Structured
+produced ``Dual-Intent Dialogue Engine.''
+
+\para{Finding 3: structure is the only operator that makes the model more inventive.} \tabref{tab:exp4struct}
+gives \Structured vs.\ \Direct. Judged novelty rises to $6.62$ from $5.97$ (a large effect
+$\rbc{=}{+}0.83$, $\pholm{=}4\times10^{-12}$) and proposals move further from all known atoms
+($\rbc{=}{+}0.63$, $\pholm{=}6\times10^{-11}$), \emph{while relevance is preserved} ($8.33$ vs.\ $8.28$,
+n.s.) and the fidelity gap becomes non-significant. \Structured also beats \Naive on novelty
+($\pholm{=}3\times10^{-13}$) and relevance ($\pholm{=}0.015$), confirming the gain comes from structure,
+not atoms.
+
+\para{Finding 4: the price is feasibility.} The one thing structure does not buy is feasibility
+($6.96$ vs.\ $7.81$, a large effect $\rbc{=}{-}0.89$, $\pholm{=}4\times10^{-15}$). The same
+novelty--utility tradeoff that Experiment~2 found \emph{across retrieval distance} reappears
+\emph{across operator sophistication}: the deliberate inventiveness is real but lands further out on a
+frontier where ideas are more original and harder to execute (\figref{fig:exp4}).
+
+\begin{table}[t]
+    \centering
+    \caption{\Structured vs.\ \Direct (paired, $N{=}160$, Holm-corrected). Positive \rbc favors
+    \Structured. It is significantly more novel and further from known atoms while preserving relevance
+    and erasing the fidelity penalty---at the cost of feasibility.}
+    \label{tab:exp4struct}
+    \begin{tabular}{@{}lcccl@{}}
+        \toprule
+        \textbf{Metric} & \textbf{\Structured} & \textbf{\Direct} & \textbf{\rbc} & \textbf{$\pholm$ / verdict} \\
+        \midrule
+        Judge Novelty     & \textbf{6.62} & 5.97 & $+0.83$ & $4\times10^{-12}$~~more novel \\
+        Novelty vs KB     & \textbf{0.066} & 0.041 & $+0.63$ & $6\times10^{-11}$~~further from known \\
+        Judge Relevance   & \textbf{8.33} & 8.28 & $+0.12$ & $1.0$~~preserved (n.s.) \\
+        Fidelity (\mpnet) & 0.247 & \textbf{0.264} & $-0.08$ & $1.0$~~gap no longer sig.\ \\
+        Judge Feasibility & 6.96 & \textbf{7.81} & $-0.89$ & $4\times10^{-15}$~~less feasible \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=0.95\linewidth]{figures/fig5_exp4_structured.png}
+    \caption{Experiment~4 on \qwenlg judged by \gemini ($N{=}160$). The \Structured operator
+    (abstract $\to$ principle-recombine $\to$ critique) is the only condition that raises judged
+    novelty and distance-from-known-atoms above \Direct while preserving relevance and fully
+    de-anchoring (echo $15.6\%\to0\%$); the gain is bought with feasibility, tracing a
+    novelty--feasibility frontier.}
+    \label{fig:exp4}
+\end{figure}

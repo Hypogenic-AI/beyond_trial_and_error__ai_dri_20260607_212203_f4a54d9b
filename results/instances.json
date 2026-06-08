@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "2022.acl-long.78",
+    "year": 2022,
+    "entity": "symbolic reasoning",
+    "relation": "used for",
+    "target": "hierarchy - aware logical form",
+    "context": "tables are often created with hierarchies , but existing works on table reasoning mainly focus on flat tables and neglect hierarchical tables . hierarchical tables challenge numerical reasoning by complex hierarchical indexing , as well as implicit relationships of calculation and semantics .",
+    "rel_sent": "Targeting hierarchical structure , we devise a hierarchy - aware logical form for symbolic reasoning over tables , which shows high effectiveness .",
+    "qid": 0
+  },
+  {
+    "id": "2022.acl-long.481",
+    "year": 2022,
+    "entity": "model out - of - distribution",
+    "relation": "used for",
+    "target": "rational - centric framework",
+    "context": "by using static semi - factual generation and dynamic human - intervened correction , rdl , acting like a sensible ' inductive bias ' , exploits rationales ( i.e.",
+    "rel_sent": "We present a novel rational - centric framework with human - in - the - loop - Rationales - centric Double - robustness Learning ( RDL ) - to boost model out - of - distribution performance in few - shot learning scenarios .",
+    "qid": 1
+  },
+  {
+    "id": "2022.wassa-1.35",
+    "year": 2022,
+    "entity": "personality profiling models",
+    "relation": "used for",
+    "target": "psychometric tests",
+    "context": "this is an expensive but accurate data collection strategy . another , less costly alternative , which leads to potentially more noisy and biased data , is to rely on labels inferred from publicly available information in the profiles of the users , for instance self - reported diagnoses or test results . such corpora of test items constitute ' small data ' , but their availability for many concepts is a rich resource .",
+    "rel_sent": "Items from Psychometric Tests as Training Data for Personality Profiling Models of Twitter Users.",
+    "qid": 2
+  },
+  {
+    "id": "2022.wassa-1.35",
+    "year": 2022,
+    "entity": "personality traits",
+    "relation": "used for",
+    "target": "in - domain training",
+    "context": "machine - learned models for author profiling in social media often rely on data acquired via self - reporting - based psychometric tests ( questionnaires ) filled out by social media users . this is an expensive but accurate data collection strategy . another , less costly alternative , which leads to potentially more noisy and biased data , is to rely on labels inferred from publicly available information in the profiles of the users , for instance self - reported diagnoses or test results . such corpora of test items constitute ' small data ' , but their availability for many concepts is a rich resource .",
+    "rel_sent": "Our evaluation on a publicly available Twitter corpus shows a comparable performance to in - domain training for 4/5 personality traits with T5 - based data augmentation .",
+    "qid": 3
+  },
+  {
+    "id": "2022.wassa-1.22",
+    "year": 2022,
+    "entity": "computational approaches",
+    "relation": "used for",
+    "target": "lingjing team 's method",
+    "context": "emotion is the essential attribute of human beings . perceiving and understanding emotions in a human - like manner is the most central part of developing emotional intelligence .",
+    "rel_sent": "This paper describes the contribution of the LingJing team 's method to the Workshop on Computational Approaches to Subjectivity , Sentiment & Social Media Analysis ( WASSA ) 2022 shared task on Emotion Classification .",
+    "qid": 4
+  },
+  {
+    "id": "2022.acl-long.72",
+    "year": 2022,
+    "entity": "biased prompts",
+    "relation": "used for",
+    "target": "beam search method",
+    "context": "human - like biases and undesired social stereotypes exist in large pretrained language models . given the wide adoption of these models in real - world applications , mitigating such biases has become an emerging and important task .",
+    "rel_sent": "Specifically , we propose a variant of the beam search method to automatically search for biased prompts such that the cloze - style completions are the most different with respect to different demographic groups .",
+    "qid": 5
+  },
+  {
+    "id": "2022.in2writing-1.7",
+    "year": 2022,
+    "entity": "text formalization",
+    "relation": "used for",
+    "target": "unsupervised methods",
+    "context": "text revision refers to a family of natural language generation tasks , where the source and target sequences share moderate resemblance in surface form but differentiate in attributes , such as text formality and simplicity . current state - of - the - art methods formulate these tasks as sequence - to - sequence learning problems , which rely on large - scale parallel training corpus .",
+    "rel_sent": "It achieves competitive and even better performance than state - of - the - art supervised methods on text simplification , and gains better performance than strong unsupervised methods on text formalization .",
+    "qid": 6
+  },
+  {
+    "id": "2022.acl-short.76",
+    "year": 2022,
+    "entity": "downstream tasks",
+    "relation": "used for",
+    "target": "pretrained language models",
+    "context": "such gap may be difficult for existing plm finetuning methods to overcome and lead to suboptimal performance .",
+    "rel_sent": "In this paper , we propose a very simple yet effective method named NoisyTune to help better finetune PLMs on downstream tasks by adding some noise to the parameters of PLMs before fine - tuning .",
+    "qid": 7
+  },
+  {
+    "id": "2022.acl-long.419",
+    "year": 2022,
+    "entity": "downstream tasks",
+    "relation": "used for",
+    "target": "intrinsic evaluation method",
+    "context": "word and sentence embeddings are useful feature representations in natural language processing . word and sentence similarity tasks have become the de facto evaluation method . it leads models to overfit to such evaluations , negatively impacting embedding models ' development .",
+    "rel_sent": "Further , we propose a new intrinsic evaluation method called EvalRank , which shows a much stronger correlation with downstream tasks .",
+    "qid": 8
+  },
+  {
+    "id": "2022.ecnlp-1.28",
+    "year": 2022,
+    "entity": "ctc",
+    "relation": "used for",
+    "target": "text data",
+    "context": "automatic speech recognition(asr ) has been dominated by deep learning - based end - to - end speech recognition models . these approaches require large amounts of labeled data in the form of audio - text pairs . moreover , these models are more susceptible to domain shift as compared to traditional models . it is common practice to train generic asr models and then adapt them to target domains using comparatively smaller data sets . we consider a more extreme case of domain adaptation where text - only corpus is available .",
+    "rel_sent": "We use text data from address and e - commerce search domains to show the effectiveness of our low - cost baseline approach on CTC and attention - based models .",
+    "qid": 9
+  },
+  {
+    "id": "2022.acl-long.76",
+    "year": 2022,
+    "entity": "sentence representations",
+    "relation": "used for",
+    "target": "in - passage negative sampling strategy",
+    "context": "training dense passage representations via contrastive learning has been shown effective for open - domain passage retrieval ( odpr ) . existing studies focus on further optimizing by improving negative sampling strategy or extra pretraining . however , these studies keep unknown in capturing passage with internal representation conflicts from improper modeling granularity . specifically , under our observation that a passage can be organized by multiple semantically different sentences , modeling such a passage as a unified dense vector is not optimal .",
+    "rel_sent": "In detail , we introduce an in - passage negative sampling strategy to encourage a diverse generation of sentence representations within the same passage .",
+    "qid": 10
+  },
+  {
+    "id": "2022.acl-long.57",
+    "year": 2022,
+    "entity": "incoherence sources",
+    "relation": "used for",
+    "target": "amrs",
+    "context": "automatic evaluation metrics are essential for the rapid development of open - domain dialogue systems as they facilitate hyper - parameter tuning and comparison between models . although recently proposed trainable conversation - level metrics have shown encouraging results , the quality of the metrics is strongly dependent on the quality of training data . prior works mainly resort to heuristic text - level manipulations ( e.g. utterances shuffling ) to bootstrap incoherent conversations ( negative examples ) from coherent dialogues ( positive examples ) . such approaches are insufficient to appropriately reflect the incoherence that occurs in interactions between advanced dialogue models and humans .",
+    "rel_sent": "AMRs naturally facilitate the injection of various types of incoherence sources , such as coreference inconsistency , irrelevancy , contradictions , and decrease engagement , at the semantic level , thus resulting in more natural incoherent samples .",
+    "qid": 11
+  },
+  {
+    "id": "2022.acl-short.52",
+    "year": 2022,
+    "entity": "language understanding",
+    "relation": "used for",
+    "target": "cross - modal systems",
+    "context": "transformer - based models are widely used in natural language understanding ( nlu ) tasks , and multimodal transformers have been effective in visual - language tasks .",
+    "rel_sent": "XDBERT : Distilling Visual Information to BERT from Cross - Modal Systems to Improve Language Understanding.",
+    "qid": 12
+  },
+  {
+    "id": "2022.dravidianlangtech-1.3",
+    "year": 2022,
+    "entity": "question - answering",
+    "relation": "used for",
+    "target": "multilingual contrastive training",
+    "context": "accuracy of english - language question answering ( qa ) systems has improved significantly in recent years with the advent of transformer - based models ( e.g. , bert ) . these models are pre - trained in a self - supervised fashion with a large english text corpus and further fine - tuned with a massive english qa dataset ( e.g. , squad ) . however , qa datasets on such a scale are not available for most of the other languages . multi - lingual bert - based models ( mbert ) are often used to transfer knowledge from high - resource languages to low - resource languages . since these models are pre - trained with huge text corpora containing multiple languages , they typically learn language - agnostic embeddings for tokens from different languages . however , directly training an mbert - based qa system for low - resource languages is challenging due to the paucity of training data .",
+    "rel_sent": "MuCoT : Multilingual Contrastive Training for Question - Answering in Low - resource Languages.",
+    "qid": 13
+  },
+  {
+    "id": "2022.findings-acl.117",
+    "year": 2022,
+    "entity": "question retrieval",
+    "relation": "used for",
+    "target": "bi - encoders",
+    "context": "the retriever - reader pipeline has shown promising performance in open - domain qa but suffers from a very slow inference speed . recently proposed question retrieval models tackle this problem by indexing question - answer pairs and searching for similar questions . these models have shown a significant increase in inference speed , but at the cost of lower qa performance compared to the retriever - reader models .",
+    "rel_sent": "SQuID uses two bi - encoders for question retrieval .",
+    "qid": 14
+  },
+  {
+    "id": "2022.acl-long.59",
+    "year": 2022,
+    "entity": "generative extraction",
+    "relation": "used for",
+    "target": "de - bias",
+    "context": "named entity recognition ( ner ) is a fundamental task to recognize specific types of entities from a given sentence . depending on how the entities appear in the sentence , it can be divided into three subtasks , namely , flat ner , nested ner , and discontinuous ner . among the existing approaches , only the generative model can be uniformly adapted to these three subtasks . however , when the generative model is applied to ner , its optimization objective is not consistent with the task , which makes the model vulnerable to the incorrect biases .",
+    "rel_sent": "De - Bias for Generative Extraction in Unified NER Task.",
+    "qid": 15
+  },
+  {
+    "id": "2022.acl-long.533",
+    "year": 2022,
+    "entity": "sentiment classifier",
+    "relation": "used for",
+    "target": "docogen",
+    "context": "natural language processing ( nlp ) algorithms have become very successful , but they still struggle when applied to out - of - distribution examples .",
+    "rel_sent": "We use the D - cons generated by DoCoGen to augment a sentiment classifier and a multi - label intent classifier in 20 and 78 DA setups , respectively , where source - domain labeled data is scarce .",
+    "qid": 16
+  },
+  {
+    "id": "2022.findings-acl.20",
+    "year": 2022,
+    "entity": "probing fine - tuned models",
+    "relation": "used for",
+    "target": "data size",
+    "context": "several studies have investigated the reasons behind the effectiveness of fine - tuning , usually through the lens of probing . however , these studies often neglect the role of the size of the dataset on which the model is fine - tuned .",
+    "rel_sent": "On the Importance of Data Size in Probing Fine - tuned Models.",
+    "qid": 17
+  },
+  {
+    "id": "2022.tacl-1.21",
+    "year": 2022,
+    "entity": "question answering",
+    "relation": "used for",
+    "target": "attribution methods",
+    "context": "while many methods purport to explain predictions by highlighting salient features , what aims these explanations serve and how they ought to be evaluated often go unstated .",
+    "rel_sent": "Using our framework , we compare numerous attribution methods for text classification and question answering , and observe quantitative differences that are consistent ( to a moderate to high degree ) across different student model architectures and learning strategies.1",
+    "qid": 18
+  },
+  {
+    "id": "2022.acl-srw.5",
+    "year": 2022,
+    "entity": "machine translation",
+    "relation": "used for",
+    "target": "language technology",
+    "context": "this paper considers some ethical implications of machine translation for low - resourced languages . i use armenian as a case study and investigate specific needs for and concerns arising from the creation and deployment of improved machine translation between english and armenian .",
+    "rel_sent": "Based on these scenarios , I recommend 1 ) collaborating with stakeholders in order to create more useful and reliable machine translation tools , and 2 ) determining which other forms of language technology should be developed alongside efforts to improve machine translation in order to mitigate harms rendered to vulnerable language communities .",
+    "qid": 19
+  },
+  {
+    "id": "2022.constraint-1.8",
+    "year": 2022,
+    "entity": "covid-19 misinformation",
+    "relation": "used for",
+    "target": "document retrieval",
+    "context": "during the covid-19 pandemic , the spread of misinformation on online social media has grown exponentially . unverified bogus claims on these platforms regularly mislead people , leading them to believe in half - baked truths . the current vogue is to employ manual fact - checkers to verify claims to combat this avalanche of misinformation . however , establishing such claims ' veracity is becoming increasingly challenging , partly due to the plethora of information available , which is difficult to process manually . thus , it becomes imperative to verify claims automatically without human interventions .",
+    "rel_sent": "Document Retrieval and Claim Verification to Mitigate COVID-19 Misinformation.",
+    "qid": 20
+  },
+  {
+    "id": "2022.lchange-1.6",
+    "year": 2022,
+    "entity": "morphosyntactic changes",
+    "relation": "used for",
+    "target": "contextualised language models",
+    "context": "morphological and syntactic changes in word usage - as captured , e.g. , by grammatical profiles - have been shown to be good predictors of a word 's meaning change .",
+    "rel_sent": "In this work , we explore whether large pre - trained contextualised language models , a common tool for lexical semantic change detection , are sensitive to such morphosyntactic changes .",
+    "qid": 21
+  },
+  {
+    "id": "2022.ltedi-1.33",
+    "year": 2022,
+    "entity": "scale of depression",
+    "relation": "used for",
+    "target": "adaptive boosting",
+    "context": "the bionlp group at department of data science and engineering in indian institute of science education and research bhopal ( iiserb ) has participated in this challenge and submitted three runs based on three different text mining models .",
+    "rel_sent": "Subsequently , adaptive boosting , logistic regression , random forest and support vector machine ( SVM ) classifiers were used to identify the scale of depression from the given texts .",
+    "qid": 22
+  },
+  {
+    "id": "2022.acl-long.113",
+    "year": 2022,
+    "entity": "answer reasoning",
+    "relation": "used for",
+    "target": "verbalized knowledge",
+    "context": "the retriever - reader framework is popular for open - domain question answering ( odqa ) due to its ability to use explicit knowledge . although prior work has sought to increase the knowledge coverage by incorporating structured knowledge beyond text , accessing heterogeneous knowledge sources through a unified interface remains an open question . while data - to - text generation has the potential to serve as a universal interface for data and text , its feasibility for downstream tasks remains largely unknown .",
+    "rel_sent": "Furthermore , our analyses indicate that verbalized knowledge is preferred for answer reasoning for both adapted and hot - swap settings .",
+    "qid": 23
+  },
+  {
+    "id": "2022.acl-long.541",
+    "year": 2022,
+    "entity": "intrinsic bias",
+    "relation": "used for",
+    "target": "debiasing",
+    "context": "although much work in nlp has focused on measuring and mitigating stereotypical bias in semantic spaces , research addressing bias in computational argumentation is still in its infancy .",
+    "rel_sent": "We employ our resource to assess the effect of argumentative fine - tuning and debiasing on the intrinsic bias found in transformer - based language models using a lightweight adapter - based approach that is more sustainable and parameter - efficient than full fine - tuning .",
+    "qid": 24
+  },
+  {
+    "id": "2022.dravidianlangtech-1.25",
+    "year": 2022,
+    "entity": "identifying abusive comments",
+    "relation": "used for",
+    "target": "transformer based approach",
+    "context": "social media platforms along with many other public forums on the internet have shown a significant rise in the cases of abusive behavior such as misogynism , misandry , homophobia , and cyberbullying .",
+    "rel_sent": "SSNCSE NLP@TamilNLP - ACL2022 : Transformer based approach for detection of abusive comment for Tamil language.",
+    "qid": 25
+  },
+  {
+    "id": "2022.tacl-1.10",
+    "year": 2022,
+    "entity": "nli models",
+    "relation": "used for",
+    "target": "light - weight method",
+    "context": "in the summarization domain , a key requirement for summaries is to be factually consistent with the input document . previous work has found that natural language inference ( nli ) models do not perform competitively when applied to inconsistency detection . in this work , we revisit the use of nli for inconsistency detection , finding that past work suffered from a mismatch in input granularity between nli datasets ( sentence - level ) , and inconsistency detection ( document level ) .",
+    "rel_sent": "We provide a highly effective and light - weight method called SummaCConv that enables NLI models to be successfully used for this task by segmenting documents into sentence units and aggregating scores between pairs of sentences .",
+    "qid": 26
+  },
+  {
+    "id": "2022.dravidianlangtech-1.24",
+    "year": 2022,
+    "entity": "troll meme classification",
+    "relation": "used for",
+    "target": "classical and pre - trained models",
+    "context": "trolling refers to any user behaviour on the internet to intentionally provoke or instigate conflict predominantly in social media .",
+    "rel_sent": "BPHC@DravidianLangTech - ACL2022 - A comparative analysis of classical and pre - trained models for troll meme classification in Tamil.",
+    "qid": 27
+  },
+  {
+    "id": "2022.findings-acl.78",
+    "year": 2022,
+    "entity": "shipibo - konibo",
+    "relation": "used for",
+    "target": "morphological segmentation datasets",
+    "context": "morphologically - rich polysynthetic languages present a challenge for nlp systems due to data sparsity , and a common strategy to handle this issue is to apply subword segmentation .",
+    "rel_sent": "Finally , we contribute two new morphological segmentation datasets for Raramuri and Shipibo - Konibo , and a parallel corpus for Raramuri - Spanish .",
+    "qid": 28
+  },
+  {
+    "id": "2022.acl-srw.3",
+    "year": 2022,
+    "entity": "dialogue",
+    "relation": "used for",
+    "target": "emotion recognition",
+    "context": "in communication , a human would recognize the emotion of an interlocutor and respond with an appropriate emotion , such as empathy and comfort .",
+    "rel_sent": "We hope that the constructed corpus will facilitate the study on emotion recognition in a dialogue and emotion - aware dialogue response generation .",
+    "qid": 29
+  },
+  {
+    "id": "2022.acl-long.249",
+    "year": 2022,
+    "entity": "classifier",
+    "relation": "used for",
+    "target": "annotated data",
+    "context": "long - form answers , consisting of multiple sentences , can provide nuanced and comprehensive answers to a broader set of questions .",
+    "rel_sent": "Our annotated data enables training a strong classifier that can be used for automatic analysis .",
+    "qid": 30
+  },
+  {
+    "id": "2022.acl-long.467",
+    "year": 2022,
+    "entity": "position bias",
+    "relation": "used for",
+    "target": "length - aware framework",
+    "context": "simultaneous machine translation ( simt ) starts translating while receiving the streaming source inputs , and hence the source sentence is always incomplete during translating . different from the full - sentence mt using the conventional seq - to - seq architecture , simt often applies prefix - to - prefix architecture , which forces each target word to only align with a partial source prefix to adapt to the incomplete source in streaming inputs . however , the source words in the front positions are always illusoryly considered more important since they appear in more prefixes , resulting in position bias , which makes the model pay more attention on the front source positions in testing .",
+    "rel_sent": "In this paper , we first analyze the phenomenon of position bias in SiMT , and develop a Length - Aware Framework to reduce the position bias by bridging the structural gap between SiMT and full - sentence MT .",
+    "qid": 31
+  },
+  {
+    "id": "2022.repl4nlp-1.13",
+    "year": 2022,
+    "entity": "pre - training language modeling",
+    "relation": "used for",
+    "target": "neighbor - aware mechanism",
+    "context": "pre - trained language models have brought significant improvements in performance in a variety of natural language processing tasks . most existing models performing state - of - the - art results have shown their approaches in the separate perspectives of data processing , pre - training tasks , neural network modeling , or fine - tuning .",
+    "rel_sent": "In particular , we propose an extended pre - training task , and a new neighbor - aware mechanism that attends neighboring tokens more to capture the richness of context for pre - training language modeling .",
+    "qid": 32
+  },
+  {
+    "id": "2022.tacl-1.12",
+    "year": 2022,
+    "entity": "relation extraction",
+    "relation": "used for",
+    "target": "predicting document coverage",
+    "context": "this paper presents a new task of predicting the coverage of a text document for relation extraction ( re ): does the document contain many relational tuples for a given entity ? coverage predictions are useful in selecting the best documents for knowledge base construction with large input corpora .",
+    "rel_sent": "Predicting Document Coverage for Relation Extraction.",
+    "qid": 33
+  },
+  {
+    "id": "2022.ltedi-1.5",
+    "year": 2022,
+    "entity": "word importance",
+    "relation": "used for",
+    "target": "bert embeddings",
+    "context": "deaf and hard of hearing individuals regularly rely on captioning while watching live tv . live tv captioning is evaluated by regulatory agencies using various caption evaluation metrics . however , caption evaluation metrics are often not informed by preferences of dhh users or how meaningful the captions are . there is a need to construct caption evaluation metrics that take the relative importance of words in transcript into account .",
+    "rel_sent": "Using BERT Embeddings to Model Word Importance in Conversational Transcripts for Deaf and Hard of Hearing Users.",
+    "qid": 34
+  },
+  {
+    "id": "2022.acl-long.499",
+    "year": 2022,
+    "entity": "code representation",
+    "relation": "used for",
+    "target": "cross - modal contents",
+    "context": "pre - trained models for programming languages have recently demonstrated great success on code intelligence . to support both code - related understanding and generation tasks , recent works attempt to pre - train unified encoder - decoder models . however , such encoder - decoder framework is sub - optimal for auto - regressive tasks , especially code completion that requires a decoder - only manner for efficient inference .",
+    "rel_sent": "The model utilizes mask attention matrices with prefix adapters to control the behavior of the model and leverages cross - modal contents like AST and code comment to enhance code representation .",
+    "qid": 35
+  },
+  {
+    "id": "2022.findings-acl.273",
+    "year": 2022,
+    "entity": "discriminative plms",
+    "relation": "used for",
+    "target": "prompt tuning framework",
+    "context": "recent works have shown promising results of prompt tuning in stimulating pre - trained language models ( plms ) for natural language processing ( nlp ) tasks . however , to the best of our knowledge , existing works focus on prompt - tuning generative plms that are pre - trained to generate target tokens , such as bert . it is still unknown whether and how discriminative plms , e.g. , electra , can be effectively prompt - tuned .",
+    "rel_sent": "In this work , we present DPT , the first prompt tuning framework for discriminative PLMs , which reformulates NLP tasks into a discriminative language modeling problem .",
+    "qid": 36
+  },
+  {
+    "id": "2022.fl4nlp-1.2",
+    "year": 2022,
+    "entity": "cross - device federated learning",
+    "relation": "used for",
+    "target": "larger language models",
+    "context": "most studies in cross - device federated learning focus on small models , due to the server - client communication and on - device computation bottlenecks .",
+    "rel_sent": "In this work , we leverage various techniques for mitigating these bottlenecks to train larger language models in cross - device federated learning .",
+    "qid": 37
+  },
+  {
+    "id": "2022.acl-long.187",
+    "year": 2022,
+    "entity": "disentangled representations",
+    "relation": "used for",
+    "target": "regularizers",
+    "context": "when working with textual data , a natural application of disentangled representations is the fair classification where the goal is to make predictions without being biased ( or influenced ) by sensible attributes that may be present in the data ( e.g. , age , gender or race ) . dominant approaches to disentangle a sensitive attribute from textual representations rely on learning simultaneously a penalization term that involves either an adversary loss ( e.g. , a discriminator ) or an information measure ( e.g. , mutual information ) . as a matter of fact , the resulting nested optimization loop is both times consuming , adding complexity to the optimization dynamic , and requires a fine hyperparameter selection ( e.g. , learning rates , architecture ) .",
+    "rel_sent": "In this work , we introduce a family of regularizers for learning disentangled representations that do not require training .",
+    "qid": 38
+  },
+  {
+    "id": "2022.acl-long.24",
+    "year": 2022,
+    "entity": "multi - party empathetic dialogue generation",
+    "relation": "used for",
+    "target": "static - dynamic model",
+    "context": "empathetic dialogue assembles emotion understanding , feeling projection , and appropriate response generation . existing work for empathetic dialogue generation concentrates on the two - party conversation scenario . multi - party dialogues , however , are pervasive in reality . furthermore , emotion and sensibility are typically confused ; a refined empathy analysis is needed for comprehending fragile and nuanced human feelings .",
+    "rel_sent": "Additionally , a Static - Dynamic model for Multi - Party Empathetic Dialogue Generation , SDMPED , is introduced as a baseline by exploring the static sensibility and dynamic emotion for the multi - party empathetic dialogue learning , the aspects that help SDMPED achieve the state - of - the - art performance .",
+    "qid": 39
+  },
+  {
+    "id": "2022.acl-long.279",
+    "year": 2022,
+    "entity": "inductive text classification setting",
+    "relation": "used for",
+    "target": "hetegcn",
+    "context": "graph neural networks have triggered a resurgence of graph - based text classification methods , defining today 's state of the art .",
+    "rel_sent": "We show that a wide multi - layer perceptron ( MLP ) using a Bag - of - Words ( BoW ) outperforms the recent graph - based models TextGCN and HeteGCN in an inductive text classification setting and is comparable with HyperGAT .",
+    "qid": 40
+  },
+  {
+    "id": "2022.acl-long.115",
+    "year": 2022,
+    "entity": "large - scale multilingual tod dataset",
+    "relation": "used for",
+    "target": "data curation method",
+    "context": "over the last few years , there has been a move towards data curation for multilingual task - oriented dialogue ( tod ) systems that can serve people speaking different languages . however , existing multilingual tod datasets either have a limited coverage of languages due to the high cost of data curation , or ignore the fact that dialogue entities barely exist in countries speaking these languages .",
+    "rel_sent": "To tackle these limitations , we introduce a novel data curation method that generates GlobalWoZ - a large - scale multilingual ToD dataset globalized from an English ToD dataset for three unexplored use cases of multilingual ToD systems .",
+    "qid": 41
+  },
+  {
+    "id": "2022.bigscience-1.12",
+    "year": 2022,
+    "entity": "chemistry",
+    "relation": "used for",
+    "target": "foundation models of scientific knowledge",
+    "context": "foundation models pre - trained on large corpora demonstrate significant gains across many natural language processing tasks and domains e.g. , law , healthcare , education , etc . however , only limited efforts have investigated the opportunities and limitations of applying these powerful models to science and security applications .",
+    "rel_sent": "Foundation Models of Scientific Knowledge for Chemistry : Opportunities , Challenges and Lessons Learned.",
+    "qid": 42
+  },
+  {
+    "id": "2022.acl-long.41",
+    "year": 2022,
+    "entity": "text - based games",
+    "relation": "used for",
+    "target": "question - guided reinforcement learning",
+    "context": "text - based games provide an interactive way to study natural language processing . while deep reinforcement learning has shown effectiveness in developing the game playing agent , the low sample efficiency and the large action space remain to be the two major challenges that hinder the drl from being applied in the real world .",
+    "rel_sent": "Perceiving the World : Question - guided Reinforcement Learning for Text - based Games.",
+    "qid": 43
+  },
+  {
+    "id": "2022.acl-long.573",
+    "year": 2022,
+    "entity": "ai tasks",
+    "relation": "used for",
+    "target": "ethics sheets",
+    "context": "several high - profile events , such as the mass testing of emotion recognition systems on vulnerable sub - populations and using question answering systems to make moral judgments , have highlighted how technology will often lead to more adverse outcomes for those that are already marginalized . at issue here are not just individual systems and datasets , but also the ai tasks themselves .",
+    "rel_sent": "Ethics Sheets for AI Tasks.",
+    "qid": 44
+  },
+  {
+    "id": "2022.insights-1.12",
+    "year": 2022,
+    "entity": "natural language processing",
+    "relation": "used for",
+    "target": "data augmentations",
+    "context": "the reason for this is that within nlp , the impact of proposed data augmentation methods on performance has not been evaluated in a unified manner , and effective data augmentation methods are unclear .",
+    "rel_sent": "On the Impact of Data Augmentation on Downstream Performance in Natural Language Processing.",
+    "qid": 45
+  },
+  {
+    "id": "2022.findings-acl.7",
+    "year": 2022,
+    "entity": "noise",
+    "relation": "used for",
+    "target": "prior network",
+    "context": "generating explanations for recommender systems is essential for improving their transparency , as users often wish to understand the reason for receiving a specified recommendation . previous methods mainly focus on improving the generation quality , but often produce generic explanations that fail to incorporate user and item specific details .",
+    "rel_sent": "To resolve this problem , we present Multi - Scale Distribution Deep Variational Autoencoders ( MVAE).These are deep hierarchical VAEs with a prior network that eliminates noise while retaining meaningful signals in the input , coupled with a recognition network serving as the source of information to guide the learning of the prior network .",
+    "qid": 46
+  },
+  {
+    "id": "2022.acl-long.175",
+    "year": 2022,
+    "entity": "atomic and verifiable claims",
+    "relation": "used for",
+    "target": "generating scientific claims",
+    "context": "automated scientific fact checking is difficult due to the complexity of scientific language and a lack of significant amounts of training data , as annotation requires domain expertise .",
+    "rel_sent": "To address this challenge , we propose scientific claim generation , the task of generating one or more atomic and verifiable claims from scientific sentences , and demonstrate its usefulness in zero - shot fact checking for biomedical claims .",
+    "qid": 47
+  },
+  {
+    "id": "2022.acl-short.91",
+    "year": 2022,
+    "entity": "code representation learning",
+    "relation": "used for",
+    "target": "multiple synonyms matching network",
+    "context": "automatic icd coding is defined as assigning disease codes to electronic medical records ( emrs).existing methods usually apply label attention with code representations to match related text snippets . unlike these works that model the label with the code hierarchy or description , we argue that the code synonyms can provide more comprehensive knowledge based on the observation that the code expressions in emrs vary from their descriptions in icd .",
+    "rel_sent": "Then , we propose a multiple synonyms matching network to leverage synonyms for better code representation learning , and finally help the code classification .",
+    "qid": 48
+  },
+  {
+    "id": "2022.acl-long.54",
+    "year": 2022,
+    "entity": "educational scenario",
+    "relation": "used for",
+    "target": "interactive story - telling application",
+    "context": "existing question answering ( qa ) techniques are created mainly to answer questions asked by humans . but in educational applications , teachers often need to decide what questions they should ask , in order to help students to improve their narrative understanding capabilities .",
+    "rel_sent": "On top of our QAG system , we also start to build an interactive story - telling application for the future real - world deployment in this educational scenario .",
+    "qid": 49
+  },
+  {
+    "id": "2022.acl-demo.8",
+    "year": 2022,
+    "entity": "sign language learning",
+    "relation": "used for",
+    "target": "glossfinder",
+    "context": "a multi - language dictionary is a fundamental tool for language learning , allowing the learner to look up unfamiliar words . searching an unrecognized word in the dictionary does not usually require deep knowledge of the target language . however , this is not true for sign language , where gestural elements preclude this type of easy lookup .",
+    "rel_sent": "This implies that GlossFinder can lower the barrier in sign language learning by addressing the common problem of sign finding and make it accessible to the wider community .",
+    "qid": 50
+  },
+  {
+    "id": "2022.acl-demo.8",
+    "year": 2022,
+    "entity": "language learners",
+    "relation": "used for",
+    "target": "online tool",
+    "context": "a multi - language dictionary is a fundamental tool for language learning , allowing the learner to look up unfamiliar words . searching an unrecognized word in the dictionary does not usually require deep knowledge of the target language . however , this is not true for sign language , where gestural elements preclude this type of easy lookup .",
+    "rel_sent": "This paper introduces GlossFinder , an online tool supporting 2 , 000 signs to assist language learners in determining the meaning of given signs .",
+    "qid": 51
+  },
+  {
+    "id": "2022.eamt-1.43",
+    "year": 2022,
+    "entity": "quality assessment of mt engines",
+    "relation": "used for",
+    "target": "mt quality assessment ( mtqa ) tool",
+    "context": "with the increase in machine translation ( mt ) quality over the latest years , it has now become a common practice to integrate mt in the workflow of language service providers ( lsps ) and other actors in the translation industry . with mt having a direct impact on the translation workflow , it is important not only to use high - quality mt systems , but also to understand the quality dimension so that the humans involved in the translation workflow can make informed decisions . the evaluation and monitoring of mt output quality has become one of the essential aspects of language technology management in lsps ' workflows .",
+    "rel_sent": "The overall objective of the project presented in this paper is to develop an MT quality assessment ( MTQA ) tool that simplifies the quality assessment of MT engines , combining quality evaluation and quality estimation on document- and sentence- level .",
+    "qid": 52
+  },
+  {
+    "id": "2022.bionlp-1.3",
+    "year": 2022,
+    "entity": "health outcome generation",
+    "relation": "used for",
+    "target": "position - based prompting",
+    "context": "probing factual knowledge in pre - trained language models ( plms ) using prompts has indirectly implied that language models ( lms ) can be treated as knowledge bases . to this end , this phenomenon has been effective , especially when these lms are fine - tuned towards not just data , but also to the style or linguistic pattern of the prompts themselves . we observe that satisfying a particular linguistic pattern in prompts is an unsustainable , time - consuming constraint in the probing task , especially because they are often manually designed and the range of possible prompt template patterns can vary depending on the prompting task .",
+    "rel_sent": "Position - based Prompting for Health Outcome Generation.",
+    "qid": 53
+  },
+  {
+    "id": "2022.bionlp-1.3",
+    "year": 2022,
+    "entity": "positional information",
+    "relation": "used for",
+    "target": "position - attention mechanism",
+    "context": "probing factual knowledge in pre - trained language models ( plms ) using prompts has indirectly implied that language models ( lms ) can be treated as knowledge bases . to this end , this phenomenon has been effective , especially when these lms are fine - tuned towards not just data , but also to the style or linguistic pattern of the prompts themselves . we observe that satisfying a particular linguistic pattern in prompts is an unsustainable , time - consuming constraint in the probing task , especially because they are often manually designed and the range of possible prompt template patterns can vary depending on the prompting task .",
+    "rel_sent": "To alleviate this constraint , we propose using a position - attention mechanism to capture positional information of each word in a prompt relative to the mask to be filled , hence avoiding the need to re - construct prompts when the prompts ' linguistic pattern changes .",
+    "qid": 54
+  },
+  {
+    "id": "2022.acl-long.430",
+    "year": 2022,
+    "entity": "oia graph",
+    "relation": "used for",
+    "target": "learning algorithm",
+    "context": "different open information extraction ( oie ) tasks require different types of information , so the oie field requires strong adaptability of oie algorithms to meet different task requirements .",
+    "rel_sent": "As the core of our OIE@OIA system , we implement an end - to - end OIA generator by annotating a dataset ( we make it open available ) and designing an efficient learning algorithm for the complex OIA graph .",
+    "qid": 55
+  },
+  {
+    "id": "2022.ecnlp-1.14",
+    "year": 2022,
+    "entity": "product question answering",
+    "relation": "used for",
+    "target": "semipqa",
+    "context": "current research mainly focuses on finding answers from either unstructured text , like product descriptions and user reviews , or structured knowledge bases with pre - defined schemas . apart from the above two sources , a lot of product information is represented in a semi - structured way , e.g. , key - value pairs , lists , tables , json and xml files , etc . these semi - structured data can be a valuable answer source since they are better organized than free text , while being easier to construct than structured knowledge bases . however , little attention has been paid to them .",
+    "rel_sent": "semiPQA : A Study on Product Question Answering over Semi - structured Data.",
+    "qid": 56
+  },
+  {
+    "id": "2022.acl-long.311",
+    "year": 2022,
+    "entity": "fake news detection",
+    "relation": "used for",
+    "target": "news environment perception",
+    "context": "fake news detection is crucial for preventing the dissemination of misinformation on social media . to differentiate fake news from real ones , existing methods observe the language patterns of the news post and ' zoom in ' to verify its content with knowledge sources or check its readers ' replies . however , these methods neglect the information in the external news environment where a fake news post is created and disseminated . the news environment represents recent mainstream media opinion and public attention , which is an important inspiration of fake news fabrication because fake news is often designed to ride the wave of popular events and catch public attention with unexpected novel content for greater exposure and spread .",
+    "rel_sent": "Zoom Out and Observe : News Environment Perception for Fake News Detection.",
+    "qid": 57
+  },
+  {
+    "id": "2022.iwslt-1.23",
+    "year": 2022,
+    "entity": "speech translation",
+    "relation": "used for",
+    "target": "pretrained speech encoders",
+    "context": "the offline task involves translating english speech to german , japanese and chinese text .",
+    "rel_sent": "Pretrained Speech Encoders and Efficient Fine - tuning Methods for Speech Translation : UPC at IWSLT 2022.",
+    "qid": 58
+  },
+  {
+    "id": "2022.ltedi-1.39",
+    "year": 2022,
+    "entity": "homophobia",
+    "relation": "used for",
+    "target": "ensembled transformers",
+    "context": "hateful and offensive content on social media platforms can have negative effects on users and can make online communities more hostile towards certain people and hamper equality , diversity and inclusion .",
+    "rel_sent": "Sammaan@LT - EDI - ACL2022 : Ensembled Transformers Against Homophobia and Transphobia.",
+    "qid": 59
+  },
+  {
+    "id": "2022.dravidianlangtech-1.7",
+    "year": 2022,
+    "entity": "hope - speech",
+    "relation": "used for",
+    "target": "multi - classification challenge",
+    "context": "social media has become a dangerous place as bullies take advantage of the anonymity the internet provides to target and intimidate vulnerable individuals and groups . in the past few years , the research community has focused on developing automatic classification tools for detecting hate - speech , its variants , and other types of abusive behaviour . however , these methods are still at an early stage in low - resource languages .",
+    "rel_sent": "With the aim of reducing this barrier , the TamilNLP shared task has proposed a multi - classification challenge for Tamil written in Tamil script and code - mixed to detect abusive comments and hope - speech .",
+    "qid": 60
+  },
+  {
+    "id": "2022.acl-long.421",
+    "year": 2022,
+    "entity": "vqa task",
+    "relation": "used for",
+    "target": "parameter - efficient fine - tuning strategy",
+    "context": "clip has shown a remarkable zero - shot capability on a wide range of vision tasks . previously , clip is only regarded as a powerful visual encoder . however , after being pre - trained by language supervision from a large amount of image - caption pairs , clip itself should also have acquired some few - shot abilities for vision - language tasks .",
+    "rel_sent": "Then we propose a parameter - efficient fine - tuning strategy to boost the few - shot performance on the vqa task .",
+    "qid": 61
+  },
+  {
+    "id": "2022.acl-srw.28",
+    "year": 2022,
+    "entity": "regional language variation",
+    "relation": "used for",
+    "target": "arpoca",
+    "context": "automatic speech recognition ( asr ) has evolved from a pipeline architecture with pronunciation dictionaries , phonetic features and language models to the end - to - end systems performing a direct translation from a raw waveform into a word sequence . with the increase in accuracy and the availability of pre - trained models , the asr systems are now omnipresent in our daily applications . on the other hand , the models ' interpretability and their computational cost have become more challenging , particularly when dealing with less - common languages or identifying regional variations of speakers .",
+    "rel_sent": "This research proposal will follow a four - stage process : 1 ) Proving an overview of acoustic features and feature extraction algorithms ; 2 ) Exploring current ASR models , tools , and performance assessment techniques ; 3 ) Aligning features with interpretable phonetic transcripts ; and 4 ) Designing a prototype ARPOCA to increase awareness of regional language variation and improve models feedback by developing a semi - automatic acoustic features extraction using PRAAT in conjunction with phonetic transcription .",
+    "qid": 62
+  },
+  {
+    "id": "2022.bionlp-1.36",
+    "year": 2022,
+    "entity": "unstructured sentences",
+    "relation": "used for",
+    "target": "text summarization models",
+    "context": "a wealth of important clinical information lies untouched in the electronic health record , often in the form of unstructured textual documents . for patients with epilepsy , such information includes outcome measures like seizure frequency and dates of last seizure , key parameters that guide all therapy for these patients . transformer models have been able to extract such outcome measures from unstructured clinical note text as sentences with human - like accuracy ; however , these sentences are not yet usable in a quantitative analysis for large - scale studies .",
+    "rel_sent": "We used text summarization models to convert unstructured sentences into specific formats , and then employed rules - based quantifiers to calculate seizure frequencies and dates of last seizure .",
+    "qid": 63
+  },
+  {
+    "id": "2022.csrr-1.3",
+    "year": 2022,
+    "entity": "word - prediction models",
+    "relation": "used for",
+    "target": "psycholinguistic tests",
+    "context": "neural language models have attracted a lot of attention in the past few years . more and more researchers are getting intrigued by how language models encode commonsense , specifically what kind of commonsense they understand , and why they do .",
+    "rel_sent": "These psycholinguistic tests are designed to draw conclusions based on predictive responses in context , making them very well suited to test word - prediction models such as BERT in natural settings .",
+    "qid": 64
+  },
+  {
+    "id": "2022.wassa-1.3",
+    "year": 2022,
+    "entity": "multi - domain imbalanced data",
+    "relation": "used for",
+    "target": "domain - aware contrastive knowledge transfer",
+    "context": "in many real - world machine learning applications , samples belong to a set of domains e.g. , for product reviews each review belongs to a product category . in this paper , we study multi - domain imbalanced learning ( mil ) , the scenario that there is imbalance not only in classes but also in domains .",
+    "rel_sent": "Domain - Aware Contrastive Knowledge Transfer for Multi - domain Imbalanced Data.",
+    "qid": 65
+  },
+  {
+    "id": "2022.findings-acl.226",
+    "year": 2022,
+    "entity": "sentence retrieval tasks",
+    "relation": "used for",
+    "target": "alignment model",
+    "context": "aligning parallel sentences in multilingual corpora is essential to curating data for downstream applications such as machine translation .",
+    "rel_sent": "In this work , we present OneAligner , an alignment model specially designed for sentence retrieval tasks .",
+    "qid": 66
+  },
+  {
+    "id": "2022.acl-long.13",
+    "year": 2022,
+    "entity": "simultaneous text segmentation",
+    "relation": "used for",
+    "target": "topwords - seg",
+    "context": "processing open - domain chinese texts has been a critical bottleneck in computational linguistics for decades , partially because text segmentation and word discovery often entangle with each other in this challenging scenario . no existing methods yet can achieve effective text segmentation and word discovery simultaneously in open domain .",
+    "rel_sent": "TopWORDS - Seg : Simultaneous Text Segmentation and Word Discovery for Open - Domain Chinese Texts via Bayesian Inference.",
+    "qid": 67
+  },
+  {
+    "id": "2022.acl-long.267",
+    "year": 2022,
+    "entity": "linguistic information",
+    "relation": "used for",
+    "target": "speaker - informed models",
+    "context": "natural language processing ( nlp ) models trained on people - generated data can be unreliable because , without any constraints , they can learn from spurious correlations that are not relevant to the task .",
+    "rel_sent": "We find that by adding influential phrases to the input , speaker - informed models learn useful and explainable linguistic information .",
+    "qid": 68
+  },
+  {
+    "id": "2022.findings-acl.76",
+    "year": 2022,
+    "entity": "mathematical text",
+    "relation": "used for",
+    "target": "encoding variables",
+    "context": "the application of natural language inference ( nli ) methods over large textual corpora can facilitate scientific discovery , reducing the gap between current research and the available large - scale scientific knowledge . however , contemporary nli models are still limited in interpreting mathematical knowledge written in natural language , even though mathematics is an integral part of scientific argumentation for many disciplines . one of the fundamental requirements towards mathematical language understanding , is the creation of models able to meaningfully represent variables . this problem is particularly challenging since the meaning of a variable should be assigned exclusively from its defining type , i.e. , the representation of a variable should come from its context .",
+    "rel_sent": "To be or not to be an Integer ? Encoding Variables for Mathematical Text.",
+    "qid": 69
+  },
+  {
+    "id": "2022.in2writing-1.6",
+    "year": 2022,
+    "entity": "story completion",
+    "relation": "used for",
+    "target": "plug - and - play controller",
+    "context": "emotions are essential for storytelling and narrative generation , and as such , the relationship between stories and emotions has been extensively studied .",
+    "rel_sent": "Plug - and - Play Controller for Story Completion : A Pilot Study toward Emotion - aware Story Writing Assistance.",
+    "qid": 70
+  },
+  {
+    "id": "2022.humeval-1.3",
+    "year": 2022,
+    "entity": "german mt outputs",
+    "relation": "used for",
+    "target": "attribute ratings",
+    "context": "the quality of machine - generated text is a complex construct consisting of various aspects and dimensions .",
+    "rel_sent": "We conducted a crowdsourcing survey in the style of a Semantic Differential to collect attribute ratings for German MT outputs .",
+    "qid": 71
+  },
+  {
+    "id": "2022.acl-long.22",
+    "year": 2022,
+    "entity": "state bills",
+    "relation": "used for",
+    "target": "textual graph - based model",
+    "context": "decisions on state - level policies have a deep effect on many aspects of our everyday life , such as health - care and education access . however , there is little understanding of how these policies and decisions are being formed in the legislative process .",
+    "rel_sent": "Next , we develop a textual graph - based model to embed and analyze state bills .",
+    "qid": 72
+  },
+  {
+    "id": "2022.acl-long.498",
+    "year": 2022,
+    "entity": "multi - class classifier",
+    "relation": "used for",
+    "target": "conf - mpu risk estimation",
+    "context": "in this paper , we study the named entity recognition ( ner ) problem under distant supervision . due to the incompleteness of the external dictionaries and/or knowledge bases , such distantly annotated training data usually suffer from a high false negative rate .",
+    "rel_sent": "Then , the proposed Conf - MPU risk estimation is applied to train a multi - class classifier for the NER task .",
+    "qid": 73
+  },
+  {
+    "id": "2022.acl-long.331",
+    "year": 2022,
+    "entity": "quantizers",
+    "relation": "used for",
+    "target": "module - wise dynamic scaling",
+    "context": "the increasing size of generative pre - trained language models ( plms ) have greatly increased the demand for model compression . despite various methods to compress bert or its variants , there are few attempts to compress generative plms , and the underlying difficulty remains unclear . in this paper , we compress generative plms by quantization . we find that previous quantization methods fail on generative tasks due to the homogeneous word embeddings caused by reduced capacity and the varied distribution of weights .",
+    "rel_sent": "Correspondingly , we propose a token - level contrastive distillation to learn distinguishable word embeddings , and a module - wise dynamic scaling to make quantizers adaptive to different modules .",
+    "qid": 74
+  },
+  {
+    "id": "2022.dialdoc-1.20",
+    "year": 2022,
+    "entity": "handling of comments",
+    "relation": "used for",
+    "target": "automatic document management tools",
+    "context": "comments are widely used by users in collaborative documents every day . the documents ' comments enable collaborative editing and review dynamics , transforming each document into a context - sensitive communication channel . understanding the role of comments in communication dynamics within documents is the first step towards automating their management .",
+    "rel_sent": "We envision that the next generation of intelligent collaborative document experiences allow interactive creation and consumption of content , there We also introduce the components necessary for developing novel tools that automate the handling of comments through natural language interaction with the documents .",
+    "qid": 75
+  },
+  {
+    "id": "2022.acl-long.426",
+    "year": 2022,
+    "entity": "phrase representations",
+    "relation": "used for",
+    "target": "cluster - assisted contrastive learning ( ccl )",
+    "context": "high - quality phrase representations are essential tofinding topics and related terms in documents ( a.k.a . topic mining ) . existing phrase representation learning methods either simply combine unigram representations in a context - free manner or rely on extensive annotations to learn context - aware knowledge .",
+    "rel_sent": "Hence , we propose cluster - assisted contrastive learning ( CCL ) which largely reduces noisy negatives by selecting negatives from clusters and further improves phrase representations for topics accordingly .",
+    "qid": 76
+  },
+  {
+    "id": "2022.bionlp-1.4",
+    "year": 2022,
+    "entity": "speech transcripts",
+    "relation": "used for",
+    "target": "disfluency annotator",
+    "context": "automatic speech recognition ( asr ) systems usually incorporate postprocessing mechanisms to remove disfluencies , facilitating the generation of clear , fluent transcripts that are conducive to many downstream nlp tasks . however , verbal disfluencies have proved to be predictive of dementia status , although little is known about how various types of verbal disfluencies , nor automatically detected disfluencies , affect predictive performance .",
+    "rel_sent": "We experiment with an off - the - shelf disfluency annotator to tag disfluencies in speech transcripts for a well - known cognitive health assessment task .",
+    "qid": 77
+  },
+  {
+    "id": "2022.acl-long.170",
+    "year": 2022,
+    "entity": "transformer",
+    "relation": "used for",
+    "target": "self - attention mechanism",
+    "context": "recently , a lot of research has been carried out to improve the efficiency of transformer . among them , the sparse pattern - based method is an important branch of efficient transformers . however , some existing sparse methods usually use fixed patterns to select words , without considering similarities between words . other sparse methods use clustering patterns to select words , but the clustering process is separate from the training process of the target task , which causes a decrease in effectiveness .",
+    "rel_sent": "To address these limitations , we design a neural clustering method , which can be seamlessly integrated into the Self - Attention Mechanism in Transformer .",
+    "qid": 78
+  },
+  {
+    "id": "2022.findings-acl.55",
+    "year": 2022,
+    "entity": "knowledge distillation",
+    "relation": "used for",
+    "target": "fair model",
+    "context": "language models excel at generating coherent text , and model compression techniques such as knowledge distillation have enabled their use in resource - constrained settings . however , these models can be biased in multiple ways , including the unfounded association of male and female genders with gender - neutral professions . therefore , knowledge distillation without any fairness constraints may preserve or exaggerate the teacher model 's biases onto the distilled model .",
+    "rel_sent": "To this end , we present a novel approach to mitigate gender disparity in text generation by learning a fair model during knowledge distillation .",
+    "qid": 79
+  },
+  {
+    "id": "2022.wassa-1.9",
+    "year": 2022,
+    "entity": "human - level nlp tasks",
+    "relation": "used for",
+    "target": "individual layers",
+    "context": "many recent works in natural language processing have demonstrated ability to assess aspects of mental health from personal discourse . at the same time , pre - trained contextual word embedding models have grown to dominate much of nlp but little is known empirically on how to best apply them for mental health assessment .",
+    "rel_sent": "Using degree of depression as a case study , we do an empirical analysis on which off - the - shelf language model , individual layers , and combinations of layers seem most promising when applied to human - level NLP tasks .",
+    "qid": 80
+  },
+  {
+    "id": "2022.slpat-1.8",
+    "year": 2022,
+    "entity": "blindness",
+    "relation": "used for",
+    "target": "psychology - based stereotype assessment",
+    "context": "stereotypes are a positive or negative , generalized , and often widely shared belief about the attributes of certain groups of people , such as people with sensory disabilities . if stereotypes manifest in assistive technologies used by deaf or blind people , they can harm the user in a number of ways , especially considering the vulnerable nature of the target population . ai models underlying assistive technologies have been shown to contain biased stereotypes , including racial , gender , and disability biases .",
+    "rel_sent": "We build on this work to present a psychology - based stereotype assessment of the representation of disability , deafness , and blindness in BERT using the Stereotype Content Model .",
+    "qid": 81
+  },
+  {
+    "id": "2022.dravidianlangtech-1.29",
+    "year": 2022,
+    "entity": "sentiment analysis",
+    "relation": "used for",
+    "target": "kernel based extreme learning machines(elm )",
+    "context": "code - switching refers to the textual or spoken data containing multiple languages . application of natural language processing ( nlp ) tasks like sentiment analysis is a harder problem on code - switched languages due to the irregularities in the sentence structuring and ordering .",
+    "rel_sent": "This paper shows the experiment results of building a Kernel based Extreme Learning Machines(ELM ) for sentiment analysis for code - switched Dravidian languages with English .",
+    "qid": 82
+  },
+  {
+    "id": "2022.dravidianlangtech-1.29",
+    "year": 2022,
+    "entity": "elm architecture",
+    "relation": "used for",
+    "target": "polynomial kernels",
+    "context": "code - switching refers to the textual or spoken data containing multiple languages . application of natural language processing ( nlp ) tasks like sentiment analysis is a harder problem on code - switched languages due to the irregularities in the sentence structuring and ordering .",
+    "rel_sent": "We also show that Polynomial kernels perform better than others in the ELM architecture .",
+    "qid": 83
+  },
+  {
+    "id": "2022.acl-srw.27",
+    "year": 2022,
+    "entity": "optimization gradients",
+    "relation": "used for",
+    "target": "cp - als algorithm",
+    "context": "knowledge graphs ( kgs ) are symbolically structured storages of facts . the kg embedding contains concise data used in nlp tasks requiring implicit information about the real world . furthermore , the size of kgs that may be useful in actual nlp assignments is enormous , and creating embedding over it has memory cost issues .",
+    "rel_sent": "The generalization of the standard CP - ALS algorithm allows obtaining optimization gradients without a backpropagation mechanism .",
+    "qid": 84
+  },
+  {
+    "id": "2022.findings-acl.277",
+    "year": 2022,
+    "entity": "downstream tasks",
+    "relation": "used for",
+    "target": "- x",
+    "context": "as more and more pre - trained language models adopt on - cloud deployment , the privacy issues grow quickly , mainly for the exposure of plain - text user data ( e.g. , search history , medical record , bank account ) . privacy - preserving inference of transformer models is on the demand of cloud service users . to protect privacy , it is an attractive choice to compute only with ciphertext in homomorphic encryption ( he ) . however , enabling pre - trained models inference on ciphertext data is difficult due to the complex computations in transformer blocks , which are not supported by current he tools yet .",
+    "rel_sent": "Experiments reveal our proposed THE - X can enable transformer inference on encrypted data for different downstream tasks , all with negligible performance drop but enjoying the theory - guaranteed privacy - preserving advantage .",
+    "qid": 85
+  },
+  {
+    "id": "2022.findings-acl.277",
+    "year": 2022,
+    "entity": "transformers",
+    "relation": "used for",
+    "target": "approximation approach",
+    "context": "as more and more pre - trained language models adopt on - cloud deployment , the privacy issues grow quickly , mainly for the exposure of plain - text user data ( e.g. , search history , medical record , bank account ) . privacy - preserving inference of transformer models is on the demand of cloud service users . to protect privacy , it is an attractive choice to compute only with ciphertext in homomorphic encryption ( he ) . however , enabling pre - trained models inference on ciphertext data is difficult due to the complex computations in transformer blocks , which are not supported by current he tools yet .",
+    "rel_sent": "In this work , we introduce THE - X , an approximation approach for transformers , which enables privacy - preserving inference of pre - trained models developed by popular frameworks .",
+    "qid": 86
+  },
+  {
+    "id": "2022.iwslt-1.24",
+    "year": 2022,
+    "entity": "simultaneous speech translation task",
+    "relation": "used for",
+    "target": "cuni - kit system",
+    "context": "in this paper , we describe our submission to the simultaneous speech translation at iwslt 2022 .",
+    "rel_sent": "CUNI - KIT System for Simultaneous Speech Translation Task at IWSLT 2022.",
+    "qid": 87
+  },
+  {
+    "id": "2022.acl-long.86",
+    "year": 2022,
+    "entity": "representative opinions",
+    "relation": "used for",
+    "target": "extractive summarization algorithm",
+    "context": "opinion summarization is the task of automatically generating summaries that encapsulate information expressed in multiple user reviews .",
+    "rel_sent": "Our extractive summarization algorithm leverages the representations to identify representative opinions among hundreds of reviews .",
+    "qid": 88
+  },
+  {
+    "id": "2022.acl-srw.1",
+    "year": 2022,
+    "entity": "dependency parsing",
+    "relation": "used for",
+    "target": "multilingual models",
+    "context": "previous studies have found that even a comparably small treebank from a closely related language will improve sequence labelling considerably in such cases .",
+    "rel_sent": "Evaluating zero - shot transfers and multilingual models for dependency parsing and POS tagging within the low - resource language family Tupian.",
+    "qid": 89
+  },
+  {
+    "id": "2022.acl-long.234",
+    "year": 2022,
+    "entity": "adversarial and implicit hate speech detection",
+    "relation": "used for",
+    "target": "large - scale and machine - generated dataset",
+    "context": "toxic language detection systems often falsely flag text that contains minority group mentions as toxic , as those groups are often the targets of online hate .",
+    "rel_sent": "ToxiGen : A Large - Scale Machine - Generated Dataset for Adversarial and Implicit Hate Speech Detection.",
+    "qid": 90
+  },
+  {
+    "id": "2022.acl-srw.8",
+    "year": 2022,
+    "entity": "counting",
+    "relation": "used for",
+    "target": "logical inference",
+    "context": "recently , the natural language inference ( nli ) task has been studied for semi - structured tables that do not have a strict format . although neural approaches have achieved high performance in various types of nli , including nli between semi - structured tables and texts , they still have difficulty in performing a numerical type of inference , such as counting .",
+    "rel_sent": "Logical Inference for Counting on Semi - structured Tables.",
+    "qid": 91
+  },
+  {
+    "id": "2022.findings-acl.215",
+    "year": 2022,
+    "entity": "coreference resolution",
+    "relation": "used for",
+    "target": "graph refinement",
+    "context": "the state - of - the - art models for coreference resolution are based on independent mention pair - wise decisions .",
+    "rel_sent": "Graph Refinement for Coreference Resolution.",
+    "qid": 92
+  },
+  {
+    "id": "2022.findings-acl.119",
+    "year": 2022,
+    "entity": "commonsense inference",
+    "relation": "used for",
+    "target": "solar",
+    "context": "commonsense inference poses a unique challenge to reason and generate the physical , social , and causal conditions of a given event . existing approaches to commonsense inference utilize commonsense transformers , which are large - scale language models that learn commonsense knowledge graphs . however , they suffer from a lack of coverage and expressive diversity of the graphs , resulting in a degradation of the representation quality .",
+    "rel_sent": "Empirical results demonstrate the efficacy of SOLAR in commonsense inference of diverse commonsense knowledge graphs .",
+    "qid": 93
+  },
+  {
+    "id": "2022.acl-short.60",
+    "year": 2022,
+    "entity": "negation",
+    "relation": "used for",
+    "target": "transformers",
+    "context": "reasoning using negation is known to be difficult for transformer - based language models . while previous studies have used the tools of psycholinguistics to probe a transformer 's ability to reason over negation , none have focused on the types of negation studied in developmental psychology .",
+    "rel_sent": "We explore how well transformers can process such categories of negation , by framing the problem as a natural language inference ( NLI ) task .",
+    "qid": 94
+  },
+  {
+    "id": "2022.insights-1.24",
+    "year": 2022,
+    "entity": "neural machine translation",
+    "relation": "used for",
+    "target": "multi word expressions",
+    "context": "bpe tokenization merges characters into longer tokens by finding frequently occurring contiguous patterns within the word boundary . an intuitive relaxation would be to extend a bpe vocabulary with multi - word expressions ( mwes ): bigrams ( in_a ) , trigrams ( out_of_the ) , and skip - grams ( he . his ) .",
+    "rel_sent": "BPE beyond Word Boundary : How NOT to use Multi Word Expressions in Neural Machine Translation.",
+    "qid": 95
+  },
+  {
+    "id": "2022.ecnlp-1.13",
+    "year": 2022,
+    "entity": "evidence selection",
+    "relation": "used for",
+    "target": "annotations",
+    "context": "it is of great value to answer product questions based on heterogeneous information sources available on web product pages , e.g. , semi - structured attributes , text descriptions , user - provided contents , etc . however , these sources have different structures and writing styles , which poses challenges for ( 1 ) evidence ranking , ( 2 ) source selection , and ( 3 ) answer generation .",
+    "rel_sent": "In this paper , we build a benchmark with annotations for both evidence selection and answer generation covering 6 information sources .",
+    "qid": 96
+  },
+  {
+    "id": "2022.ecnlp-1.13",
+    "year": 2022,
+    "entity": "answer generation",
+    "relation": "used for",
+    "target": "annotations",
+    "context": "it is of great value to answer product questions based on heterogeneous information sources available on web product pages , e.g. , semi - structured attributes , text descriptions , user - provided contents , etc . however , these sources have different structures and writing styles , which poses challenges for ( 1 ) evidence ranking , ( 2 ) source selection , and ( 3 ) answer generation .",
+    "rel_sent": "In this paper , we build a benchmark with annotations for both evidence selection and answer generation covering 6 information sources .",
+    "qid": 97
+  },
+  {
+    "id": "2022.ltedi-1.42",
+    "year": 2022,
+    "entity": "vectorization of comments",
+    "relation": "used for",
+    "target": "bigram model",
+    "context": "analysing the contents of social media platforms such as youtube , facebook and twitter gained interest due to the vast number of users . one of the important tasks is homophobia / transphobia detection .",
+    "rel_sent": "TF / IDF has been used with a range of bigram model for vectorization of comments .",
+    "qid": 98
+  },
+  {
+    "id": "2022.findings-acl.169",
+    "year": 2022,
+    "entity": "retrieval of rare entities",
+    "relation": "used for",
+    "target": "tabi",
+    "context": "entity retrieval - retrieving information about entity mentions in a query - is a key step in open - domain tasks , such as question answering or fact checking . however , state - of - the - art entity retrievers struggle to retrieve rare entities for ambiguous mentions due to biases towards popular entities .",
+    "rel_sent": "TABi improves retrieval of rare entities on the Ambiguous Entity Retrieval ( AmbER ) sets , while maintaining strong overall retrieval performance on open - domain tasks in the KILT benchmark compared to state - of - the - art retrievers .",
+    "qid": 99
+  },
+  {
+    "id": "2022.dravidianlangtech-1.5",
+    "year": 2022,
+    "entity": "abuse detection",
+    "relation": "used for",
+    "target": "data augmentation",
+    "context": "with the rise of social media and internet , thereis a necessity to provide an inclusive space andprevent the abusive topics against any gender , race or community .",
+    "rel_sent": "DE - ABUSE@TamilNLP - ACL 2022 : Transliteration as Data Augmentation for Abuse Detection in Tamil.",
+    "qid": 100
+  },
+  {
+    "id": "2022.acl-long.526",
+    "year": 2022,
+    "entity": "text classification",
+    "relation": "used for",
+    "target": "cluster & tune",
+    "context": "in real - world scenarios , a text classification task often begins with a cold start , when labeled data is scarce . in such cases , the common practice of fine - tuning pre - trained models , such as bert , for a target classification task , is prone to produce poor performance .",
+    "rel_sent": "Cluster & Tune : Boost Cold Start Performance in Text Classification.",
+    "qid": 101
+  },
+  {
+    "id": "2022.acl-long.526",
+    "year": 2022,
+    "entity": "topical classification tasks",
+    "relation": "used for",
+    "target": "classification phase",
+    "context": "in real - world scenarios , a text classification task often begins with a cold start , when labeled data is scarce . in such cases , the common practice of fine - tuning pre - trained models , such as bert , for a target classification task , is prone to produce poor performance .",
+    "rel_sent": "As such an intermediate task , we perform clustering and train the pre - trained model on predicting the cluster labels . We test this hypothesis on various data sets , and show that this additional classification phase can significantly improve performance , mainly for topical classification tasks , when the number of labeled instances available for fine - tuning is only a couple of dozen to a few hundred .",
+    "qid": 102
+  },
+  {
+    "id": "2022.eamt-1.28",
+    "year": 2022,
+    "entity": "creative text",
+    "relation": "used for",
+    "target": "error annotation",
+    "context": "as post - editing of machine translation ( pemt ) is becoming one of the most dominant services offered by the language services industry ( lsi ) , efforts are being made to support provision of this service with additional technology .",
+    "rel_sent": "Our study was conducted with university students and included both PEMT and error annotation of a creative text with and without T2S.",
+    "qid": 103
+  },
+  {
+    "id": "2022.acl-long.159",
+    "year": 2022,
+    "entity": "fine - grained entity typing",
+    "relation": "used for",
+    "target": "cross - lingual contrastive learning framework",
+    "context": "for fget , a key challenge is the low - resource problem - the complex entity type hierarchy makes it difficult to manually label data . especially for those languages other than english , human - labeled data is extremely scarce .",
+    "rel_sent": "Cross - Lingual Contrastive Learning for Fine - Grained Entity Typing for Low - Resource Languages.",
+    "qid": 104
+  },
+  {
+    "id": "2022.findings-acl.287",
+    "year": 2022,
+    "entity": "text semantic matching",
+    "relation": "used for",
+    "target": "training strategy",
+    "context": "text semantic matching is a fundamental task that has been widely used in various scenarios , such as community question answering , information retrieval , and recommendation . most state - of - the - art matching models , e.g. , bert , directly perform text comparison by processing each word uniformly . however , a query sentence generally comprises content that calls for different levels of matching granularity . specifically , keywords represent factual information such as action , entity , and event that should be strictly matched , while intents convey abstract concepts and ideas that can be paraphrased into various expressions .",
+    "rel_sent": "In this work , we propose a simple yet effective training strategy for text semantic matching in a divide - and - conquer manner by disentangling keywords from intents .",
+    "qid": 105
+  },
+  {
+    "id": "2022.nlp4convai-1.5",
+    "year": 2022,
+    "entity": "labelled training data",
+    "relation": "used for",
+    "target": "prompting - based approach",
+    "context": "data augmentation is a widely employed technique to alleviate the problem of data scarcity .",
+    "rel_sent": "In this work , we propose a prompting - based approach to generate labelled training data for intent classification with off - the - shelf language models ( LMs ) such as GPT-3 .",
+    "qid": 106
+  },
+  {
+    "id": "2022.acl-long.112",
+    "year": 2022,
+    "entity": "long input dialogues",
+    "relation": "used for",
+    "target": "multi - stage summarization framework",
+    "context": "text summarization helps readers capture salient information from documents , news , interviews , and meetings . however , most state - of - the - art pretrained language models ( lm ) are unable to efficiently process long text for many summarization tasks .",
+    "rel_sent": "Summ^N : A Multi - Stage Summarization Framework for Long Input Dialogues and Documents.",
+    "qid": 107
+  },
+  {
+    "id": "2022.acl-long.206",
+    "year": 2022,
+    "entity": "neural machine translation",
+    "relation": "used for",
+    "target": "confidence based bidirectional global context aware training framework",
+    "context": "most dominant neural machine translation ( nmt ) models are restricted to make predictions only according to the local context of preceding words in a left - to - right manner . although many previous studies try to incorporate global information into nmt models , there still exist limitations on how to effectively exploit bidirectional global context .",
+    "rel_sent": "Confidence Based Bidirectional Global Context Aware Training Framework for Neural Machine Translation.",
+    "qid": 108
+  },
+  {
+    "id": "2022.findings-acl.172",
+    "year": 2022,
+    "entity": "text classification",
+    "relation": "used for",
+    "target": "active learning",
+    "context": "this can be attributed to the fact that using state - of - the - art query strategies for transformers induces a prohibitive runtime overhead , which effectively nullifies , or even outweighs the desired cost savings .",
+    "rel_sent": "For active learning with transformers , several other uncertainty - based approaches outperform the well - known prediction entropy query strategy , thereby challenging its status as most popular uncertainty baseline in active learning for text classification .",
+    "qid": 109
+  },
+  {
+    "id": "2022.tacl-1.20",
+    "year": 2022,
+    "entity": "data augmentation",
+    "relation": "used for",
+    "target": "text summarization model",
+    "context": "text augmentation is an effective technique in alleviating overfitting in nlp tasks . in existing methods , text augmentation and downstream tasks are mostly performed separately . as a result , the augmented texts may not be optimal to train the downstream model .",
+    "rel_sent": "A text summarization model is trained to perform data augmentation at the first stage .",
+    "qid": 110
+  },
+  {
+    "id": "2022.findings-acl.248",
+    "year": 2022,
+    "entity": "queue of negative samples",
+    "relation": "used for",
+    "target": "historical information",
+    "context": "contrastive learning is emerging as a powerful technique for extracting knowledge from unlabeled data . this technique requires a balanced mixture of two ingredients : positive ( similar ) and negative ( dissimilar ) samples . this is typically achieved by maintaining a queue of negative samples during training . prior works in the area typically uses a fixed - length negative sample queue , but how the negative sample size affects the model performance remains unclear . the opaque impact of the number of negative samples on performance when employing contrastive learning aroused our in - depth exploration .",
+    "rel_sent": "Our experiments find that the best results are obtained when the maximum traceable distance is at a certain range , demonstrating that there is an optimal range of historical information for a negative sample queue .",
+    "qid": 111
+  },
+  {
+    "id": "2022.cmcl-1.6",
+    "year": 2022,
+    "entity": "generalization",
+    "relation": "used for",
+    "target": "log - bilinear model",
+    "context": "we investigate how to use pretrained static word embeddings to deliver improved estimates of bilexical co - occurrence probabilities : conditional probabilities of one word given a single other word in a specific relationship . such probabilities play important roles in psycholinguistics , corpus linguistics , and usage - based cognitive modeling of language more generally .",
+    "rel_sent": "We propose a log - bilinear model taking pretrained vector representations of the two words as input , enabling generalization based on the distributional information contained in both vectors .",
+    "qid": 112
+  },
+  {
+    "id": "2022.findings-acl.154",
+    "year": 2022,
+    "entity": "regularization",
+    "relation": "used for",
+    "target": "mixup",
+    "context": "named entity recognition ( ner ) systems often demonstrate great performance on in - distribution data , but perform poorly on examples drawn from a shifted distribution . one way to evaluate the generalization ability of ner models is to use adversarial examples , on which the specific variations associated with named entities are rarely considered .",
+    "rel_sent": "By training on adversarial augmented training examples and using mixup for regularization , we were able to significantly improve the performance on the challenging set as well as improve out - of - domain generalization which we evaluated by using OntoNotes data .",
+    "qid": 113
+  },
+  {
+    "id": "2022.acl-long.282",
+    "year": 2022,
+    "entity": "language pairs",
+    "relation": "used for",
+    "target": "multilingual crossover encoder - decoder ( mxencdec )",
+    "context": "multilingual neural machine translation models are trained to maximize the likelihood of a mix of examples drawn from multiple language pairs . the dominant inductive bias applied to these models is a shared vocabulary and a shared set of parameters across languages ; the inputs and labels corresponding to examples drawn from different language pairs might still reside in distinct sub - spaces .",
+    "rel_sent": "In this paper , we introduce multilingual crossover encoder - decoder ( mXEncDec ) tofuse language pairs at an instance level .",
+    "qid": 114
+  },
+  {
+    "id": "2022.acl-short.10",
+    "year": 2022,
+    "entity": "manipulated news articles",
+    "relation": "used for",
+    "target": "neural network based detector",
+    "context": "in this work , we focus on the problem of distinguishing a human written news article from a news article that is created by manipulating entities in a human written news article ( e.g. , replacing entities with factually incorrect entities ) . such manipulated articles can mislead the reader by posing as a human written news article .",
+    "rel_sent": "We propose a neural network based detector that detects manipulated news articles by reasoning about the facts mentioned in the article .",
+    "qid": 115
+  },
+  {
+    "id": "2022.findings-acl.331",
+    "year": 2022,
+    "entity": "automatic dialog evaluation",
+    "relation": "used for",
+    "target": "user sentiment",
+    "context": "accurate automatic evaluation metrics for open - domain dialogs are in high demand . existing model - based metrics for system response evaluation are trained on human annotated data , which is cumbersome to collect .",
+    "rel_sent": "What is wrong with you ? : Leveraging User Sentiment for Automatic Dialog Evaluation.",
+    "qid": 116
+  },
+  {
+    "id": "2022.findings-acl.182",
+    "year": 2022,
+    "entity": "xlm - r",
+    "relation": "used for",
+    "target": "continued pre - training approach",
+    "context": "static and contextual multilingual embeddings have complementary strengths . static embeddings , while less expressive than contextual language models , can be more straightforwardly aligned across multiple languages .",
+    "rel_sent": "Then we apply a novel continued pre - training approach to XLM - R , leveraging the high quality alignment of our static embeddings to better align the representation space of XLM - R. We show positive results for multiple complex semantic tasks .",
+    "qid": 117
+  },
+  {
+    "id": "2022.ecnlp-1.2",
+    "year": 2022,
+    "entity": "e - commerce product copywriting generation",
+    "relation": "used for",
+    "target": "interactive latent knowledge selection",
+    "context": "as the multi - modal e - commerce is thriving , high - quality advertising product copywriting has gain more attentions , which plays a crucial role in the e - commerce recommender , advertising and even search platforms . the advertising product copywriting is able to enhance the user experience by highlighting the product 's characteristics with textual descriptions and thus to improve the likelihood of user click and purchase .",
+    "rel_sent": "Interactive Latent Knowledge Selection for E - Commerce Product Copywriting Generation.",
+    "qid": 118
+  },
+  {
+    "id": "2022.ecnlp-1.2",
+    "year": 2022,
+    "entity": "automatically generating product copywriting",
+    "relation": "used for",
+    "target": "auxiliary descriptions",
+    "context": "as the multi - modal e - commerce is thriving , high - quality advertising product copywriting has gain more attentions , which plays a crucial role in the e - commerce recommender , advertising and even search platforms . the advertising product copywriting is able to enhance the user experience by highlighting the product 's characteristics with textual descriptions and thus to improve the likelihood of user click and purchase .",
+    "rel_sent": "Automatically generating product copywriting has attracted noticeable interests from both academic and industrial communities , where existing solutions merely make use of a product 's title and attribute information to generate its corresponding description . However , in addition to the product title and attributes , we observe that there are various auxiliary descriptions created by the shoppers or marketers in the e - commerce platforms ( namely human knowledge ) , which contains valuable information for product copywriting generation , yet always accompanying lots of noises . In this work , we propose a novel solution to automatically generating product copywriting that involves all the title , attributes and denoised auxiliary knowledge . To be specific , we design an end - to - end generation framework equipped with two variational autoencoders that works interactively to select informative human knowledge and generate diverse copywriting .",
+    "qid": 119
+  },
+  {
+    "id": "2022.findings-acl.50",
+    "year": 2022,
+    "entity": "prompting algorithms",
+    "relation": "used for",
+    "target": "empirically - driven techniques",
+    "context": "what kinds of instructional prompts are easier tofollow for language models ( lms ) ?",
+    "rel_sent": "We hope these empirically - driven techniques will pave the way towards more effective future prompting algorithms .",
+    "qid": 120
+  },
+  {
+    "id": "2022.acl-long.74",
+    "year": 2022,
+    "entity": "domain - related contextualized representations",
+    "relation": "used for",
+    "target": "training strategy",
+    "context": "supervised parsing models have achieved impressive results on in - domain texts . however , their performances drop drastically on out - of - domain texts due to the data distribution shift . the shared - private model has shown its promising advantages for alleviating this problem via feature separation , whereas prior works pay more attention to enhance shared features but neglect the in - depth relevance of specific ones .",
+    "rel_sent": "Meanwhile , considering the scarcity of target - domain labeled data , we leverage unlabeled data from two aspects , i.e. , designing a new training strategy to improve the capability of the dynamic matching network and fine - tuning BERT to obtain domain - related contextualized representations .",
+    "qid": 121
+  },
+  {
+    "id": "2022.findings-acl.61",
+    "year": 2022,
+    "entity": "machine reading",
+    "relation": "used for",
+    "target": "end - to - end framework",
+    "context": "while current work on lfqa using large pre - trained model for generation are effective at producing fluent and somewhat relevant content , one primary challenge lies in how to generate a faithful answer that has less hallucinated content .",
+    "rel_sent": "We propose a new end - to - end framework that jointly models answer generation and machine reading .",
+    "qid": 122
+  },
+  {
+    "id": "2022.acl-long.452",
+    "year": 2022,
+    "entity": "soft silver labels",
+    "relation": "used for",
+    "target": "projected distributions",
+    "context": "we present substructure distribution projection ( subdp ) , a technique that projects a distribution over structures in one domain to another , by projecting substructure distributions separately .",
+    "rel_sent": "Models for the target domain can then be trained , using the projected distributions as soft silver labels .",
+    "qid": 123
+  },
+  {
+    "id": "2022.findings-acl.290",
+    "year": 2022,
+    "entity": "nlp classifiers",
+    "relation": "used for",
+    "target": "posterior calibrated training",
+    "context": "modern nlp classifiers are known to return uncalibrated estimations of class posteriors . existing methods for posterior calibration rescale the predicted probabilities but often have an adverse impact on final classification accuracy , thus leading to poorer generalization .",
+    "rel_sent": "Platt - Bin : Efficient Posterior Calibrated Training for NLP Classifiers.",
+    "qid": 124
+  },
+  {
+    "id": "2022.findings-acl.38",
+    "year": 2022,
+    "entity": "visual and textual features",
+    "relation": "used for",
+    "target": "cross - modal memory ( cmm )",
+    "context": "medical images are widely used in clinical decision - making , where writing radiology reports is a potential application that can be enhanced by automatic solutions to alleviate physicians ' workload . in general , radiology report generation is an image - text task , where cross - modal mappings between images and texts play an important role in generating high - quality reports . although previous studies attempt tofacilitate the alignment via the co - attention mechanism under supervised settings , they suffer from lacking valid and accurate correspondences due to no annotation of such alignment .",
+    "rel_sent": "In this paper , we propose an approach with reinforcement learning ( RL ) over a cross - modal memory ( CMM ) to better align visual and textual features for radiology report generation .",
+    "qid": 125
+  },
+  {
+    "id": "2022.findings-acl.38",
+    "year": 2022,
+    "entity": "cross - modal alignment",
+    "relation": "used for",
+    "target": "reinforced algorithm",
+    "context": "medical images are widely used in clinical decision - making , where writing radiology reports is a potential application that can be enhanced by automatic solutions to alleviate physicians ' workload . in general , radiology report generation is an image - text task , where cross - modal mappings between images and texts play an important role in generating high - quality reports . although previous studies attempt tofacilitate the alignment via the co - attention mechanism under supervised settings , they suffer from lacking valid and accurate correspondences due to no annotation of such alignment .",
+    "rel_sent": "In detail , a shared memory is used to record the mappings between visual and textual information , and the proposed reinforced algorithm is performed to learn the signal from the reports to guide the cross - modal alignment even though such reports are not directly related to how images and texts are mapped .",
+    "qid": 126
+  },
+  {
+    "id": "2022.acl-short.78",
+    "year": 2022,
+    "entity": "isotropy",
+    "relation": "used for",
+    "target": "isotropic gaussian posterior",
+    "context": "injecting desired geometric properties into text representations has attracted a lot of attention . a property that has been argued for , due to its better utilisation of representation space , is isotropy . in parallel , vaes have been successful in areas of nlp , but are known for their sub - optimal utilisation of the representation space .",
+    "rel_sent": "We illustrate that IGP effectively encourages isotropy in the representations , inducing a more discriminative latent space .",
+    "qid": 127
+  },
+  {
+    "id": "2022.bionlp-1.28",
+    "year": 2022,
+    "entity": "beeds",
+    "relation": "used for",
+    "target": "three - step pipeline",
+    "context": "automatic extraction of event structures from text is a promising way to extract important facts from the evergrowing amount of biomedical literature .",
+    "rel_sent": "Using a three - step pipeline comprising a document retriever , a document reader , and an entity normalizer , BEEDS is able tofully automatically extract event triples involving a query protein or gene and to store this information directly in a knowledge base .",
+    "qid": 128
+  },
+  {
+    "id": "2022.acl-long.476",
+    "year": 2022,
+    "entity": "word order information",
+    "relation": "used for",
+    "target": "language models",
+    "context": "somewhat counter - intuitively , some of these studies also report that position embeddings appear to be crucial for models ' good performance with shuffled text .",
+    "rel_sent": "We probe these language models for word order information and investigate what position embeddings learned from shuffled text encode , showing that these models retain a notion of word order information .",
+    "qid": 129
+  },
+  {
+    "id": "2022.wassa-1.32",
+    "year": 2022,
+    "entity": "nlp preprints",
+    "relation": "used for",
+    "target": "twitter threads",
+    "context": "twitter has slowly but surely established itself as a forum for disseminating , analysing and promoting nlp research . the trend of researchers promoting work not yet peer - reviewed ( preprints ) by posting concise summaries presented itself as an opportunity to collect and combine multiple modalities of data .",
+    "rel_sent": "In scope of this paper , we ( 1 ) construct a dataset of Twitter threads in which researchers promote NLP preprints and ( 2 ) evaluate whether it is possible to predict the popularity of a thread based on the content of the Twitter thread , paper content and user metadata .",
+    "qid": 130
+  },
+  {
+    "id": "2022.cl-1.7",
+    "year": 2022,
+    "entity": "linguistic property",
+    "relation": "used for",
+    "target": "classifier",
+    "context": "however , recent studies have demonstrated various methodological limitations of this approach .",
+    "rel_sent": "The basic idea is simple - a classifier is trained to predict some linguistic property from a model 's representations - and has been used to examine a wide variety of models and properties .",
+    "qid": 131
+  },
+  {
+    "id": "2022.findings-acl.225",
+    "year": 2022,
+    "entity": "ambiguous names",
+    "relation": "used for",
+    "target": "contextualized language model",
+    "context": "online escort advertisement websites are widely used for advertising victims of human trafficking . domain experts agree that advertising multiple people in the same ad is a strong indicator of trafficking . thus , extracting person names from the text of these ads can provide valuable clues for further analysis . however , named - entity recognition ( ner ) on escort ads is challenging because the text can be noisy , colloquial and often lacking proper grammar and punctuation . most existing state - of - the - art ner models fail to demonstrate satisfactory performance in this task .",
+    "rel_sent": "It effectively combines classic rule - based and dictionary extractors with a contextualized language model to capture ambiguous names ( e.g penny , hazel ) and adapts to adversarial changes in the text by expanding its dictionary .",
+    "qid": 132
+  },
+  {
+    "id": "2022.dialdoc-1.2",
+    "year": 2022,
+    "entity": "chit - chat and task - oriented dialogues",
+    "relation": "used for",
+    "target": "unified dialogue system",
+    "context": "with the advances in deep learning , tremendous progress has been made with chit - chat dialogue systems and task - oriented dialogue systems . however , these two systems are often tackled separately in current methods . to achieve more natural interaction with humans , dialogue systems need to be capable of both chatting and accomplishing tasks .",
+    "rel_sent": "UniDS : A Unified Dialogue System for Chit - Chat and Task - oriented Dialogues.",
+    "qid": 133
+  },
+  {
+    "id": "2022.dialdoc-1.2",
+    "year": 2022,
+    "entity": "unified dialogue system",
+    "relation": "used for",
+    "target": "two - stage training method",
+    "context": "with the advances in deep learning , tremendous progress has been made with chit - chat dialogue systems and task - oriented dialogue systems . however , these two systems are often tackled separately in current methods . to achieve more natural interaction with humans , dialogue systems need to be capable of both chatting and accomplishing tasks .",
+    "rel_sent": "Besides , we propose a two - stage training method to train UniDS based on the unified dialogue data schema .",
+    "qid": 134
+  },
+  {
+    "id": "2022.acl-long.495",
+    "year": 2022,
+    "entity": "hidden representations",
+    "relation": "used for",
+    "target": "perturbations",
+    "context": "model ensemble is a popular approach to produce a low - variance and well - generalized model . however , it induces large memory and inference costs , which is often not affordable for real - world deployment . existing work has resorted to sharing weights among models . however , when increasing the proportion of the shared weights , the resulting models tend to be similar , and the benefits of using model ensemble diminish .",
+    "rel_sent": "Specifically , we share the weights of bottom layers across all models and apply different perturbations to the hidden representations for different models , which can effectively promote the model diversity .",
+    "qid": 135
+  },
+  {
+    "id": "2022.nlp4convai-1.16",
+    "year": 2022,
+    "entity": "response generation",
+    "relation": "used for",
+    "target": "features",
+    "context": "personality traits influence human actions and thoughts , which is manifested in day to day conversations . although glimpses of personality traits are observable in existing open domain conversation corpora , leveraging generic language modelling for response generation overlooks the interlocutor idiosyncrasies , resulting in non - customizable personality agnostic responses .",
+    "rel_sent": "Since most of the existing large scale open domain chat corpora do not include Big-5 personality traits and discourse intent , we employ automatic annotation schemes to enrich the corpora with noisy estimates of personality and intent annotations , and further assess the impact of using such features as control codes for response generation using automatic evaluation metrics , ablation studies and human judgement .",
+    "qid": 136
+  },
+  {
+    "id": "2022.acl-short.92",
+    "year": 2022,
+    "entity": "natural language understanding",
+    "relation": "used for",
+    "target": "coda21",
+    "context": "pretrained language models ( plms ) have achieved superhuman performance on many benchmarks , creating a need for harder tasks .",
+    "rel_sent": "We find that there is a large gap between human and PLM performance , suggesting that CoDA21 measures an aspect of NLU that is not sufficiently covered in existing benchmarks .",
+    "qid": 137
+  },
+  {
+    "id": "2022.acl-long.80",
+    "year": 2022,
+    "entity": "dialog state tracking",
+    "relation": "used for",
+    "target": "continual prompt tuning",
+    "context": "a desirable dialog system should be able to continually learn new skills without forgetting old ones , and thereby adapt to new domains or tasks in its life cycle . however , continually training a model often leads to a well - known catastrophic forgetting issue .",
+    "rel_sent": "Continual Prompt Tuning for Dialog State Tracking.",
+    "qid": 138
+  },
+  {
+    "id": "2022.acl-short.97",
+    "year": 2022,
+    "entity": "text classification tasks",
+    "relation": "used for",
+    "target": "data augmentation methods",
+    "context": "before entering the neural network , a token needs to be converted to its one - hot representation , which is a discrete distribution of the vocabulary . smoothed representation is the probability of candidate tokens obtained from the pre - trained masked language model , which can be seen as a more informative augmented substitution to the one - hot representation .",
+    "rel_sent": "Text Smoothing : Enhance Various Data Augmentation Methods on Text Classification Tasks.",
+    "qid": 139
+  },
+  {
+    "id": "2022.bionlp-1.13",
+    "year": 2022,
+    "entity": "named entity recognition",
+    "relation": "used for",
+    "target": "auxiliary learning",
+    "context": "named entity recognition ( ner ) is one of the elemental technologies , which has been used for knowledge extraction from biomedical text . as one of the ner improvement approaches , multi - task learning that learns a model from multiple training data has been used .",
+    "rel_sent": "Auxiliary Learning for Named Entity Recognition with Multiple Auxiliary Biomedical Training Data.",
+    "qid": 140
+  },
+  {
+    "id": "2022.acl-short.80",
+    "year": 2022,
+    "entity": "amr - to - text generation",
+    "relation": "used for",
+    "target": "optimized alignments",
+    "context": "a common way to combat exposure bias is by applying scores from evaluation metrics as rewards in reinforcement learning ( rl ) . metrics leveraging contextualized embeddings appear more flexible than their n - gram matching counterparts and thus ideal as training rewards . however , metrics such as bertscore greedily align candidate and reference tokens , which can allow system outputs to receive excess credit relative to a reference . furthermore , past approaches featuring semantic similarity rewards suffer from repetitive outputs and overfitting .",
+    "rel_sent": "Rewarding Semantic Similarity under Optimized Alignments for AMR - to - Text Generation.",
+    "qid": 141
+  },
+  {
+    "id": "2022.in2writing-1.10",
+    "year": 2022,
+    "entity": "relevant articles",
+    "relation": "used for",
+    "target": "retrieval dataset construction procedure",
+    "context": "writers such as journalists often use automatic tools tofind relevant content to include in their narratives .",
+    "rel_sent": "We formally define this task and propose a retrieval dataset construction procedure that relies on existing news articles to simulate incomplete narratives and relevant articles .",
+    "qid": 142
+  },
+  {
+    "id": "2022.ltedi-1.18",
+    "year": 2022,
+    "entity": "class imbalance",
+    "relation": "used for",
+    "target": "data augmentation technique",
+    "context": "online social networks are ubiquitous and user - friendly . nevertheless , it is vital to detect and moderate offensive content to maintain decency and empathy . however , mining social media texts is a complex task since users do n't adhere to any fixed patterns .",
+    "rel_sent": "We experiment with a number of monolingual and multilingual transformer based models such as mBERT along with a data augmentation technique for tackling class imbalance .",
+    "qid": 143
+  },
+  {
+    "id": "2022.computel-1.8",
+    "year": 2022,
+    "entity": "nepal bhasa complement clauses",
+    "relation": "used for",
+    "target": "shallow parsing",
+    "context": "accelerating the process of data collection , annotation , and analysis is an urgent need for linguistic fieldwork and documentation of endangered languages ( bird , 2009 ) .",
+    "rel_sent": "Shallow Parsing for Nepal Bhasa Complement Clauses.",
+    "qid": 144
+  },
+  {
+    "id": "2022.computel-1.20",
+    "year": 2022,
+    "entity": "annotation system",
+    "relation": "used for",
+    "target": "wp approach",
+    "context": "there are many challenges in morphological fieldwork annotation , it heavily relies on segmentation and feature labeling ( which have both practical and theoretical drawbacks ) , it 's time - intensive , and the annotator needs to be linguistically trained and may still annotate things inconsistently .",
+    "rel_sent": "Machine learning has the potential to greatly accelerate the annotation process and allow a human annotator tofocus on problematic cases , while the WP approach makes for an annotation system that is word - based and relational , removing the need to make decisions about feature labeling and segmentation early in the process and allowing speakers of the language of interest to participate more actively , since linguistic training is not necessary .",
+    "qid": 145
+  },
+  {
+    "id": "2022.in2writing-1.13",
+    "year": 2022,
+    "entity": "chinese popular song",
+    "relation": "used for",
+    "target": "controllable lyric generation system",
+    "context": "in this work , we take a further step towards satisfying practical demands in chinese lyric generation from musical short - video creators , in respect of the challenges on songs ' format constraints , creating specific lyrics from open - ended inspiration inputs , and language rhyme grace . one representative detail in these demands is to control lyric format at word level , that is , for chinese songs , creators even expect fix - length words on certain positions in a lyric to match a special melody , while previous methods lack such ability . although recent lyric generation community has made gratifying progress , most methods are not comprehensive enough to simultaneously meet these demands .",
+    "rel_sent": "ChipSong : A Controllable Lyric Generation System for Chinese Popular Song.",
+    "qid": 146
+  },
+  {
+    "id": "2022.bionlp-1.29",
+    "year": 2022,
+    "entity": "vaccine side - effect detection",
+    "relation": "used for",
+    "target": "data augmentation",
+    "context": "we study the problem of entity detection and normalization applied to patient self - reports of symptoms that arise as side - effects of vaccines . our application domain presents unique challenges that render traditional classification methods ineffective : the number of entity types is large ; and many symptoms are rare , resulting in a long - tail distribution of training examples per entity type .",
+    "rel_sent": "Data Augmentation for Rare Symptoms in Vaccine Side - Effect Detection.",
+    "qid": 147
+  },
+  {
+    "id": "2022.findings-acl.44",
+    "year": 2022,
+    "entity": "lower - resourced languages",
+    "relation": "used for",
+    "target": "annotations",
+    "context": "in this position paper , we describe our perspective on how meaningful resources for lower - resourced languages should be developed in connection with the speakers of those languages . before advancing that position , we first examine two massively multilingual resources used in language technology development , identifying shortcomings that limit their usefulness .",
+    "rel_sent": "We then discuss the importance of creating annotations for lower - resourced languages in a thoughtful and ethical way that includes the language speakers as part of the development process .",
+    "qid": 148
+  },
+  {
+    "id": "2022.acl-long.382",
+    "year": 2022,
+    "entity": "paraphrase identification",
+    "relation": "used for",
+    "target": "predicate - argument based bi - encoder",
+    "context": "paraphrase identification involves identifying whether a pair of sentences express the same or similar meanings . while cross - encoders have achieved high performances across several benchmarks , bi - encoders such as sbert have been widely applied to sentence pair tasks . they exhibit substantially lower computation complexity and are better suited to symmetric tasks .",
+    "rel_sent": "Predicate - Argument Based Bi - Encoder for Paraphrase Identification.",
+    "qid": 149
+  },
+  {
+    "id": "2022.acl-long.368",
+    "year": 2022,
+    "entity": "nlu tasks",
+    "relation": "used for",
+    "target": "model calibration",
+    "context": "a well - calibrated neural model produces confidence ( probability outputs ) closely approximated by the expected accuracy .",
+    "rel_sent": "In this paper , we explore mixup for model calibration on several NLU tasks and propose a novel mixup strategy for pre - trained language models that improves model calibration further .",
+    "qid": 150
+  },
+  {
+    "id": "2022.acl-long.5",
+    "year": 2022,
+    "entity": "tagop",
+    "relation": "used for",
+    "target": "l2i",
+    "context": "neural discrete reasoning ( ndr ) has shown remarkable progress in combining deep models with discrete reasoning . however , we find that existing ndr solution suffers from large performance drop on hypothetical questions , e.g. ' what the annualized rate of return would be if the revenue in 2020 was doubled ' . the key to hypothetical question answering ( hqa ) is counterfactual thinking , which is a natural ability of human reasoning but difficult for deep models .",
+    "rel_sent": "We apply the proposed L2I to TAGOP , the state - of - the - art solution on TAT - QA , validating the rationality and effectiveness of our approach .",
+    "qid": 151
+  },
+  {
+    "id": "2022.findings-acl.409",
+    "year": 2022,
+    "entity": "generating augmented data",
+    "relation": "used for",
+    "target": "anomaly detector",
+    "context": "recently , the problem of robustness of pre - trained language models ( prlms ) has received increasing research interest . latest studies on adversarial attacks achieve high attack success rates against prlms , claiming that prlms are not robust . however , we find that the adversarial samples that prlms fail are mostly non - natural and do not appear in reality .",
+    "rel_sent": "We also investigate two applications of the anomaly detector : ( 1 ) In data augmentation , we employ the anomaly detector to force generating augmented data that are distinguished as non - natural , which brings larger gains to the accuracy of PrLMs .",
+    "qid": 152
+  },
+  {
+    "id": "2022.findings-acl.563",
+    "year": 2022,
+    "entity": "visual and phonological features",
+    "relation": "used for",
+    "target": "bert",
+    "context": "chinese spelling correction ( csc ) is a task to detect and correct misspelled characters in chinese texts . csc is challenging since many chinese characters are visually or phonologically similar but with quite different semantic meanings . however , these methods can be sub - optimal since they correct every character of the sentence only by the context which is easily negatively affected by the misspelled characters .",
+    "rel_sent": "In this work , we propose a novel general detector - corrector multi - task framework where the corrector uses BERT to capture the visual and phonological features from each character in the raw sentence and uses a late fusion strategy to fuse the hidden states of the corrector with that of the detector to minimize the negative impact from the misspelled characters .",
+    "qid": 153
+  },
+  {
+    "id": "2022.findings-acl.1113",
+    "year": 2022,
+    "entity": "latent multilingual multimodal misalignment",
+    "relation": "used for",
+    "target": "cross - lingual transfer",
+    "context": "recent advances in multimodal vision and language modeling have predominantly focused on the english language , mostly due to the lack of multilingual multimodal datasets to steer modeling efforts .",
+    "rel_sent": "Our results suggest that simple cross - lingual transfer of multimodal models yields latent multilingual multimodal misalignment , calling for more sophisticated methods for vision and multilingual language modeling .",
+    "qid": 154
+  },
+  {
+    "id": "2022.findings-acl.1680",
+    "year": 2022,
+    "entity": "neural models",
+    "relation": "used for",
+    "target": "order - altering perturbations",
+    "context": "recent research analyzing the sensitivity of natural language understanding models to word - order perturbations has shown that neural models are surprisingly insensitive to the order of words .",
+    "rel_sent": "In this paper , we investigate this phenomenon by developing order - altering perturbations on the order of words , subwords , and characters to analyze their effect on neural models ' performance on language understanding tasks .",
+    "qid": 155
+  },
+  {
+    "id": "2022.acl-long.948",
+    "year": 2022,
+    "entity": "positive reframing",
+    "relation": "used for",
+    "target": "structured annotations",
+    "context": "with a sentiment reversal comes also a reversal in meaning . our insistence on meaning preservation makes positive reframing a challenging and semantically rich task .",
+    "rel_sent": "To facilitate rapid progress , we introduce a large - scale benchmark , Positive Psychology Frames , with 8,349 sentence pairs and 12,755 structured annotations to explain positive reframing in terms of six theoretically - motivated reframing strategies .",
+    "qid": 156
+  },
+  {
+    "id": "2022.acl-long.1046",
+    "year": 2022,
+    "entity": "pseudo - response selection",
+    "relation": "used for",
+    "target": "fine - tuned bleurt",
+    "context": "data - to - text generation focuses on generating fluent natural language responses from structured meaning representations ( mrs ) . such representations are compositional and it is costly to collect responses for all possible combinations of atomic meaning schemata , thereby necessitating few - shot generalization to novel mrs .",
+    "rel_sent": "To further improve the model 's performance , we propose an approach based on self - training using fine - tuned BLEURT for pseudo - response selection .",
+    "qid": 157
+  },
+  {
+    "id": "2022.acl-long.1120",
+    "year": 2022,
+    "entity": "multimodal event sequencing",
+    "relation": "used for",
+    "target": "machines",
+    "context": "the ability to sequence unordered events is evidence of comprehension and reasoning about real world tasks / procedures . it is essential for applications such as task planning and multi - source instruction summarization . it often requires thorough understanding of temporal common sense and multimodal information , since these procedures are often conveyed by a combination of texts and images . while humans are capable of reasoning about and sequencing unordered procedural instructions , the extent to which the current machine learning methods possess such capability is still an open question .",
+    "rel_sent": "To improve machines ' performance on multimodal event sequencing , we propose sequence - aware pretraining techniques exploiting the sequential alignment properties of both texts and images , resulting in > 5 % improvements on perfect match ratio .",
+    "qid": 158
+  },
+  {
+    "id": "2022.acl-short.1378",
+    "year": 2022,
+    "entity": "similarity measures",
+    "relation": "used for",
+    "target": "hyperbolic space",
+    "context": "interpolation - based regularisation methods such as mixup , which generate virtual training samples , have proven to be effective for various tasks and modalities .",
+    "rel_sent": "DMix leverages the hyperbolic space as a similarity measure among input samples for a richer encoded representation .",
+    "qid": 159
+  }
+]

@@ -1,0 +1,2042 @@
+[
+  {
+    "qid": 0,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Hierarchical Symbolic Execution",
+      "Hierarchical Tensor Decomposition",
+      "Hierarchical Symbolic Execution Engine",
+      "Hierarchical Symbolic Execution Engine",
+      "Hierarchical Symbolic Execution Engine",
+      "Hierarchical Symbolic Execution Engine",
+      "Hierarchical Symbolic Execution",
+      "Hierarchical Attention Networks"
+    ]
+  },
+  {
+    "qid": 1,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Contrastive Divergence Learning",
+      "Adversarial Training with Domain Randomization",
+      "Transfer Learning with Fine-Tuning",
+      "Adversarial Training with Synthetic Data",
+      "Adversarial Training with Synthetic Out-of-Distribution Data",
+      "Bayesian Neural Networks",
+      "Adversarial Training with Synthetic Data",
+      "Bayesian Neural Networks"
+    ]
+  },
+  {
+    "qid": 2,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models"
+    ]
+  },
+  {
+    "qid": 3,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning from Pre-trained Language Models",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models"
+    ]
+  },
+  {
+    "qid": 4,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Deep Learning Emotional Speech Features",
+      "Deep Learning Emotion Recognition Models",
+      "Deep Learning with Facial Expression Datasets",
+      "Deep Learning Emotional Embeddings",
+      "Facial Expression Recognition Algorithms",
+      "Deep Learning Emotional Speech Features",
+      "Deep Learning-Based Emotion Recognition",
+      "Deep Learning Emotional Speech Features"
+    ]
+  },
+  {
+    "qid": 5,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Counterfactual Data Augmentation",
+      "Counterfactual Data Augmentation",
+      "Counterfactual Data Augmentation",
+      "Counterfactual Data Augmentation",
+      "Counterfactual Data Augmentation",
+      "Counterfactual Data Augmentation",
+      "Counterfactual Data Augmentation",
+      "Counterfactual Data Augmentation"
+    ]
+  },
+  {
+    "qid": 6,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Style Transfer with Adversarial Networks",
+      "Contrastive Language-Learning Objective",
+      "Back-Translation with Style",
+      "Back-Translation with Synthetic Pairs",
+      "Style Transfer Using Adversarial Networks",
+      "Style Transfer Adversarial Networks",
+      "Back-Translation with Formality Control",
+      "Style Transfer Adversarial Networks"
+    ]
+  },
+  {
+    "qid": 7,
+    "condition": "direct",
+    "distinct_rate": 0.375,
+    "n_clusters": 3,
+    "M": 8,
+    "names": [
+      "Adaptive Gradient Methods",
+      "Pre-trained Language Models with Adaptive Tuning",
+      "Pretrained Task-Specific Adapter Layers",
+      "Adaptive Gradient Methods",
+      "Adapter Modules",
+      "Adapter Modules",
+      "Adapter Modules",
+      "Pretrained Language Model Distillation"
+    ]
+  },
+  {
+    "qid": 8,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Transfer Learning from Pre-trained Models",
+      "Multi-task Learning Framework",
+      "Multi-task Learning Framework",
+      "Contrastive Learning Framework",
+      "Multi-task Learning Framework",
+      "Contrastive Learning Framework",
+      "Contrastive Learning with Augmentations",
+      "Contrastive Learning Framework"
+    ]
+  },
+  {
+    "qid": 9,
+    "condition": "direct",
+    "distinct_rate": 0.375,
+    "n_clusters": 3,
+    "M": 8,
+    "names": [
+      "Text-to-Audio Synthesis Models",
+      "CTC-Char-Level Language Model",
+      "CTC-LM Joint Training with Pseudo-Audio",
+      "Text-to-Audio Synthesis Models",
+      "Synthetic Data Generation",
+      "Unsupervised Pre-training with CTC",
+      "Text-only Domain Adaptation with Pseudo-labeling",
+      "Text-to-Audio Synthesis Models"
+    ]
+  },
+  {
+    "qid": 10,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Hierarchical Transformer Encoder",
+      "Hierarchical Transformer Encoder",
+      "Sentence Transformers",
+      "Hierarchical Transformer Encoder",
+      "Hierarchical Transformer Encoder",
+      "Hierarchical Transformer Encoding",
+      "Sentence-BERT Embeddings",
+      "Hierarchical Transformer Encoder"
+    ]
+  },
+  {
+    "qid": 11,
+    "condition": "direct",
+    "distinct_rate": 0.375,
+    "n_clusters": 3,
+    "M": 8,
+    "names": [
+      "Adversarial Dialogue Generation",
+      "Synthetic Adversarial Dialogues",
+      "Contrastive Divergence Learning",
+      "Human-In-The-Loop Annotation",
+      "Adversarial Data Augmentation",
+      "Adversarial Dialogue Generation",
+      "Adversarial Dialogue Agents",
+      "Pre-trained Language Models with Contrastive Learning"
+    ]
+  },
+  {
+    "qid": 12,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Pre-trained Language Models",
+      "Pre-trained Language Models (e.g., BERT)",
+      "Bidirectional Encoder Representations from Transformers (BERT)",
+      "Bidirectional Encoder Representations from Transformers (BERT)",
+      "Bidirectional Encoder Representations from Transformers (BERT)",
+      "Contrastive Language-Image Pre-Training (CLIP)",
+      "BERT Embeddings",
+      "Pre-trained Language Models"
+    ]
+  },
+  {
+    "qid": 13,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Data Augmentation Techniques",
+      "Multi-lingual Transfer Learning with Synthetic Data",
+      "Multilingual Data Augmentation Techniques",
+      "Multi-lingual Transfer Learning with Synthetic Data",
+      "Multi-Task Learning Framework",
+      "Data Augmentation Techniques",
+      "Cross-Lingual Transfer Learning",
+      "Multilingual Transfer Learning with Synthetic Data"
+    ]
+  },
+  {
+    "qid": 14,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Dense Passage Retrieval (DPR)",
+      "Enhanced Semantic Embedding Techniques",
+      "Dense Passage Retrieval (DPR)",
+      "Augmented Sparse Phrases Indexing",
+      "Augmented Question Embedding with BERT",
+      "Dense Passage Retrieval (DPR)",
+      "Dense Passage Retrieval (DPR)",
+      "Dense Passage Retrieval (DPR)"
+    ]
+  },
+  {
+    "qid": 15,
+    "condition": "direct",
+    "distinct_rate": 0.375,
+    "n_clusters": 3,
+    "M": 8,
+    "names": [
+      "Contrastive Learning Framework",
+      "Conditional Random Fields (CRFs)",
+      "Contrastive Learning Framework",
+      "Contrastive Learning Objective",
+      "Contrastive Learning Objective",
+      "Contrastive Learning Framework",
+      "Contrastive Divergence Learning",
+      "Conditional Neural Language Model"
+    ]
+  },
+  {
+    "qid": 16,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Adaptive Data Augmentation Techniques",
+      "Adversarial Training with Distributional Shifts",
+      "Adversarial Training with Out-of-Distribution Examples",
+      "Adversarial Data Augmentation",
+      "Data Augmentation Techniques",
+      "Adversarial Data Augmentation",
+      "Adaptive Contextual Embeddings",
+      "Adversarial Training for Distribution Shift"
+    ]
+  },
+  {
+    "qid": 17,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Dataset Distillation",
+      "Dataset Augmentation Techniques",
+      "Synthetic Data Augmentation",
+      "Gradual Unfreezing with Probing",
+      "Data Augmentation Techniques",
+      "Synthetic Data Augmentation",
+      "Synthetic Data Generation Techniques",
+      "Synthetic Data Generation Techniques"
+    ]
+  },
+  {
+    "qid": 18,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Explainable AI (XAI) Frameworks",
+      "Explainable AI Question Answering Framework",
+      "Interpretable Machine Learning Models",
+      "Explainable AI (XAI) Frameworks",
+      "Explanation-Aware Question Answering System",
+      "Explainable AI (XAI) Frameworks",
+      "Human-in-the-loop Evaluation Framework",
+      "Explainable AI (XAI) Frameworks"
+    ]
+  },
+  {
+    "qid": 19,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Multilingual Transformer Models",
+      "Multilingual Transformer Models",
+      "Multilingual Transformer Models",
+      "Multilingual Transformer Models",
+      "Multilingual Transformer Models",
+      "Transfer Learning with Multilingual Models",
+      "Multilingual Transformer Models",
+      "Multilingual Transformer Models"
+    ]
+  },
+  {
+    "qid": 20,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Automated Fact-Checking Algorithms",
+      "Natural Language Processing (NLP) Models",
+      "Natural Language Processing (NLP) Models",
+      "Pre-trained Language Models",
+      "Automated Fact-Checking Systems",
+      "Transformer-based Language Models",
+      "Transformer-based Language Models",
+      "Pre-trained Language Models"
+    ]
+  },
+  {
+    "qid": 21,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Distributional Semantic Models",
+      "Dependency Parsing Models",
+      "Dependency Parsing with Graph Neural Networks",
+      "Distributional Semantic Models (DSM)",
+      "Dependency Parsing Models",
+      "Dependency Parsing Models",
+      "Dependency Parsing with Embeddings",
+      "Dependency Parsing Models"
+    ]
+  },
+  {
+    "qid": 22,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Pretrained Language Models with Fine-Tuning",
+      "Deep Learning-based Sentiment Analysis Models",
+      "Transfer Learning with Pre-trained Models",
+      "Sentiment Analysis with Pre-trained Language Models",
+      "Pre-trained Language Models",
+      "Transfer Learning from Large Language Models",
+      "Hierarchical Attention Networks",
+      "Hierarchical Attention Networks"
+    ]
+  },
+  {
+    "qid": 23,
+    "condition": "direct",
+    "distinct_rate": 0.375,
+    "n_clusters": 3,
+    "M": 8,
+    "names": [
+      "Multi-modal Fusion Networks",
+      "Graph Neural Networks (GNNs)",
+      "Neural Module Networks",
+      "Knowledge Graph Embeddings",
+      "Graph Neural Networks (GNNs)",
+      "Graph Neural Networks (GNNs)",
+      "Data-to-Text Generation Models",
+      "Neural Module Networks"
+    ]
+  },
+  {
+    "qid": 24,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Argument Quality Framework",
+      "Argument Quality Frameworks",
+      "Argument Mining Techniques",
+      "Counterfactual Data Augmentation",
+      "Argument Quality Frameworks",
+      "Counterfactual Data Augmentation",
+      "Counterfactual Data Augmentation",
+      "Counterfactual Data Augmentation"
+    ]
+  },
+  {
+    "qid": 25,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Pre-trained Language Models with Fine-tuning",
+      "Pre-trained Language Models with Adversarial Training",
+      "Pre-trained Language Models",
+      "Pre-trained Language Models with Adversarial Training",
+      "Transfer Learning with BERT",
+      "Pre-trained Transformer Models",
+      "Transformer-based Language Models",
+      "Pre-trained Language Model Fine-Tuning"
+    ]
+  },
+  {
+    "qid": 26,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Hierarchical Attention Networks",
+      "Hierarchical Attention Mechanism",
+      "Hierarchical Attention Mechanism",
+      "Document-level NLI Fine-tuning",
+      "Document-level NLI Adaptation Framework",
+      "Multi-Sentence NLI Model Adaptation",
+      "Hierarchical Attention Networks",
+      "Multi-Sentence NLI Framework"
+    ]
+  },
+  {
+    "qid": 27,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Convolutional Neural Networks (CNNs)",
+      "Convolutional Neural Networks (CNNs)",
+      "Convolutional Neural Networks (CNNs)",
+      "Convolutional Neural Networks (CNNs)",
+      "Convolutional Neural Networks (CNNs)",
+      "Convolutional Neural Networks (CNNs)",
+      "Convolutional Neural Networks (CNNs)",
+      "Convolutional Neural Networks (CNNs)"
+    ]
+  },
+  {
+    "qid": 28,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Unsupervised Byte-Pair Encoding (BPE)",
+      "Byte Pair Encoding (BPE)",
+      "Byte Pair Encoding (BPE)",
+      "Byte Pair Encoding (BPE)",
+      "Byte Pair Encoding (BPE)",
+      "Byte Pair Encoding (BPE)",
+      "Byte Pair Encoding (BPE)",
+      "Byte Pair Encoding (BPE)"
+    ]
+  },
+  {
+    "qid": 29,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Emotion Recognition Algorithms",
+      "Emotional AI Model",
+      "Emotional Intelligence Algorithms",
+      "Emotional Intelligence Algorithms",
+      "Emotion Recognition Algorithms",
+      "Emotion Recognition AI Models",
+      "Emotion Recognition Neural Networks",
+      "Emotion Recognition API"
+    ]
+  },
+  {
+    "qid": 30,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Transformer-based Language Models",
+      "Long Short-Term Memory (LSTM)",
+      "Hierarchical Attention Networks",
+      "Long Short-Term Memory (LSTM)",
+      "Hierarchical Attention Networks",
+      "Long Short-Term Memory Networks (LSTM)",
+      "Transformer-based Language Models",
+      "Transformer-based language models"
+    ]
+  },
+  {
+    "qid": 31,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Adaptive Attention Masking",
+      "Adaptive Attention Weighing Mechanism",
+      "Adaptive Attention Masking",
+      "Positional Encoding from Transformers",
+      "Attention Mechanism with Positional Encoding",
+      "Adaptive Attention Mechanism",
+      "Positional Encoding from Transformers",
+      "Adaptive Attention Mechanism"
+    ]
+  },
+  {
+    "qid": 32,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Multi-task Learning Framework",
+      "Multi-Task Learning Framework",
+      "Multimodal Pre-Training",
+      "Multi-modal Pre-training",
+      "Multimodal Pre-training Framework",
+      "Multimodal Pre-Training Framework",
+      "Multitask Learning Framework",
+      "Multi-task Pre-training Framework"
+    ]
+  },
+  {
+    "qid": 33,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Entity Relation Graphs",
+      "Entity Relation Graph Embeddings",
+      "Entity Relation Graph Embeddings",
+      "Graph Convolutional Networks (GCNs)",
+      "BERT-based Sequence Classification",
+      "Pre-trained Language Models",
+      "Entity Relation Graphs",
+      "Entity Relation Graph Embeddings"
+    ]
+  },
+  {
+    "qid": 34,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "TF-IDF (Term Frequency-Inverse Document Frequency)",
+      "TF-IDF (Term Frequency-Inverse Document Frequency)",
+      "TF-IDF (Term Frequency-Inverse Document Frequency)",
+      "TF-IDF (Term Frequency-Inverse Document Frequency)",
+      "TF-IDF (Term Frequency-Inverse Document Frequency)",
+      "TF-IDF (Term Frequency-Inverse Document Frequency)",
+      "TF-IDF (Term Frequency-Inverse Document Frequency)",
+      "TF-IDF (Term Frequency-Inverse Document Frequency)"
+    ]
+  },
+  {
+    "qid": 35,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Transformer Decoder Layers",
+      "Decoder-Only Transformer Architecture",
+      "Decoder-Only Transformer Architecture",
+      "Transformer Decoder-only Architecture",
+      "Transformer Decoder Layers",
+      "Transformer Decoder-Only Architecture",
+      "Decoder-Only Transformers",
+      "Transformer Decoder Blocks"
+    ]
+  },
+  {
+    "qid": 36,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Adversarial Training Mechanism",
+      "Contrastive Learning Mechanism",
+      "Contrastive Learning Framework",
+      "Contrastive Learning Objective",
+      "Contrastive Learning Mechanism",
+      "Contrastive Learning Mechanism",
+      "Contrastive Learning Mechanism",
+      "Contrastive Learning Mechanism"
+    ]
+  },
+  {
+    "qid": 37,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Model Pruning Techniques",
+      "Model Parallelism Techniques",
+      "Model Pruning Techniques",
+      "Model Pruning and Quantization Techniques",
+      "Model Pruning Techniques",
+      "Model Pruning Techniques",
+      "Model Pruning Techniques",
+      "Model Pruning and Quantization Techniques"
+    ]
+  },
+  {
+    "qid": 38,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Variational Autoencoder (VAE)",
+      "Variational Autoencoder (VAE) with FactorVAE Regularizer",
+      "Variational Autoencoder (VAE)",
+      "Variational Autoencoder (VAE)",
+      "Variational Autoencoder (VAE) with Factorized Latent Space",
+      "Variational Autoencoder (VAE) with Factorized Latent Space",
+      "Variational Autoencoder (VAE)",
+      "Variational Autoencoder (VAE)"
+    ]
+  },
+  {
+    "qid": 39,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Emotionally Attuned Recurrent Network",
+      "Emotion Recognition Neural Networks",
+      "Multi-Agent Reinforcement Learning (MARL)",
+      "Contextual Multi-Agent Reinforcement Learning",
+      "Hierarchical Attention Networks for Emotion",
+      "Multi-Agent Reinforcement Learning with Emotion Encoding",
+      "Hierarchical Attention Networks",
+      "Emotion Recognition in Group Settings"
+    ]
+  },
+  {
+    "qid": 40,
+    "condition": "direct",
+    "distinct_rate": 0.375,
+    "n_clusters": 3,
+    "M": 8,
+    "names": [
+      "Graph Autoencoders",
+      "Graph Autoencoders",
+      "Meta-path-based Graph Embedding",
+      "Meta-path guided random walk",
+      "Graph-based Pre-training Models",
+      "Graph Autoencoders",
+      "Graph-based Node Embedding Techniques",
+      "Graph Autoencoders"
+    ]
+  },
+  {
+    "qid": 41,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Transfer Learning with Pretrained Multilingual Models",
+      "Transfer Learning with Pre-trained Multilingual Models",
+      "Cross-Lingual Transfer Learning",
+      "Zero-Shot Cross-Lingual Transfer Learning",
+      "Transfer Learning with Pre-trained Multilingual Models",
+      "Zero-Shot Cross-Lingual Transfer Learning",
+      "Cross-Lingual Transfer Learning",
+      "Synthetic Data Generation Techniques"
+    ]
+  },
+  {
+    "qid": 42,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Molecular Representation Learning",
+      "ChemBERTa",
+      "Molecular Representation with SMILES Strings",
+      "Molecular Representation Learning",
+      "Molecular Representation Learning",
+      "Molecular Representation Learning",
+      "Molecular Representation Learning",
+      "Chemical Language Representation"
+    ]
+  },
+  {
+    "qid": 43,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Hierarchical Reinforcement Learning",
+      "Hierarchical Reinforcement Learning",
+      "Hierarchical Reinforcement Learning",
+      "Hierarchical Reinforcement Learning (HRL)",
+      "Hierarchical Reinforcement Learning (HRL)",
+      "Hierarchical Reinforcement Learning",
+      "Hierarchical Reinforcement Learning (HRL)",
+      "Hierarchical Reinforcement Learning (HRL)"
+    ]
+  },
+  {
+    "qid": 44,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Fairness-Aware Machine Learning",
+      "Fairness-Aware Machine Learning Algorithms",
+      "Fairness-aware Machine Learning Algorithms",
+      "Fairness-aware Machine Learning Algorithms",
+      "Fairness-aware Machine Learning Algorithms",
+      "Fairness-aware Machine Learning",
+      "Fairness-aware Machine Learning Algorithms",
+      "Fairness-aware Machine Learning Algorithms"
+    ]
+  },
+  {
+    "qid": 45,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Meta-Augmentation Framework",
+      "Transfer Learning with Pretrained Models",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Augmentation Frameworks",
+      "Transfer Learning with Pre-trained Models",
+      "Transfer Learning with Pre-trained Models"
+    ]
+  },
+  {
+    "qid": 46,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Personalized Attention Mechanism",
+      "User-specific Interaction Patterns",
+      "Personalized Embedding Space",
+      "User-Item Interaction Embeddings",
+      "User-Item Interaction Matrix",
+      "User-Item Interaction Matrix",
+      "Personalized Attention Mechanisms",
+      "User-Item Interaction Matrix"
+    ]
+  },
+  {
+    "qid": 47,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Pre-trained Language Models with Scientific Corpora",
+      "Pre-trained Language Models with Transfer Learning",
+      "Pre-trained Language Models",
+      "Pre-trained Scientific Language Models",
+      "Pre-trained Scientific Language Models",
+      "Active Learning with Expert Feedback",
+      "Pre-trained Language Models",
+      "Pretrained Language Models with Domain Adaptation"
+    ]
+  },
+  {
+    "qid": 48,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Word Embedding Synonym Expansion",
+      "Word Embedding Synonym Networks",
+      "Word Embedding Synonym Aggregation",
+      "Word2Vec Synonym Expansion",
+      "Multi-View Representation Learning",
+      "Synonym Expansion Network",
+      "Word Embedding Synonym Integration",
+      "Multi-Sense Embedding Learning"
+    ]
+  },
+  {
+    "qid": 49,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Adaptive Question Generation Model",
+      "Adaptive Question Generation Model",
+      "Adaptive Question Generation Model",
+      "Adaptive Question Generation Model",
+      "Adaptive Question Generation Model",
+      "Adaptive Question Generation Model",
+      "Adaptive Question Generation Model",
+      "Adaptive Question Generation Model"
+    ]
+  },
+  {
+    "qid": 50,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Gesture Recognition Software",
+      "Gesture Recognition Software",
+      "Sign Language Recognition Software",
+      "Gesture Recognition Software",
+      "Gestural Recognition Software",
+      "Gesture Recognition Software",
+      "Sign Language Gesture Recognition Software",
+      "Gesture Recognition Software"
+    ]
+  },
+  {
+    "qid": 51,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Visual Gesture Recognition AI",
+      "Gesture Recognition AI",
+      "Gesture Recognition Software",
+      "Gesture Recognition Software",
+      "Gesture Recognition Software",
+      "Gesture Recognition Software",
+      "Gesture Recognition Software",
+      "Gesture Recognition Software"
+    ]
+  },
+  {
+    "qid": 52,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Adaptive Post-Editing Effort Metric",
+      "Confidence Scoring Mechanism",
+      "Automated Quality Estimation (AQE) Models",
+      "Confidence Score Calibration",
+      "Human-in-the-loop Evaluation System",
+      "Human Post-Editing Effort Metrics",
+      "Confidence Score Thresholding",
+      "Adaptive Confidence Estimation"
+    ]
+  },
+  {
+    "qid": 53,
+    "condition": "direct",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Few-Shot Learning Techniques",
+      "Few-Shot Learning with Pre-Trained Models",
+      "Adaptive Prompt Template Generation",
+      "Few-Shot Learning Techniques",
+      "Adaptive Prompt Tuning",
+      "Prompt Pattern Generative Model",
+      "Prompt Pattern Generation Algorithms",
+      "Automated Prompt Template Generation"
+    ]
+  },
+  {
+    "qid": 54,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Transformer-based Positional Encoding",
+      "Positional Encoding from Transformers",
+      "Positional Encoding from Transformers",
+      "Transformer-based Positional Encoding",
+      "Transformer-based Positional Encoding",
+      "Positional Encoding from Transformers",
+      "Positional Encoding from Transformers",
+      "Positional Encoding from Transformers"
+    ]
+  },
+  {
+    "qid": 55,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Graph Neural Networks (GNNs)",
+      "Graph Neural Networks (GNNs)",
+      "Dynamic Graph Neural Networks",
+      "Dynamic Graph Neural Networks",
+      "Dynamic Graph Neural Networks",
+      "Dynamic Graph Neural Networks",
+      "Graph Neural Networks (GNNs)",
+      "Dynamic Graph Neural Networks"
+    ]
+  },
+  {
+    "qid": 56,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Semi-Structured Data Parsing Algorithms",
+      "Key-Value Pair Extraction Model",
+      "Semi-Structured Data Parsing Algorithms",
+      "Semi-Structured Data Parsing Algorithms",
+      "Semi-Structured Data Parsing Algorithms",
+      "Semi-Structured Data Parsing Algorithms",
+      "Semi-Structured Data Parsing Algorithms",
+      "Semi-Structured Data Parsing Algorithms"
+    ]
+  },
+  {
+    "qid": 57,
+    "condition": "direct",
+    "distinct_rate": 0.375,
+    "n_clusters": 3,
+    "M": 8,
+    "names": [
+      "Temporal News Environment Embedding",
+      "Social Media Sentiment Analysis",
+      "Temporal Graph Neural Networks (TGNNs)",
+      "Social Media Trend Analysis API",
+      "Topic Modeling Algorithms",
+      "Social Media Trend Analysis",
+      "Social Media Trend Analysis",
+      "Social Media Trend Analysis"
+    ]
+  },
+  {
+    "qid": 58,
+    "condition": "direct",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Multilingual Sequence-to-Sequence Models",
+      "Multilingual Sequence-to-Sequence Model",
+      "Pre-trained Multilingual Speech Recognition Model",
+      "Multi-lingual Sequence-to-Sequence Models",
+      "Multilingual Sequence-to-Sequence Models",
+      "Multilingual Sequence-to-Sequence Models",
+      "Multilingual Encoder-Decoder Architecture",
+      "Multilingual Sequence-to-Sequence Models"
+    ]
+  },
+  {
+    "qid": 59,
+    "condition": "direct",
+    "distinct_rate": 0.375,
+    "n_clusters": 3,
+    "M": 8,
+    "names": [
+      "Hate Speech Detection Algorithms",
+      "Homophobia Detection Algorithm",
+      "Homophily-Based Community Detection Algorithms",
+      "Sentiment Analysis with Homophobic Lexicon",
+      "Hate Speech Detection Algorithms",
+      "Sentiment Analysis Algorithms",
+      "Machine Learning Text Classification Models",
+      "Sentiment Analysis with LGBTQ+ Lexicon"
+    ]
+  },
+  {
+    "qid": 0,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "multi-level data structure",
+      "multi-level data structure",
+      "multi-level data structure",
+      "multi-level data structure",
+      "multi-level data structure",
+      "multi-level data structure",
+      "multi-level data structure",
+      "multi-level data structure"
+    ]
+  },
+  {
+    "qid": 1,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Reason-Maintenance Techniques",
+      "Reason-maintenance techniques",
+      "Reason-maintenance techniques",
+      "Reason-maintenance techniques",
+      "Reason-maintenance techniques",
+      "Reason-maintenance techniques",
+      "Reason-maintenance techniques",
+      "Reason-maintenance techniques"
+    ]
+  },
+  {
+    "qid": 2,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "large-scale, open-vocabulary personality detection",
+      "Large-scale, open-vocabulary personality detection",
+      "large-scale, open-vocabulary personality detection",
+      "Large-scale, open-vocabulary personality detection",
+      "Large-scale, open-vocabulary personality detection",
+      "Large-scale, open-vocabulary personality detection",
+      "large-scale, open-vocabulary personality detection",
+      "large-scale, open-vocabulary personality detection"
+    ]
+  },
+  {
+    "qid": 3,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "large-scale, open-vocabulary personality detection",
+      "large-scale, open-vocabulary personality detection",
+      "large-scale, open-vocabulary personality detection",
+      "large-scale, open-vocabulary personality detection",
+      "large-scale, open-vocabulary personality detection",
+      "large-scale, open-vocabulary personality detection",
+      "large-scale, open-vocabulary personality detection",
+      "large-scale, open-vocabulary personality detection"
+    ]
+  },
+  {
+    "qid": 4,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Multi-modal Emotion Recognition",
+      "Multi-modal Emotion Recognition",
+      "Multi-modal emotion recognition",
+      "Multi-modal emotion recognition",
+      "Multi-modal emotion recognition",
+      "Multi-modal Emotion Recognition",
+      "Multi-modal emotion recognition",
+      "Multi-modal emotion recognition"
+    ]
+  },
+  {
+    "qid": 5,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Natural Question and Response Generation",
+      "Natural Question and Response Generation",
+      "Natural Question and Response Generation",
+      "Natural Question and Response Generation",
+      "Natural Question and Response Generation",
+      "Natural Question and Response Generation",
+      "Natural Question and Response Generation",
+      "Natural Question and Response Generation"
+    ]
+  },
+  {
+    "qid": 6,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "data-to-text generation tasks",
+      "data-to-text generation tasks",
+      "text-to-text generation",
+      "data-to-text generation tasks",
+      "Text-to-text generation",
+      "text-to-text generation",
+      "Data-to-text generation tasks",
+      "data-to-text generation"
+    ]
+  },
+  {
+    "qid": 7,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Coarse-to-fine method",
+      "Coarse-to-fine method",
+      "Coarse-to-fine method",
+      "Coarse-to-fine models",
+      "Coarse-to-fine method",
+      "Coarse-to-fine models",
+      "Coarse-to-fine Method",
+      "Coarse-to-fine models"
+    ]
+  },
+  {
+    "qid": 8,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Task-Oriented Word Embedding Method",
+      "Task-Oriented Word Embedding Method",
+      "Task-oriented word embedding method",
+      "Task-oriented word embedding method",
+      "Task-oriented word embedding method",
+      "Task-oriented word embedding method",
+      "task-oriented word embedding method",
+      "Task-oriented word embedding method"
+    ]
+  },
+  {
+    "qid": 9,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "end-to-end speech recognition",
+      "End-to-end Speech Recognition",
+      "Limited-Domain Speech Recognition Tasks",
+      "End-to-end speech recognition",
+      "Limited-Domain Speech Recognition Tasks",
+      "Limited-Domain Speech Recognition Tasks",
+      "end-to-end speech recognition",
+      "End-to-end Speech Recognition"
+    ]
+  },
+  {
+    "qid": 10,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Sentence-BERT",
+      "Sentence-BERT (SBERT)",
+      "Sentence Embedding Techniques",
+      "Sentence Embedding Models",
+      "Sentence-BERT",
+      "Sentence Embedding Models",
+      "Sentence-BERT (SBERT)",
+      "Sentence Embedding Model"
+    ]
+  },
+  {
+    "qid": 11,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Multi-party Dialogue Dataset",
+      "Online Dialogue Evaluation",
+      "Multi-party Dialogue Dataset",
+      "Multi-party Dialogue Dataset",
+      "Multi-party Dialogue Dataset",
+      "Multi-party Dialogue Dataset",
+      "Multi-party dialogue dataset",
+      "Online Dialogue Evaluation"
+    ]
+  },
+  {
+    "qid": 12,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Pre-trained Natural Language Understanding",
+      "Pre-trained Natural Language Understanding",
+      "Pre-trained Natural Language Understanding",
+      "Pre-trained Natural Language Understanding",
+      "Pre-trained Natural Language Understanding",
+      "Pre-trained Natural Language Understanding",
+      "Pre-trained Natural Language Understanding",
+      "Pre-trained Natural Language Understanding"
+    ]
+  },
+  {
+    "qid": 13,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Cross-lingual Question Answering Task",
+      "Cross-Lingual Question Answering Task",
+      "Cross-Lingual Question Answering Task",
+      "Cross-Lingual Question Answering Task",
+      "Cross-lingual Question Answering Task",
+      "Cross-lingual Question Answering Task",
+      "Cross-lingual Question Answering Task",
+      "Cross-lingual Question Answering Task"
+    ]
+  },
+  {
+    "qid": 14,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Context-Aware Question Matching",
+      "Context-Aware Question Matching",
+      "Context-Aware Question Matching",
+      "Context-Aware Question Matching",
+      "Context-Aware Question Matching",
+      "Context-aware question matching",
+      "Context-Aware Question Matching",
+      "Context-Aware Question Matching"
+    ]
+  },
+  {
+    "qid": 15,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Latent Entities Extraction (LEE)",
+      "Latent Entities Extraction (LEE)",
+      "Latent Entities Extraction (LEE)",
+      "Latent Entities Extraction (LEE)",
+      "Latent Entities Extraction (LEE)",
+      "Latent Entities Extraction (LEE)",
+      "Latent Entities Extraction (LEE)",
+      "Latent Entities Extraction (LEE)"
+    ]
+  },
+  {
+    "qid": 16,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Cross-domain sentiment classification",
+      "Cross-Domain Sentiment Classification",
+      "Cross-domain sentiment classification",
+      "Cross-domain sentiment classification",
+      "Cross-domain sentiment classification",
+      "Cross-domain sentiment classification",
+      "Cross-domain sentiment classification",
+      "Cross-domain sentiment classification"
+    ]
+  },
+  {
+    "qid": 17,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "high-quality dataset",
+      "high-quality dataset",
+      "high-quality dataset",
+      "High-quality dataset",
+      "high-quality dataset",
+      "high-quality dataset",
+      "high-quality dataset",
+      "high-quality dataset"
+    ]
+  },
+  {
+    "qid": 18,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "why-question answering",
+      "why-question answering",
+      "why-question answering",
+      "why-question answering",
+      "why-question answering",
+      "why-question answering",
+      "why-question answering",
+      "why-question answering"
+    ]
+  },
+  {
+    "qid": 19,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Low-resource target language translation",
+      "Low-resource target language translation",
+      "Low-resource target language translation",
+      "Low-resource target language translation",
+      "Low-resource target language translation",
+      "Low-resource target language translation",
+      "Low-resource target language translation",
+      "Low-resource target language translation"
+    ]
+  },
+  {
+    "qid": 20,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Evidence-based fact checking of claims",
+      "Evidence-based fact checking of claims",
+      "Evidence-based fact checking of claims",
+      "Evidence-based fact checking of claims",
+      "evidence-based fact checking of claims",
+      "evidence-based fact checking of claims",
+      "Evidence-based fact checking of claims",
+      "Evidence-Based Fact Checking of Claims"
+    ]
+  },
+  {
+    "qid": 21,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Morpho-Syntactic Properties",
+      "Morpho-Syntactic Indicators",
+      "Morpho-syntactic Variation",
+      "Morpho-Syntactic Properties",
+      "Morpho-Syntactic Variation",
+      "Morpho-syntactic Variation",
+      "Morpho-Syntactic Indicators",
+      "Morpho-syntactic Properties"
+    ]
+  },
+  {
+    "qid": 22,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "depression - specific annotated corpus",
+      "depression - specific annotated corpus",
+      "Depression-specific annotated corpus",
+      "Depression - specific annotated corpus",
+      "Depression-specific annotated corpus",
+      "depression-specific annotated corpus",
+      "depression-specific annotated corpus",
+      "depression - specific annotated corpus"
+    ]
+  },
+  {
+    "qid": 23,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Linked Data-Driven Question Answering",
+      "Linked Data-Driven Question Answering",
+      "Linked Data-Driven Question Answering",
+      "Linked Data-Driven Question Answering",
+      "Linked Data-Driven Question Answering",
+      "Linked Data-Driven Question Answering",
+      "Linked Data-Driven Question Answering",
+      "Linked Data-Driven Question Answering"
+    ]
+  },
+  {
+    "qid": 24,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Semantic Role Labeling of Implicit Arguments",
+      "Semantic Role Labeling of Implicit Arguments",
+      "Semantic Bias",
+      "Semantic Role Labeling of Implicit Arguments",
+      "Semantic Role Labeling of Implicit Arguments",
+      "Semantic Role Labeling of Implicit Arguments",
+      "Semantic Role Labeling of Implicit Arguments",
+      "Argumentation Structure Parsing (ASP)"
+    ]
+  },
+  {
+    "qid": 25,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "detection of abusive language",
+      "detection of abusive language",
+      "detection of abusive language",
+      "detection of abusive language",
+      "detection of abusive language",
+      "detection of abusive language",
+      "detection of abusive language",
+      "detection of abusive language"
+    ]
+  },
+  {
+    "qid": 26,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "abstractive multi-document summarization task",
+      "Query Focused Multi-Document Abstractive Summarization",
+      "abstractive multi-document summarization task",
+      "abstractive multi-document summarization task",
+      "abstractive multi-document summarization task",
+      "abstractive multi-document summarization task",
+      "Near-Extractive Summarization",
+      "abstractive multi-document summarization task"
+    ]
+  },
+  {
+    "qid": 27,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Text-based Deception Detection",
+      "Text-based Deception Detection",
+      "Text-based Deception Detection",
+      "Text-based Deception Detection",
+      "Text-based Deception Detection",
+      "Text-based Deception Detection",
+      "Text-based Deception Detection",
+      "Text-based Deception Detection"
+    ]
+  },
+  {
+    "qid": 28,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Morpho-Semantic Lexical Rules (MSLRs)",
+      "Morpho-Semantic Lexical Rules (MSLRs)",
+      "Morpho-Semantic Lexical Rules (MSLRs)",
+      "Morpho-Semantic Lexical Rules (MSLRs)",
+      "Morpho-Semantic Lexical Rules (MSLRs)",
+      "Morpho-Semantic Lexical Rules (MSLRs)",
+      "Morpho-Semantic Lexical Rules (MSLRs)",
+      "Morpho-Semantic Lexical Rules (MSLRs)"
+    ]
+  },
+  {
+    "qid": 29,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Emotional Dialogue Exchange Patterns",
+      "Emotional Dialogue Exchange Patterns",
+      "Emotional Dialogue Exchange Patterns",
+      "Emotional Dialogue Exchange Patterns",
+      "Emotional Dialogue Exchange Patterns",
+      "Emotional Dialogue Exchange Patterns",
+      "Emotional Dialogue Exchange Patterns",
+      "Emotional Dialogue Exchange Patterns"
+    ]
+  },
+  {
+    "qid": 30,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Fine-grained Question-Answer Features",
+      "Fine-grained Question-Answer Features",
+      "Fine-grained question-answer features",
+      "Fine-grained question-answer features",
+      "Fine-grained question-answer features",
+      "Fine-grained question-answer features",
+      "Fine-grained question-answer features",
+      "Fine-grained question-answer features"
+    ]
+  },
+  {
+    "qid": 31,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Conditional Masked Translation Model (CMTM)",
+      "Conditional Masked Translation Model (CMTM)",
+      "Conditional Masked Translation Model (CMTM)",
+      "Conditional Masked Translation Model (CMTM)",
+      "Conditional Masked Translation Model (CMTM)",
+      "Conditional Masked Translation Model (CMTM)",
+      "Conditional Masked Translation Model (CMTM)",
+      "Conditional Masked Translation Model (CMTM)"
+    ]
+  },
+  {
+    "qid": 32,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Pre-trained Language Models",
+      "pre-training language encoders",
+      "Pre-trained Language Models",
+      "pre-training language encoders",
+      "pre-training language encoders",
+      "pre-trained language models",
+      "pre-trained language models",
+      "pre-training language encoders"
+    ]
+  },
+  {
+    "qid": 33,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Document-level Relation Extraction (DRE)",
+      "Document-level Relation Extraction (DRE)",
+      "Document-level Relation Extraction (DRE)",
+      "Document-level Relation Extraction (DRE)",
+      "Document-level Relation Extraction (DRE)",
+      "Document-level Relation Extraction (DRE)",
+      "Document-level Relation Extraction (DRE)",
+      "Document-level Relation Extraction (DRE)"
+    ]
+  },
+  {
+    "qid": 34,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "real-time crowd captioning",
+      "real-time generation of more readable captions",
+      "Real-Time Crowd Captioning",
+      "Real-Time Crowd Captioning",
+      "real-time crowd captioning",
+      "Real-Time Crowd Captioning",
+      "real-time generation of more readable captions",
+      "Real-time Crowd Captioning"
+    ]
+  },
+  {
+    "qid": 35,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Code Snippets",
+      "Code Snippets",
+      "Code Snippets",
+      "Code Snippets",
+      "Code Snippets",
+      "Code Snippets",
+      "Code Snippets",
+      "Code Snippets"
+    ]
+  },
+  {
+    "qid": 36,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Contextual Augmentation of Pretrained Language Models",
+      "Contextual Augmentation of Pretrained Language Models",
+      "Contextual Augmentation of Pretrained Language Models",
+      "Contextual Augmentation of Pretrained Language Models",
+      "Contextual Augmentation of Pretrained Language Models",
+      "Contextual Augmentation of Pretrained Language Models",
+      "Contextual Augmentation of Pretrained Language Models",
+      "Contextual Augmentation of Pretrained Language Models"
+    ]
+  },
+  {
+    "qid": 37,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Prototype-Driven Learning",
+      "Prototype-driven learning",
+      "Ever-learning tools",
+      "Prototype-Driven Learning",
+      "Prototype-Driven Learning",
+      "Prototype-Driven Learning",
+      "Prototype-Driven Learning",
+      "Prototype-Driven Learning"
+    ]
+  },
+  {
+    "qid": 38,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "underlying representation constraints (urcs)",
+      "underlying representation constraints (urcs)",
+      "underlying representation constraints (urcs)",
+      "underlying representation constraints (urcs)",
+      "underlying representation constraints (urcs)",
+      "Underlying Representation Constraints (URCs)",
+      "underlying representation constraints (urcs)",
+      "underlying representation constraints (urcs)"
+    ]
+  },
+  {
+    "qid": 39,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Dialogue Generation Pre-Training Framework",
+      "Dialogue Generation Pre-Training Framework",
+      "Dialogue Generation Pre-Training Framework",
+      "Dialogue Generation Pre-Training Framework",
+      "Dialogue Generation Pre-Training Framework",
+      "Dialogue Generation Pre-Training Framework",
+      "multi-turn dialogue response generation",
+      "multi-turn dialogue response generation"
+    ]
+  },
+  {
+    "qid": 40,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Cross-Domain Text Classification",
+      "Cross-Domain Text Classification",
+      "Cross-Domain Text Classification",
+      "Multi-domain Text Classification (MDTC)",
+      "multi-domain text classification (mdtc)",
+      "multi-domain text classification (mdtc)",
+      "Cross-Domain Text Classification",
+      "Cross-Domain Text Classification"
+    ]
+  },
+  {
+    "qid": 41,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "cross-lingual transfer learning NLU tasks",
+      "cross-lingual transfer learning NLU tasks",
+      "cross-lingual transfer learning NLU tasks",
+      "Cross-lingual Transfer Learning NLU Tasks",
+      "cross-lingual transfer learning NLU tasks",
+      "cross-lingual transfer learning NLU tasks",
+      "Cross-lingual Transfer Learning NLU Tasks",
+      "Cross-lingual transfer learning NLU tasks"
+    ]
+  },
+  {
+    "qid": 42,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "high-level science domain inference patterns",
+      "high-level science domain inference patterns",
+      "high-level science domain inference patterns",
+      "high-level science domain inference patterns",
+      "high-level science domain inference patterns",
+      "high-level science domain inference patterns",
+      "high-level science domain inference patterns",
+      "high-level science domain inference patterns"
+    ]
+  },
+  {
+    "qid": 43,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Game-Specific Sentiment Lexicon",
+      "game - specific sentiment lexicon",
+      "Game-Specific Sentiment Lexicon",
+      "game - specific sentiment lexicon",
+      "game - specific sentiment lexicon",
+      "Game-Specific Sentiment Lexicon",
+      "game - specific sentiment lexicon",
+      "Game-Specific Sentiment Lexicon"
+    ]
+  },
+  {
+    "qid": 44,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "cloze-style question answering task",
+      "cloze-style question answering task",
+      "sentence-level adversarial training procedure",
+      "sentence-level adversarial training procedure",
+      "sentence-level adversarial training procedure",
+      "Sentence-Level Adversarial Training Procedure",
+      "sentence-level adversarial training procedure",
+      "Cloze-style question answering task"
+    ]
+  },
+  {
+    "qid": 45,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Unified Data Augmentation Framework",
+      "Domain-Specific NLP Methods",
+      "Unified Data Augmentation Framework",
+      "Domain-Specific NLP Methods",
+      "Domain-Specific NLP Methods",
+      "Domain-Specific NLP Methods",
+      "Unified Data Augmentation Framework",
+      "Domain-Specific NLP Methods"
+    ]
+  },
+  {
+    "qid": 46,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Generation of inconsistent natural language explanations",
+      "Generation of Inconsistent Natural Language Explanations",
+      "Generation of Inconsistent Natural Language Explanations",
+      "Generation of inconsistent natural language explanations",
+      "Generation of Inconsistent Natural Language Explanations",
+      "Generation of Inconsistent Natural Language Explanations",
+      "Generation of Inconsistent Natural Language Explanations",
+      "Generation of Inconsistent Natural Language Explanations"
+    ]
+  },
+  {
+    "qid": 47,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Evidence-based fact checking of claims",
+      "Evidence-based fact checking of claims",
+      "Evidence-Based Fact Checking of Claims",
+      "Evidence-Based Fact Checking of Claims",
+      "Evidence-based fact checking of claims",
+      "Evidence-Based Fact Checking of Claims",
+      "Evidence-Based Fact Checking of Claims",
+      "Evidence-based Fact Checking of Claims"
+    ]
+  },
+  {
+    "qid": 48,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Medical Concept Normalization Problem",
+      "Medical Concept Normalization Problem",
+      "Medical Concept Normalization Problem",
+      "Medical Concept Normalization Problem",
+      "Medical Concept Normalization Problem",
+      "Medical Concept Normalization Problem",
+      "Medical Concept Normalization Problem",
+      "Medical Concept Normalization Problem"
+    ]
+  },
+  {
+    "qid": 49,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Tutorial Question Answering System",
+      "Tutorial Question Answering System",
+      "Tutorial Question Answering System",
+      "Interactive Question Answering Experience",
+      "Interactive Question Answering Experience",
+      "Tutorial Question Answering System",
+      "Tutorial Question Answering System",
+      "Tutorial Question Answering System"
+    ]
+  },
+  {
+    "qid": 50,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Sign Language Recognition",
+      "Sign Language Recognition",
+      "Sign Language Recognition",
+      "Sign Language Recognition",
+      "Sign Language Recognition",
+      "Sign Language Recognition",
+      "Sign Language Recognition",
+      "Sign Language Recognition"
+    ]
+  },
+  {
+    "qid": 51,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Intelligent Language Tutoring Systems (ILTS)",
+      "Intelligent Language Tutoring Systems (ILTS)",
+      "Intelligent Language Tutoring Systems (ILTS)",
+      "Computer-Facilitated Language-Learning Tool",
+      "Computer-Facilitated Language-Learning Tool",
+      "Intelligent Language Tutoring Systems (ILTS)",
+      "Computer-Facilitated Language-Learning Tool",
+      "Intelligent Language Tutoring Systems (ILTS)"
+    ]
+  },
+  {
+    "qid": 52,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Machine Translation Quality Estimation",
+      "Fine-grained Translation Quality Assessment Approach",
+      "Fine-grained Translation Quality Assessment Approach",
+      "Fine-grained Translation Quality Assessment Approach",
+      "Fine-grained Translation Quality Assessment Approach",
+      "Fine-grained Translation Quality Assessment Approach",
+      "Fine-grained translation quality assessment approach",
+      "Fine-grained translation quality assessment approach"
+    ]
+  },
+  {
+    "qid": 53,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Data-to-text generation task",
+      "data-to-text generation task",
+      "Data-to-text generation task",
+      "data-to-text generation task",
+      "Data-to-text generation task",
+      "data-to-text generation task",
+      "Data-to-Text Generation Task",
+      "data-to-text generation task"
+    ]
+  },
+  {
+    "qid": 54,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "contextualizing representation in non-factoid question answering",
+      "Linguistic Knowledge Builder (LKB) System",
+      "Linguistic Knowledge Builder (LKB) System",
+      "Contextualizing Representation in Non-Factoid Question Answering",
+      "Contextualizing Representation in Non-Factoid Question Answering",
+      "linguistic knowledge builder (lkb) system",
+      "linguistic knowledge builder (lkb) system",
+      "linguistic knowledge builder (lkb) system"
+    ]
+  },
+  {
+    "qid": 55,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Ontology-Based Information Extraction System",
+      "Ontology-based Information Extraction System",
+      "Ontology-based Information Extraction System",
+      "Ontology-Based Information Extraction System",
+      "Ontology-based Information Extraction System",
+      "Ontology-Based Information Extraction System",
+      "Ontology-based Information Extraction System",
+      "Ontology-based Information Extraction System"
+    ]
+  },
+  {
+    "qid": 56,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Web-scale Language-independent Cataloging",
+      "context-aware question matching",
+      "Web-Scale Language-Independent Cataloging",
+      "context-aware question matching",
+      "context-aware question matching",
+      "Web-Scale Language-Independent Cataloging",
+      "context-aware question matching",
+      "context-aware question matching"
+    ]
+  },
+  {
+    "qid": 57,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.25,
+    "n_clusters": 2,
+    "M": 8,
+    "names": [
+      "Semi-Automatic Fake News Detection",
+      "Fine-grained Fake News Detection Combined with News Environment Analysis",
+      "Fine-grained fake news detection combined with news environment analysis",
+      "Fine-grained fake news detection combined with news environment analysis",
+      "fine-grained contextual analysis",
+      "Fine-grained fake news detection combined with news environment analysis",
+      "fine-grained fake news detection combined with news environment analysis",
+      "Fine-grained Fake News Detection with Contextual Embeddings"
+    ]
+  },
+  {
+    "qid": 58,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "End-to-End Automatic Speech Translation",
+      "End-to-End Automatic Speech Translation",
+      "End-to-End Automatic Speech Translation",
+      "End-to-End Automatic Speech Translation",
+      "End-to-End Automatic Speech Translation",
+      "End-to-End Automatic Speech Translation",
+      "End-to-end automatic speech translation",
+      "End-to-end Automatic Speech Translation"
+    ]
+  },
+  {
+    "qid": 59,
+    "condition": "recombine_relevant",
+    "distinct_rate": 0.125,
+    "n_clusters": 1,
+    "M": 8,
+    "names": [
+      "Hate and Counter Speech",
+      "Online Persuasion Strategies",
+      "hate and counter speech",
+      "Hate and Counter Speech",
+      "hate and counter speech",
+      "Hate and Counter Speech",
+      "hate and counter speech",
+      "Hate and Counter Speech"
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+We gave a controlled causal test of the recombination hypothesis on a ground-truth invention testbed.
+On \scimon, with the real invention known for each instance, the \emph{ingredients} are not the
+lever---naive atomic recombination (retrieve-and-prompt) does \emph{not} beat undirected generation;
+it is significantly worse on feasibility and idea diversity and anchors the model to supplied atoms,
+a result that replicates across two models (\qwensm, \qwenlg) and two judge families. The lever is the
+\emph{combination operator}: a structured operator---abstract atoms to transferable principles,
+recombine at the principle level with surface forms hidden, then self-critique---completely de-anchors
+the model and is the only condition that makes it genuinely more inventive (judged novelty $6.62$ vs.\
+$5.97$, a large effect; proposals further from all known atoms) while preserving relevance.
+
+\para{Key takeaway.} The thesis that a smarter way to combine existing elements unlocks invention is
+\emph{vindicated at the operator level}, with one correction: the gain arrives as novelty traded for
+feasibility, so the operator moves the model along a novelty--feasibility frontier rather than strictly
+dominating direct generation. Systematizing invention is therefore a directed optimization---push
+novelty up reliably and deliberately---rather than blind trial and error, and the remaining well-posed
+problem is generating novelty that is \emph{also} feasible.
+
+\para{Future work.} We see four concrete next steps: (1) add an explicit novelty-optimization loop with
+a feasibility constraint on top of the structured operator and trace out the frontier, asking whether
+it dominates \Direct once feasibility is in the objective; (2) add a diversity/anti-anchoring objective
+and re-measure distinctness under over-generation with the structured operator; (3) replace the
+embedding novelty proxy with a \textsc{RINoBench}-calibrated judge \citep{schopf2026rinobench}; and
+(4) replicate the generator across a non-Qwen family and a non-NLP domain (\eg materials atoms) to test
+external validity.

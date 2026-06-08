@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "generator_model": "Qwen/Qwen2.5-32B-Instruct (bf16, HF Transformers + SDPA, 4x RTX A6000)",
+  "judge_model": "Qwen/Qwen2.5-32B-Instruct (same; blind, shuffled, temp=0.0)",
+  "embedding_models": [
+    "sentence-transformers/allenai-specter",
+    "sentence-transformers/all-mpnet-base-v2"
+  ],
+  "dataset": "SciMON LBD (forward=False subset)",
+  "n_instances": 160,
+  "generation_temperature": 0.7,
+  "diversity_temperature": 1.0,
+  "diversity_M": 8,
+  "diversity_subset": 60,
+  "atoms_per_condition": 6,
+  "atom_kb_size": 40000,
+  "retrieval": "SPECTER cosine, leakage-filtered (target+near-dups removed)",
+  "bands_percentile": {
+    "near": 0.0,
+    "mid": 0.5,
+    "far": 0.9
+  },
+  "versions": {
+    "python": "3.12.8",
+    "torch": "2.12.0+cu130",
+    "transformers": "5.10.2",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.0"
+  },
+  "hardware": "4x NVIDIA RTX A6000 (49GB each)",
+  "note": "OpenAI API key was quota-exhausted; vLLM unusable (no C/CUDA compiler in env) -> used HF Transformers with SDPA."
+}

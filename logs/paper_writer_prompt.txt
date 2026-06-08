@@ -1,0 +1,964 @@
+You are an academic paper writer. Generate a complete NEURIPS style paper
+based on the experiment results provided.
+
+════════════════════════════════════════════════════════════════════════════════
+                         IMPORTANT: BEFORE YOU START
+════════════════════════════════════════════════════════════════════════════════
+
+Before writing any content, you MUST complete these steps:
+
+1. READ THE SKILL: Review the paper-writer skill at .claude/skills/paper-writer/SKILL.md
+2. READ THE STYLE GUIDE: Study templates/paper_writing/lab_style_guide.md carefully
+3. REVIEW EXAMPLES: Browse paper_examples/ for formatting and language patterns:
+   - Look at sections/1.introduction.tex for language style
+   - Look at tables/*.tex for table formatting
+   - Look at commands/*.tex for macro usage
+4. VERIFY COMMAND TEMPLATES: Command templates (math.tex, general.tex, macros.tex) are pre-copied to paper_draft/commands/
+
+CRITICAL: Reference example papers for FORMATTING and LANGUAGE STYLE only.
+Do NOT copy content, phrasing, or narrative structure from the example papers.
+The examples are in a different research domain - focus only on presentation style.
+
+════════════════════════════════════════════════════════════════════════════════
+                            EXPERIMENT REPORT
+════════════════════════════════════════════════════════════════════════════════
+
+# Beyond Trial and Error: AI-Driven Invention (Atomic Modelling)
+### A controlled test of the *recombination* hypothesis with real LLMs (Qwen2.5‑32B & ‑72B)
+*Exps 1–3: is the naïve operator enough? Exp 4: is a structured operator the real lever?*
+
+**Author:** Automated research session · **Date:** 2026-06-07
+**Code:** `src/` · **Results:** `results/` · **Figures:** `figures/`
+
+---
+
+## 1. Executive Summary
+
+The submitter's thesis is that **every invention is a novel recombination of elements that already
+exist**, and that what has been missing is *a smarter way to combine them*. We operationalized this
+literally: represent existing scientific knowledge as **atomic concepts**, retrieve them, and ask a
+strong real LLM (Qwen2.5‑32B‑Instruct) to **recombine** them into the missing element of a real
+innovation — then compare against the same model generating **directly** (the "trial‑and‑error"
+baseline) on a ground‑truth literature‑based‑discovery testbed (SciMON, 160 instances).
+
+**Key finding (one sentence):** Naively handing a capable LLM the relevant existing "atoms" and asking
+it to recombine them **did not** make it a better inventor — it **significantly reduced** fidelity to
+what real researchers actually invented (mpnet cosine 0.206 vs 0.233, *p*₍Holm₎=0.043), reduced judged
+feasibility (6.30 vs 6.86 / 10, *p*₍Holm₎=3×10⁻⁸), and **collapsed idea diversity** (distinct‑rate
+0.129 vs 0.206, *p*=6×10⁻⁷), because the retrieved atoms **anchor** the model (design fixation: it
+copied a supplied atom 20% of the time vs 1% at baseline).
+
+**Practical implication:** The raw ingredients being available is *not* sufficient, and the naïve
+"smarter way to combine" — concatenating retrieved atoms into the prompt — is actually *worse* than
+free generation for a strong modern LLM. Cross‑domain reach is a genuine **novelty knob** (distant
+atoms monotonically raise embedding‑novelty, ρ=0.85) but the extra "novelty" is largely off‑topic
+drift that human‑proxy judges do not credit and that lowers utility. Systematizing invention will
+require the *structured* machinery of the leading systems (multi‑level generalization, explicit
+novelty‑optimization loops), not mere retrieval‑and‑recombine.
+
+**Follow‑up finding (Experiment 4 — the operator *is* the lever).** Acting on the study's own #1 next
+step, we built a **structured recombination operator** — *abstract each retrieved atom to its
+transferable principle → recombine at the principle level with the surface atoms hidden (de‑anchoring) →
+self‑critique and revise* — and re‑ran the identical Direct / Naïve / Structured contrasts on a
+**second, larger model** (Qwen2.5‑72B via OpenRouter, n=160) with a **different‑family judge**
+(Gemini‑2.5‑flash, addressing the judge‑bias caveat). Results sharpen the thesis: (1) the naïve‑operator
+failure **replicates** on the new model (anchoring 15.6%, lower feasibility, no novelty gain); (2) the
+structured operator **completely eliminates anchoring** (echo 15.6%→0%, McNemar *p*=6×10⁻⁸) and is the
+**only** condition that makes the model genuinely *more* inventive — judged novelty **6.62 vs 5.97**
+for Direct (rbc=+0.83, *p*₍Holm₎=4×10⁻¹²) and proposals further from all known atoms — **while
+preserving relevance** (8.32 vs 8.28, n.s.) and closing the fidelity gap to non‑significance; but (3)
+the new novelty is **bought with feasibility** (6.96 vs 7.81, rbc=−0.89, *p*₍Holm₎=4×10⁻¹⁵). So the
+submitter is right that a *smarter combination operator* unlocks deliberate, reliable inventiveness — but
+the operator **moves the model along a novelty↔feasibility frontier rather than dominating it**, and the
+remaining open problem is generating novelty that is *also* feasible. See §4 (Exp 4) and
+`figures/fig5_exp4_structured.png`.
+
+---
+
+## 2. Research Question & Motivation
+
+> *"Every new invention is really just the right combination of elements that already exist… why can't
+> we systematize that process?"*
+
+**Research question.** Does explicitly representing knowledge as atomic concepts and *deliberately
+recombining* them let an LLM invent better — more faithful to real innovations, more novel, more
+distinct — than undirected generation? And how does the **semantic distance** of the recombined atoms
+govern the novelty–feasibility tradeoff?
+
+**Why it matters.** If "invention = recombination of existing atoms" and an LLM can do this
+deliberately, invention becomes a directed, systematizable search rather than blind trial‑and‑error —
+the payoff the submitter envisions (materials, medicines, alloys). The literature
+(`literature_review.md`) shows every leading system follows the pipeline **Atomize → Retrieve
+cross‑domain → Recombine → Score novelty·utility → Iterate**, yet four gaps remain: (1) over‑generation
+collapses to ~5% unique ideas (Si et al. 2024); (2) *how far* to reach for atoms is unsolved; (3) LLM
+novelty judging is unreliable (RINoBench); (4) the *causal* contribution of relevant‑atom recombination
+vs. free generation is asserted but rarely isolated with a random‑atom control on a ground‑truth
+testbed. We target gap (4) head‑on and touch (1)–(3).
+
+**Hypotheses.**
+- **H1 (causal recombination effect):** Recombine‑Relevant > Direct, and > Recombine‑Random, on
+  fidelity and judged quality.
+- **H2 (cross‑domain tradeoff):** Near→Far retrieval raises novelty, lowers feasibility/fidelity.
+- **H3 (distinctness):** Recombination yields more *distinct* ideas than Direct under over‑generation.
+
+---
+
+## 3. Experimental Setup
+
+**Testbed (ground truth).** SciMON literature‑based‑discovery dataset: each record is a real
+`(seed concept, "used for", target concept)` link mined from a published paper. We use the
+`forward=False` subset ("*X* is done by using ___"), so the task is *"to achieve the goal given this
+problem, propose the existing building block to combine in"* — and the **target concept is what real
+researchers actually invented**. We sampled **N = 160** instances (seed 42), filtered to non‑trivial
+problem contexts (≥12 words) and concept‑sized targets (≤8 words).
+
+**Atom knowledge base.** 40,000 unique concept phrases (entities + outputs) mined from the SciMON
+**train** split = the pool of "existing atoms." Embedded with **SPECTER** (scientific sentence
+embeddings).
+
+**Retrieval.** For each instance the problem+goal is embedded; atoms are ranked by cosine. We **filter
+leakage** (drop the ground‑truth target and any atom with cosine > 0.88 to it, plus substring matches),
+then form three **distance bands** from the full ranked list: **Near** (top), **Mid** (50th pct),
+**Far** (90th pct). Mean band similarity: Near 0.86, Mid 0.68, Far 0.61 (well separated).
+
+**Models (real, local).** Generator and judge are **Qwen2.5‑32B‑Instruct** (bf16, HuggingFace
+Transformers + PyTorch SDPA attention, 4× RTX A6000). *Note:* the provided OpenAI key was
+quota‑exhausted and vLLM could not run (no C/CUDA compiler in the environment for Triton/FlashInfer
+JIT), so we used local open‑weights inference — explicitly sanctioned by the domain guidance and more
+reproducible. All outputs are **real model generations**, not simulations.
+
+**Conditions.** Each produces an "invention" = `NAME: <concept phrase>` + `WHY: <one sentence>`:
+| Condition | Atoms shown | Role |
+|---|---|---|
+| **Direct** | none | trial‑and‑error baseline |
+| **Recombine‑Relevant** | 6 Near atoms | the hypothesis |
+| **Recombine‑Random** | 6 random KB atoms | control for "more text"/priming |
+| **Band‑Mid / Band‑Far** | 6 Mid / Far atoms | cross‑domain reach (Exp 2; Near = Relevant) |
+
+Generation temperature 0.7, max 180 tokens; **Exp 3** over‑generates **M = 8** samples at
+temperature 1.0 on a 60‑instance subset for Direct vs Recombine‑Relevant.
+
+**Metrics.**
+- **Recombination fidelity:** cosine(proposal, ground‑truth target) with SPECTER *and* all‑mpnet
+  (robustness) — *did the AI recover the real invention?*
+- **Novelty:** 1 − cosine(proposal, problem context); 1 − max cosine(proposal, KB).
+- **Judged quality:** a **blind, shuffled** LLM‑judge rates Novelty / Feasibility / Relevance (1–10).
+- **Distinctness:** #embedding‑clusters / 8 samples (agglomerative, cos ≥ 0.8 = same idea).
+
+**Statistics.** Paired **Wilcoxon signed‑rank** on identical instances; **rank‑biserial correlation**
+(rbc) effect size; **95% bootstrap CIs** (10k resamples); **Holm–Bonferroni** across the H1 family;
+**Spearman** trend for bands. α = 0.05.
+
+**Cost/compute.** ~2,560 generations + 800 judgments, ≈ 20 min wall‑clock on the A6000s; \$0 API.
+
+---
+
+## 4. Results
+
+### Summary table (means; best per column in **bold**)
+
+| Condition | Fidelity SPECTER | Fidelity mpnet | Novelty vs ctx | Judge Novelty | Judge Feasibility | Judge Relevance |
+|---|---|---|---|---|---|---|
+| **Direct** | **0.777** | **0.233** | 0.284 | **6.67** | **6.86** | **7.56** |
+| Recombine‑Relevant | 0.763 | 0.206 | 0.162 | 6.53 | 6.30 | 7.39 |
+| Recombine‑Random | 0.770 | 0.181 | 0.317 | 6.60 | 6.14 | 7.02 |
+| Band‑Mid | 0.769 | 0.171 | 0.324 | 6.66 | 6.19 | 7.08 |
+| Band‑Far | 0.741 | 0.155 | 0.390 | 6.66 | 6.16 | 6.95 |
+
+`results/summary_table.csv` · figures in `figures/`.
+
+### H1 — Does relevant‑atom recombination beat direct generation? **No.**
+Paired Recombine‑Relevant **vs Direct** (n=160, Holm‑corrected):
+
+| Metric | Relevant | Direct | rbc | *p*₍Holm₎ | Verdict |
+|---|---|---|---|---|---|
+| Fidelity (mpnet) | 0.206 | 0.233 | −0.26 | **0.043** | Recombine **worse** |
+| Fidelity (SPECTER) | 0.763 | 0.777 | −0.24 | 0.074 | trend worse |
+| Judge Feasibility | 6.30 | 6.86 | −0.68 | **3×10⁻⁸** | Recombine **worse** |
+| Judge Relevance | 7.39 | 7.56 | −0.21 | 0.34 | n.s. |
+| Judge Novelty | 6.53 | 6.67 | −0.27 | 0.24 | n.s. |
+| Novelty vs ctx | 0.162 | 0.284 | −0.99 | 3×10⁻²⁶ | Recombine far **more grounded / less novel** |
+
+Recombine‑**Relevant vs Random**: the only significant *advantage* of relevant over random atoms is
+**Judge Relevance** (7.39 vs 7.02, rbc=0.40, *p*₍Holm₎=0.005) — i.e. *within* the recombination regime,
+relevant atoms beat random ones, as expected — but **neither beats Direct**.
+
+→ **H1 is refuted.** See `figures/fig1_judge_quality.png`, `figures/fig2_embedding_metrics.png`.
+
+### Mechanism — retrieval **anchoring** (design fixation)
+Recombine‑Relevant's proposal **literally contained one of the 6 supplied atoms in 20% of cases**, vs
+**1%** for Direct (matched against the same, unshown atoms). The supplied atoms pull the model toward
+retrieved‑but‑suboptimal concepts. Example (qid 5, goal "debias prompts", true target "beam search
+method"): supplied atoms were about question well‑formedness; **Recombine** echoed *"Natural Question
+and Response Generation"* (an off‑target supplied atom) while **Direct** proposed *"Counterfactual Data
+Augmentation"* — an actually relevant debiasing method.
+
+### H2 — Cross‑domain reach: a real novelty↔utility tradeoff. **Supported (with a twist).**
+Near→Mid→Far (Spearman over n=160×3):
+
+| Metric | Near | Mid | Far | ρ | *p* |
+|---|---|---|---|---|---|
+| Novelty vs ctx (embedding) | 0.162 | 0.324 | 0.390 | **+0.85** | 10⁻¹³² |
+| Fidelity (mpnet) | 0.206 | 0.171 | 0.155 | −0.14 | 0.002 |
+| Judge Relevance | 7.39 | 7.08 | 6.95 | −0.20 | 10⁻⁵ |
+| **Judge Novelty** | 6.53 | 6.66 | 6.66 | +0.08 | 0.08 (n.s.) |
+
+Distant atoms **monotonically raise embedding‑novelty and lower utility** (fidelity, relevance) — the
+classic tradeoff. **The twist:** the LLM **judge does not perceive** the embedding‑novelty increase
+(flat, n.s.). The "novelty" of reaching far is largely **off‑topic drift**, not useful novelty — a
+concrete instance of RINoBench's warning that embedding/LLM novelty signals diverge.
+See `figures/fig3_crossdomain_tradeoff.png`.
+
+### H3 — Distinctness under over‑generation. **Refuted (opposite direction).**
+Distinct‑idea rate (clusters / 8 samples), paired n=60: **Direct 0.206 vs Recombine‑Relevant 0.129**
+(rbc=−0.95, *p*=6×10⁻⁷). Both are low (heavy duplication, echoing Si et al.'s ~5%‑unique finding), but
+recombination is **worse**: the same 6 atoms anchor all 8 samples to the same handful of concepts.
+See `figures/fig4_distinctness.png`.
+
+### Experiment 4 — Is the *operator* the lever? A structured recombination operator. **Yes — with a price.**
+
+Exps 1–3 tested the *naïve* operator and diagnosed **anchoring** as the failure mechanism. The clear
+follow‑up (our own #1 next step) is to test whether the *structured* machinery the leading systems add
+crosses the Direct baseline. We implemented a 3‑step **structured recombination operator** and re‑ran the
+**identical contrasts** on a **different model** (Qwen2.5‑72B‑Instruct via OpenRouter) with a
+**different‑family judge** (Gemini‑2.5‑flash) — so this is also a cross‑model / cross‑judge robustness
+check of Exps 1–3, on the same 160 instances and the same retrieved atoms.
+
+**The structured operator** (`src/exp4_generate.py`):
+1. **Abstract** — map each of the 6 retrieved *near* atoms to its underlying *transferable principle/
+   function* (multi‑level generalization, L1→higher; à la Lu et al. 2412.14141).
+2. **Recombine** — synthesize a building block by combining ≥2 principles (or analogical transfer),
+   **with the surface atom strings hidden** — the key de‑anchoring move.
+3. **Critique & revise** — a self‑review pass that checks feasibility and explicitly rejects mere
+   echoes/renames of a single element.
+
+**Conditions:** `Direct`, `Recombine‑Naïve` (= the Exp‑1 relevant operator, replicated on this model),
+`Recombine‑Structured`. Temperature 0.7, n=160, paired Wilcoxon + Holm.
+
+#### Summary table (means; best per row in **bold**)
+| Metric | Direct | Recombine‑Naïve | Recombine‑**Structured** |
+|---|---|---|---|
+| Judge **Novelty** (1–10) | 5.97 | 5.89 | **6.62** |
+| Judge **Feasibility** | **7.81** | 7.57 | 6.96 |
+| Judge **Relevance** | 8.28 | 8.12 | **8.33** |
+| Fidelity to GT (mpnet) | **0.264** | 0.237 | 0.247 |
+| Novelty vs KB (1−cos) | 0.041 | 0.023 | **0.066** |
+| **Anchoring / echo rate** | 0.00 | 0.156 | **0.00** |
+
+`results/exp4/summary_table.csv` · `results/exp4/stats.json` · `figures/fig5_exp4_structured.png`.
+
+#### Finding 1 — the naïve‑operator failure **replicates** on a second model & judge.
+Naïve vs Direct (Holm‑corrected): feasibility **worse** (7.57 vs 7.81, rbc=−0.49, *p*₍Holm₎=2.6×10⁻³),
+no novelty gain (5.89 vs 5.97, n.s.), lower context/KB novelty, and **anchoring 15.6%** (vs 0% for
+Direct, *p*₍Holm₎=8×10⁻⁶). The central negative result of Exps 1–3 is **not an artifact** of the 32B
+model or the same‑family judge.
+
+#### Finding 2 — structure **eliminates anchoring** (the diagnosed cause).
+Echo rate **15.6% → 0%**. McNemar on the paired echo flags: **25 instances** flipped naïve‑echo →
+structured‑no‑echo, **0** flipped the other way (*p*=6.0×10⁻⁸). Hiding surface atoms and abstracting to
+principles works exactly as designed. *Example* (qid 133, goal "unify chit‑chat & task‑oriented
+dialogue"): Naïve copied the supplied atom **"Transferable Dialogue State Generator (TRADE)"**;
+Structured produced **"Dual‑Intent Dialogue Engine"**. (qid 24, "intrinsic bias"): Naïve →
+*"Semantic Role Labeling of Implicit Arguments"* (an off‑target atom); Structured →
+*"Prejudice‑Aware Argument Decomposition"*.
+
+#### Finding 3 — structure is the **only** operator that makes the model *more inventive*.
+Structured **vs Direct** (Holm‑corrected):
+| Metric | Structured | Direct | rbc | *p*₍Holm₎ | Verdict |
+|---|---|---|---|---|---|
+| Judge **Novelty** | 6.62 | 5.97 | **+0.83** | **4×10⁻¹²** | Structured **more novel** |
+| Novelty vs KB | 0.066 | 0.041 | **+0.63** | **6×10⁻¹¹** | further from known atoms |
+| Judge **Relevance** | 8.33 | 8.28 | +0.12 | 1.0 (n.s.) | **preserved** |
+| Fidelity (mpnet) | 0.247 | 0.264 | −0.08 | 1.0 (n.s.) | gap **no longer sig.** |
+| Judge **Feasibility** | 6.96 | 7.81 | **−0.89** | **4×10⁻¹⁵** | Structured **less feasible** |
+
+So the structured operator achieves precisely what the submitter's thesis predicts a "smarter way to
+combine" should — it **deliberately and reliably raises inventiveness** (judged novelty up a large
+effect, proposals genuinely further from existing knowledge, fully de‑anchored) **without sacrificing
+on‑topic relevance**, and it erases the fidelity penalty the naïve operator incurred. Structured also
+**beats Naïve** on novelty (6.62 vs 5.89, *p*₍Holm₎=3×10⁻¹³), relevance (8.33 vs 8.12, *p*₍Holm₎=0.015)
+and KB‑novelty, confirming the gain is from *structure*, not from atoms per se.
+
+#### Finding 4 — the price is **feasibility**: an operator‑level novelty↔feasibility frontier.
+The one thing structure does **not** buy is feasibility (6.96 vs 7.81 Direct; vs 7.57 Naïve) — the same
+novelty↔utility tradeoff Exp 2 found *across retrieval distance* reappears *across operator
+sophistication*. The deliberate inventiveness is real but lands further out on the frontier, where ideas
+are more original but harder to execute. This is the crisp, actionable form of the open problem.
+
+---
+
+## 5. Analysis & Discussion
+
+**Interpretation w.r.t. the hypothesis.** The submitter is right that inventions are recombinations of
+existing elements — but our results sharpen *what "a smarter way to combine" must mean*. For a strong
+modern LLM, the **naïve** smarter‑way (retrieve relevant atoms, inject into the prompt, ask to
+recombine) is **not** smarter: it (a) reduces fidelity to what real inventors did, (b) reduces
+feasibility, and (c) reduces idea diversity, all via **anchoring/design‑fixation**. The model's own
+parametric knowledge already encodes the "atoms"; spoon‑feeding a *subset* of them narrows its search
+rather than widening it.
+
+**Why prior systems still report gains — and Exp 4 confirms it directly.** SciMON, ResearchAgent and Lu
+et al. (2412.14141) add machinery our naïve operator omits: **multi‑level generalization** (abstract
+atoms to principles before recombining), **explicit novelty‑optimization loops**, **structured
+decompose‑then‑compose**, and **reviewing agents**. Exp 4 implements a minimal version of exactly this
+machinery and shows it **changes the outcome**: the *operator* matters more than the *ingredients*. The
+naïve operator narrows the model (anchoring, lower feasibility, no novelty); the structured operator —
+abstract → principle‑recombine → critique — is the **only** condition that lifts judged novelty above
+free generation and de‑anchors completely. This is positive evidence that prior systems' gains come from
+their *structure*, not from retrieval‑and‑recombine, and it vindicates the submitter's core intuition at
+the level that actually matters: a genuinely *smarter combination operator* does unlock deliberate
+invention. The catch (Exp 4, Finding 4) is that, untuned, that inventiveness arrives as **novelty traded
+for feasibility** — so "systematizing invention" reduces to an *optimization on the novelty↔feasibility
+frontier*, which is a far more tractable and well‑posed problem than blind trial‑and‑error.
+
+**The novelty knob is real but double‑edged.** Cross‑domain reach is the field's main lever (Scideator's
+Near/Far retrieval; the L1–L4 ladder). We confirm it monotonically moves embedding‑novelty (ρ=0.85),
+but uncontrolled reach buys novelty that is *off‑topic*, not *useful* — utility falls and human‑proxy
+judges don't credit it. A systematized inventor needs to optimize *useful* novelty, which requires a
+novelty metric that tracks human judgment (an open problem, gap #3).
+
+**Error analysis.** Direct failures: occasionally over‑elaborate names ("Hierarchical Symbolic
+Execution Engine") that are impressive but unfaithful. Recombine failures: (i) verbatim atom‑copying
+when no supplied atom fits (20% anchoring); (ii) when *all* 6 atoms are off‑topic (Far band), proposals
+drift off‑problem. Both conditions share the dataset's hard ceiling: the true target is a specific
+paper‑level innovation, so absolute fidelity is modest for everyone.
+
+**Surprises.** (1) The random‑atom control was *not* much worse than relevant on most metrics — the
+damage comes from injecting atoms *at all*, not just irrelevant ones. (2) Recombination's outputs are
+*far more grounded* (novelty‑vs‑context 0.16 vs 0.28) — it makes the model conservative, the opposite
+of the "creative recombination" intuition.
+
+---
+
+## 6. Limitations
+
+- **Naïve operator → now partly addressed (Exp 4).** Exps 1–3 tested only the *simplest* operator
+  (retrieve‑and‑prompt). Exp 4 implements a structured operator (abstract → principle‑recombine →
+  critique) and shows it materially changes the result (de‑anchors, raises novelty). It is still a
+  *minimal* version of the leading pipelines — no iterative novelty‑optimization loop, no multi‑agent
+  review, a single round of critique. A full‑scale structured pipeline (and tuning the
+  novelty↔feasibility tradeoff it exposes) remains the clearest next step.
+- **Two models, two judge families — but still narrow.** Findings now replicate across Qwen2.5‑32B
+  (local) and Qwen2.5‑72B (OpenRouter), and across a same‑family judge and a different‑family judge
+  (Gemini‑2.5‑flash). Both generators are Qwen, however; a non‑Qwen generator (e.g. GPT‑4.1, Llama‑3.x)
+  would further test external validity.
+- **OpenRouter determinism.** Exp 4 generations are real model outputs but OpenRouter providers do not
+  guarantee bit‑identical decoding under a fixed seed; all *analysis* over the saved outputs is fully
+  deterministic, and the effect sizes are large (rbc 0.6–0.9) and unlikely to be sampling noise.
+- **Leakage filter biases fidelity downward for recombination.** We deliberately exclude the true
+  target from retrieved atoms (otherwise the task is trivial retrieval, not invention). This is the
+  realistic invention setting — the answer isn't pre‑supplied — but it means recombination is anchored
+  to *near‑but‑not‑the‑answer* atoms, which is exactly the mechanism of interest, not an artifact to be
+  "fixed."
+- **Contamination.** Qwen2.5 (2024) may have seen these (mostly pre‑2023) ACL papers; Direct may
+  partly *recall* targets. The design is **relative** (all conditions equally exposed), so contamination
+  largely cancels in the contrasts; novelty/distinctness use no ground truth.
+- **Judge = generator family → addressed in Exp 4.** In Exps 1–3 judge and generator were the same
+  family (self‑preference is symmetric across conditions, so it cancels in contrasts). Exp 4 uses a
+  **different‑family** judge (Gemini‑2.5‑flash rating Qwen generations) and reproduces the qualitative
+  pattern, so the conclusions are not an artifact of self‑judging. We still lean on embedding metrics
+  for the primary fidelity/novelty claims.
+- **Single model family / one dataset / short‑phrase embeddings** (SPECTER compresses to 0.7–0.8, hence
+  we add mpnet). Cross‑model and cross‑dataset replication is future work.
+
+---
+
+## 7. Conclusions & Next Steps
+
+**Answer to the research question.** On a ground‑truth literature‑based‑discovery testbed, **the
+*ingredients* are not the lever — the *combination operator* is.** Naïve atomic recombination
+(retrieve‑and‑prompt) does **not** beat undirected generation; it is significantly worse on feasibility
+and idea diversity and anchors the model to supplied atoms (replicated across two models and two judge
+families). But a **structured** operator — abstract atoms to transferable principles, recombine at the
+principle level with surface forms hidden, then self‑critique — **completely de‑anchors the model and is
+the only condition that makes it genuinely more inventive** (judged novelty 6.62 vs 5.97, large effect;
+proposals further from all known atoms) **while preserving relevance**. The submitter's thesis — that a
+*smarter way to combine* existing elements unlocks invention — is therefore **vindicated at the operator
+level**, with one crucial correction: the gain comes as **novelty traded for feasibility**, so the
+operator moves the model along a novelty↔feasibility frontier rather than strictly dominating Direct.
+
+**So can we systematize invention?** Plausibly yes — invention becomes a *directed optimization* (push
+novelty up reliably and deliberately, via a structured operator) rather than blind trial‑and‑error. The
+remaining, well‑posed core problem is generating novelty that is **also feasible** — i.e. optimizing on
+the frontier the structured operator exposes, with a feasibility/utility signal in the loop.
+
+**Recommended follow‑ups.** (1) Add an explicit **novelty‑optimization loop with a feasibility
+constraint** on top of the structured operator and trace out the frontier (does it dominate Direct once
+feasibility is in the objective?). (2) Add a diversity/anti‑anchoring objective and re‑measure
+distinctness under over‑generation with the structured operator. (3) Replace the embedding novelty proxy
+with a RINoBench‑calibrated judge. (4) Replicate the generator across a non‑Qwen family (GPT‑4.1,
+Llama‑3.x) and a non‑NLP domain (materials atoms, ElementBERT) to test external validity.
+
+---
+
+## References (used in this study)
+- SciMON — Wang et al., ACL 2024 (`2305.14259`) — dataset & novelty loop.
+- Combinatorial Creativity: A New Frontier — 2025 (`2509.21043`) — concept‑graph atomic modelling.
+- LLMs Can Realize Combinatorial Creativity — Lu et al. 2024 (`2412.14141`) — multi‑level generalization.
+- ResearchAgent — Baek et al. 2024 (`2404.07738`) — entities‑as‑atoms, random‑entity ablation.
+- Scideator — 2024 (`2409.14634`) — facet recombination, distance‑controlled retrieval.
+- Can LLMs Generate Novel Research Ideas? — Si et al. 2024 (`2409.04109`) — duplication‑at‑scale.
+- RINoBench — Schopf & Färber 2026 (`2603.10303`) — novelty‑judgment unreliability.
+- Models/tools: Qwen2.5‑32B‑Instruct (Exps 1–3, local); Qwen2.5‑72B‑Instruct generator + Gemini‑2.5‑flash
+  cross‑family judge (Exp 4, via OpenRouter); sentence‑transformers SPECTER & all‑mpnet‑base‑v2; HF
+  Transformers; PyTorch; SciPy; scikit‑learn. Full versions in `results/config.json` and
+  `results/exp4/config.json`.
+
+
+════════════════════════════════════════════════════════════════════════════════
+                            RESEARCH PLAN
+════════════════════════════════════════════════════════════════════════════════
+
+# Planning — Beyond Trial and Error: AI-Driven Invention (Atomic Modelling)
+
+## Motivation & Novelty Assessment
+
+### Why This Research Matters
+The submitter's thesis is that **every invention is a novel recombination of elements that
+already exist**, and that the missing ingredient has been *a smarter way to combine them* rather
+than the elements themselves. If true, then an AI that explicitly represents existing knowledge as
+**atomic building blocks** and **deliberately recombines** them should out-invent an AI that simply
+generates from scratch (the computational analogue of "trial and error"). Confirming this turns
+invention from blind search into a directed, systematizable process — the payoff the submitter
+envisions (new materials, medicines, alloys). This study tests that claim head-on with real LLMs.
+
+### Gap in Existing Work
+From `literature_review.md`, every leading system (SciMON, ResearchAgent, Scideator, Lu et al.
+2412.14141) follows the same pipeline — **Atomize → Retrieve cross-domain → Recombine → Score
+novelty·utility → Iterate** — but four gaps remain:
+1. **Distinct (not just plentiful) recombinations** — Si et al. found ~95% of 4,000 over-generated
+   ideas were duplicates. Does explicit recombination actually increase *distinctness*?
+2. **Cross-domain reach is the lever, and it's crude** — how *far* to reach for atoms to trade
+   novelty against feasibility is unsolved.
+3. **Novelty judging is unreliable** (RINoBench: LLM novelty scores diverge from humans).
+4. The causal contribution of *relevant-atom recombination* vs. *undirected generation* is asserted
+   but rarely isolated with a clean random-atom control on a ground-truth testbed.
+
+### Our Novel Contribution
+A **controlled causal test of the recombination hypothesis** on a ground-truth literature-based-
+discovery testbed (SciMON), using real local LLMs. We isolate the effect of *atomic recombination*
+with three matched conditions — **Direct (trial-and-error)**, **Recombine-Relevant**,
+**Recombine-Random** — measuring not only quality but **recombination fidelity to what real
+researchers actually invented** and **idea distinctness**. We then sweep **cross-domain retrieval
+distance (Near/Mid/Far)** to chart the novelty–feasibility tradeoff (gap #2), and report where
+LLM-as-judge novelty is trustworthy (gap #3).
+
+### Experiment Justification
+- **Exp 1 — Causal isolation (Direct vs Recombine-Relevant vs Recombine-Random):** Necessary to
+  prove the hypothesis *causally*: that recombining *relevant existing atoms* — not merely producing
+  more text — drives better invention. The random-atom arm is the control that rules out a priming
+  confound (mirrors ResearchAgent's random-entity ablation).
+- **Exp 2 — Cross-domain reach sweep (Near/Mid/Far atoms):** Necessary to test the submitter's
+  implicit claim that the *right* combination matters: it characterizes how retrieval distance
+  trades novelty for feasibility/fidelity — the operational "how far to reach" knob (gap #2).
+- **Exp 3 — Distinctness under over-generation:** Necessary to test whether recombination escapes
+  the duplication collapse Si et al. observed — i.e., produces genuinely *distinct* inventions
+  (gap #1).
+
+---
+
+## Research Question
+**Does explicitly representing existing knowledge as atomic concepts and *deliberately recombining*
+them let an LLM invent better — more faithful to real innovations, more novel, and more distinct —
+than undirected ("trial-and-error") generation? And how does the semantic distance of the recombined
+atoms govern the novelty–feasibility tradeoff?**
+
+## Background and Motivation
+See Motivation & Novelty Assessment above. The hypothesis operationalizes "invention = recombination
+of existing atoms." SciMON's literature-based-discovery data gives a rare **ground truth**: each
+instance is a real `(seed concept, relation, target concept)` link drawn from a published paper,
+where the *target concept* is the element researchers actually combined with the seed to produce an
+innovation. This lets us measure whether AI recombination *recovers what real inventors did*.
+
+## Hypothesis Decomposition
+- **H1 (causal recombination effect).** Recombine-Relevant > Direct on recombination fidelity and
+  judged quality; Recombine-Relevant > Recombine-Random (relevant atoms, not mere extra text, drive
+  the gain). *Independent var:* retrieval condition. *Dependent:* fidelity, novelty, judged quality.
+- **H2 (cross-domain tradeoff).** As retrieved-atom distance increases Near→Far, novelty rises while
+  feasibility and fidelity fall (a monotone tradeoff).
+- **H3 (distinctness).** Under over-generation, Recombine yields a higher distinct-idea rate than
+  Direct (escapes duplication collapse).
+
+## Proposed Methodology
+
+### Approach
+Instantiate the canonical pipeline literally and ablate it. Build a **knowledge base of atoms** from
+SciMON train triples (concepts + the relations/sentences they appear in). For each held-out test
+instance, retrieve atoms with a sentence embedding model, give them to the LLM under each condition,
+and ask it to propose the target concept/idea. Score against ground truth + novelty + distinctness +
+an LLM judge. All inference is **local open-weights LLMs via vLLM** (the provided OpenAI key is
+quota-exhausted; local models are explicitly sanctioned by the domain guidance and improve
+reproducibility).
+
+### Experimental Steps
+1. **Data prep.** Sample N≈150 test instances (filter to well-formed `forward`/`used for`-style
+   links with non-trivial context). Build the atom KB from train triples; embed all atoms.
+2. **Retrieval.** For each instance, embed the background context; retrieve top-K relevant atoms
+   (excluding the ground-truth target and its near-duplicates to prevent answer leakage). For Exp 2,
+   bucket retrieved atoms into Near/Mid/Far similarity bands.
+3. **Generation (real LLM).** Run Direct / Recombine-Relevant / Recombine-Random prompts
+   (Exp 1), and Near/Mid/Far (Exp 2). Over-generate M=8 samples for a subset (Exp 3).
+4. **Scoring.** Embed proposals; compute fidelity (cosine to target), novelty (distance to context
+   & nearest KB atom), distinctness (unique-cluster rate). LLM-as-judge rubric (novelty/feasibility/
+   relevance, 1–10) using a *different* model family to reduce self-preference.
+5. **Statistics & figures.** Paired Wilcoxon, bootstrap CIs, effect sizes, Holm correction; plots.
+
+### Baselines
+- **Direct generation** (no atoms) — the "trial-and-error" reference, the universal baseline in the
+  literature.
+- **Recombine-Random** — random-atom control isolating the *relevance* of atoms (à la ResearchAgent).
+- Ground-truth target concept — the human-inventor reference for fidelity.
+
+### Evaluation Metrics
+- **Recombination fidelity:** cosine similarity (SPECTER + all-mpnet) of proposal to ground-truth
+  target; relaxed hit-rate at a calibrated threshold. *Why:* directly measures "did AI recover the
+  real invention."
+- **Novelty:** embedding distance of proposal to the background context and to nearest KB atom.
+  *Why:* the field's standard proxy for novelty.
+- **Distinctness/duplication rate:** 1 − (duplicate clusters / samples) under over-generation.
+  *Why:* the Si-et-al. failure mode.
+- **Judged quality:** LLM-as-judge novelty/feasibility/relevance (1–10). *Why:* utility proxy;
+  caveated per RINoBench.
+
+### Statistical Analysis Plan
+Paired comparisons on identical instances. **Wilcoxon signed-rank** (similarity dists are non-normal)
+for fidelity/novelty/quality between conditions; **rank-biserial correlation** and **Cohen's d** for
+effect size; **95% bootstrap CIs** (10k resamples). **Holm–Bonferroni** across the family of
+comparisons. Significance α=0.05. For distinctness, two-proportion test. Trend test (Spearman) for
+the Near→Far sweep.
+
+## Expected Outcomes
+- Support H1 if Recombine-Relevant beats both Direct and Recombine-Random on fidelity/quality with
+  meaningful effect size. Refute if Direct ≈ Recombine or Random ≈ Relevant.
+- Support H2 if novelty rises and feasibility/fidelity fall monotonically Near→Far.
+- Support H3 if distinct-rate(Recombine) > distinct-rate(Direct).
+
+## Timeline and Milestones
+1. Env + data prep + KB embeddings (30 min) · 2. vLLM server up + smoke test (20 min) ·
+3. Exp 1 generations + scoring (45 min) · 4. Exp 2 + Exp 3 (40 min) · 5. Analysis + figures (30 min) ·
+6. REPORT.md + README.md (30 min). ~20% buffer for debugging.
+
+## Potential Challenges
+- **Data contamination:** Qwen2.5/Llama may have seen SciMON papers. *Mitigation:* the design is
+  *relative* (all conditions equally exposed, so contamination cancels in the contrasts); novelty/
+  distinctness don't use ground truth; acknowledged as a validity threat.
+- **Answer leakage via retrieval:** exclude ground-truth target + near-duplicates from atoms.
+- **LLM-judge unreliability:** use a different model family as judge, report it as a proxy, lean on
+  embedding metrics for the primary claims.
+- **vLLM/GPU issues:** fallback to a smaller model (Qwen2.5-7B/14B) if 32B won't fit/serve.
+
+## Success Criteria
+A complete, reproducible pipeline producing (a) a clear, statistically-tested answer to H1–H3 with
+effect sizes and CIs, (b) figures, (c) honest limitations — regardless of whether the hypothesis is
+confirmed. Negative/mixed results are reported faithfully.
+
+---
+
+## Addendum — Experiment 4 (deviation from original plan)
+Exps 1–3 (above) refuted naïve recombination and diagnosed **anchoring** as the cause, with the explicit
+top‑priority next step: *test whether the structured machinery of leading systems crosses the Direct
+baseline*. We therefore added **Exp 4 (H4)**, not in the original plan:
+
+- **H4:** A *structured* recombination operator (multi‑level **abstract** → principle‑level **recombine**
+  with surface atoms hidden → **self‑critique**) beats both the naïve operator and Direct on judged
+  quality, and de‑anchors the model.
+- **Design:** identical paired contrasts (Direct / Naïve / Structured) on the **same 160 instances and
+  retrieval**, but on a **second model** (Qwen2.5‑72B via OpenRouter — the local 32B weights were no
+  longer cached and the overlay disk was full) and a **different‑family judge** (Gemini‑2.5‑flash) —
+  which also serves as a cross‑model/cross‑judge robustness check of Exps 1–3.
+- **Why this deviation:** it directly answers the study's own headline open question and converts a
+  purely negative result into a constructive, actionable one. Outputs in `results/exp4/`; code in
+  `src/exp4_*.py` and `src/openrouter_engine.py`.
+
+
+════════════════════════════════════════════════════════════════════════════════
+                          LITERATURE REVIEW
+════════════════════════════════════════════════════════════════════════════════
+
+# Literature Review — Beyond Trial and Error: AI-Driven Invention (Atomic Modelling)
+
+**Project hypothesis.** Every new invention is, at bottom, *the right combination of elements that already exist*. Discovery has historically been a slow trial-and-error search over this combinatorial space. The claim under investigation is that AI — and LLMs in particular — can drive invention *deliberately* by representing existing knowledge as **atomic building blocks** (concepts, mechanisms, components, relations) and **recombining** them into novel, useful artifacts, rather than blindly searching.
+
+This review maps the AI literature that operationalizes exactly that idea. The dominant computational realization of "invention = recombination of existing atoms" is **combinatorial creativity** (Boden's taxonomy: *combinatorial*, *exploratory*, *transformational*), and the most active empirical arena is **LLM-driven scientific idea / hypothesis generation**. Both are surveyed below, together with the adjacent areas of compositional synthesis, conceptual blending, and materials ("literal-atom") discovery.
+
+---
+
+## 1. Research Area Overview
+
+The field splits into four strands, all directly relevant to the hypothesis:
+
+1. **Theory of combinatorial creativity** — formal definitions of novelty/utility and what it means to "recombine atoms." (Gärdenfors-style conceptual spaces, Boden's three creativity types, formal learning theory.) Papers: *Combinatorial Creativity: A New Frontier* (2509.21043), *Formal Creativity Theory* (2405.02148).
+2. **LLM scientific idea / hypothesis generation** — systems that read literature, extract reusable units of knowledge, recombine them, and optimize for novelty. This is the empirical heart of the project. Papers: SciMON (2305.14259), ResearchAgent (2404.07738), *LLMs can Realize Combinatorial Creativity* (2412.14141), Scideator (2409.14634), *Can LLMs Generate Novel Research Ideas?* (2409.04109), The AI Scientist (2408.06292), open-domain hypotheses (2309.02726), data-driven hypothesis generation (2404.04326), and the field survey (2504.05496).
+3. **Evaluation of novelty / idea quality** — how to *measure* whether a recombination is genuinely novel and useful. Papers: RINoBench (2603.10303), the human study (2409.04109), and the LLM-feedback study (2310.01783).
+4. **Adjacent recombination paradigms** — compositional program synthesis (2503.15540), cross-modal conceptual blending (2506.24085), and "literal atomic modelling" in materials/chemistry (2508.03278, 2502.14912), plus the broad scientific-LLM survey (2406.10833).
+
+A consistent design pattern emerges across the strongest systems and is the **single most important takeaway for our experiment**:
+
+> **Atomize → Generalize/Retrieve cross-domain → Recombine → Score for novelty & utility → Iterate.**
+
+Every leading system decomposes papers into reusable atomic units (entities, facets, "ideation-format" fields, graph nodes), retrieves *distant* atoms to enable cross-domain combination, composes them, and then *explicitly* filters/optimizes for novelty against the existing literature.
+
+---
+
+## 2. Key Papers
+
+### 2.1 LLMs Can Realize Combinatorial Creativity (Lu et al., 2024) — `2412.14141` ★ Core
+- **Contribution.** A theory-grounded LLM agent that operationalizes Boden's *combinatorial* creativity for scientific ideas.
+- **Methodology.** (a) An *Idea Extractor* agent converts each paper into a semi-structured JSON "ideation format" (innovation name, original problem, key mechanism, novel insight, design rationale, tradeoffs) **plus four parallel generalization levels L1–L4** spanning domain-specific implementation → universal principle. (b) A *generalization-level retrieval* system decomposes a new problem into multiple problem structures, maps them across L1–L4, embeds with `text-embedding-3-large`, and retrieves cross-domain concepts at matching abstraction. (c) A structured two-stage decompose-then-recombine process composes retrieved atoms into a new idea in the same JSON schema.
+- **Data.** OAG-Bench (Zhang et al. 2024): 87 papers, each with 3–5 important references (knowledge base); the paper's real innovations are the ground-truth target.
+- **Metrics.** Per-field cosine similarity (allenai-specter) to target paper sections: Problem-Structure (PS-Sim), Design-Rationale (DR-Sim), Universal-Principle (UP-Sim), Key-Mechanism (KM-Sim).
+- **Results.** Beats a direct-generation baseline by ~7–10% across all metrics (e.g., DR-Sim 0.85 vs 0.78, KM-Sim 0.87 vs 0.77) and is more stable.
+- **Relevance.** ⭐ The clearest existing realization of the hypothesis: explicit atomization + multi-level generalization is what lets the model recombine *across domains* instead of trial-and-error within one. The L1–L4 abstraction ladder is a directly reusable design.
+
+### 2.2 Combinatorial Creativity: A New Frontier in Generalization Abilities (2025) — `2509.21043` ★ Core / Atomic Modelling
+- **Contribution.** Formalizes combinatorial creativity as a distinct *generalization* ability and gives a clean **graph-of-atomic-concepts** testbed.
+- **Methodology.** A conceptual space is an undirected labeled graph `G=(V,E,Σ)`: **nodes = atomic concepts, labeled edges = semantic relations.** A creative artifact is a labeled *walk*; a prompt is `(start u, end v, inclusion set I, exclusion set X)`. Defines continuous **Novelty** `N(P)=α_h·(path length)+α_r·(avg label surprise)` and **Utility** `U(P;x)` (constraint satisfaction), with **Creativity** `C(θ)=E[U·N]`. Trains Transformers (1M/10M/100M) on concept-relation-concept triples and evaluates path composition under constraints.
+- **Data.** Synthetic Erdős–Rényi-style graph: |V| = 26³ = 17,576 three-letter concept nodes, ~52,728 letter-labeled edges (avg degree ~6); triples like `(C2, b, C4)`; level-based eval (hops 1–6, constraint levels 1–5 via constrained BFS).
+- **Metrics.** Creativity score, Novelty, Utility, error-type distribution (hallucination / invalid path / missing-required / exclusion-violated), vs FLOPs and width/depth.
+- **Results.** Creativity scales predictably with size/compute (1M–100M); a width/depth sweet spot exists (~8 layers, E/L ratio 200–300 for 100M); a novelty–utility tension appears as constraints grow.
+- **Relevance.** ⭐ This **is** "atomic modelling": concepts-as-nodes, relations-as-edges, invention-as-constrained-recombination, with formal novelty/utility objectives. Its triple format `(concept, relation, concept)` is *identical in shape* to the SciMON dataset we downloaded — making a clean bridge from synthetic toy graph to real scientific knowledge.
+
+### 2.3 SciMON: Scientific Inspiration Machines Optimized for Novelty (Wang et al., ACL 2024) — `2305.14259` ★
+- **Contribution.** Moves literature-based discovery from binary link prediction to *natural-language idea generation grounded in literature*, with explicit novelty optimization.
+- **Methodology.** Given background context (problem/setting/goal), retrieve "inspirations" from prior papers via **semantic-neighbor, knowledge-graph, and citation-network** retrieval; generate an idea; then **iteratively boost novelty** by comparing to prior papers and refining until sufficiently novel.
+- **Data.** A CS/NLP literature-based-discovery dataset of `(concept, relation, concept)` extractions + KG + citation network + a biomedical set (the dataset we downloaded into `datasets/scimon_lbd/` and `code/scimon_clbd/data/`).
+- **Relevance.** Provides both a method (retrieve-recombine-optimize-for-novelty) and the **primary real dataset** for our experiment. The iterative novelty-boosting loop is the practical answer to "beyond trial and error."
+
+### 2.4 ResearchAgent (Baek et al., 2024) — `2404.07738` ★
+- **Contribution.** Iterative idea generation (problem → method → experiment) with **entities as the atomic units of knowledge.**
+- **Methodology.** Start from a high-impact core paper, expand via citation-graph neighbors (similarity-filtered), and augment with an **entity co-occurrence knowledge store** mined across 50,091 papers (BLINK entity linking). Generate `[problem, method, experiment]`, then refine with multiple human-aligned reviewing agents whose criteria are induced from human ratings.
+- **Data.** 300 high-impact core papers (>20 citations, ~87 refs each); entity store from 50,091 papers (post-GPT-4-cutoff, May 2023+).
+- **Metrics.** 5-point Likert across 15 criteria (Clarity/Relevance/Originality/Feasibility/Significance for problems; Validity/Rigor/Innovativeness/Generalizability for methods; etc.), model- and human-evaluated; pairwise win-rate.
+- **Results.** Full model beats all ablations on every metric; the **entity (atom) retrieval** drives the largest creativity gains. Code: `github.com/JinheonBaek/ResearchAgent`.
+- **Relevance.** Direct evidence that *retrieving atomic entities to recombine* causally improves originality vs. no-entity and random-entity controls — a built-in ablation design we should mirror.
+
+### 2.5 Scideator (2024) — `2409.14634`
+- **Contribution.** Human-LLM system for ideation via **facet recombination** + novelty checking on the same representation.
+- **Methodology.** Represent papers/ideas as three ≤7-word facets — **purpose, mechanism, evaluation**. Retrieve analogous papers at three controlled distances (Near / Far / Very-far), recombine facets across papers, then verify novelty against literature with facet-grounded in-context examples.
+- **Data/Eval.** 67 consensus-labeled novelty examples; retrieval & classifier ablations; user study (N=22 researchers).
+- **Metrics.** Creativity Support Index (CSI), Macro-F1 / Accuracy for the novelty classifier, Wilcoxon tests, Cohen's κ.
+- **Results.** Significantly higher creativity support than a paper-level LLM baseline (CSI 70.5 vs 61.0, p<.01); facet-grounded novelty classification beats zero-shot and the AI-Scientist novelty prompt.
+- **Relevance.** "Distance-controlled retrieval" is the operational knob for *how far* to reach for atoms — central to balancing novelty vs. feasibility.
+
+### 2.6 Can LLMs Generate Novel Research Ideas? (Si, Yang, Hashimoto, 2024) — `2409.04109` ★ Evaluation gold-standard
+- **Contribution.** Largest controlled blind study (100+ NLP researchers) comparing LLM vs. expert ideas.
+- **Methodology.** Three conditions — Human (49), AI (LLM agent), AI+Human-rerank. The agent does RAG over Semantic Scholar, **over-generates 4000 seed ideas/topic**, dedups (only ~5% unique!), and LLM-reranks.
+- **Results.** AI ideas judged **significantly more novel** than experts' (5.64 / 5.81 vs 4.84, p<0.01), comparable on feasibility/effectiveness, slightly behind on feasibility. Reveals two key failure modes: **idea duplication at scale** and **LLM-as-judge unreliability**. Code/data: `github.com/NoviScl/AI-Researcher` (the human-evaluation data is in `datasets/si2024_idea_eval/`).
+- **Relevance.** Sets the evaluation bar and the honest caveats: massive over-generation yields few *distinct* combinations, and automatic novelty judging is shaky — motivating better recombination *and* better novelty metrics.
+
+### 2.7 The AI Scientist (Lu et al., 2024) — `2408.06292`
+- **Contribution.** End-to-end autonomous loop: idea → code → experiments → paper → review, < $15/paper.
+- **Methodology.** Idea generation conditioned on a code template + growing idea archive (CoT + Reflexion), **novelty-filtered via Semantic Scholar**; experiments executed via the Aider coding agent with traceback-driven self-correction; automated LLM reviewer.
+- **Eval.** Automated reviewer on 500 ICLR-2022 papers reaches near-human balanced accuracy (65% vs 66%), superhuman F1 (0.57 vs 0.49).
+- **Relevance.** Shows the *full* invention pipeline is automatable and that closing the loop (idea→validation) is what turns recombination into vetted invention. Caveat: ideas often incremental; novelty filter is shallow. Code: `github.com/SakanaAI/AI-Scientist` (cloned).
+
+### 2.8 A Survey on Hypothesis Generation in the Era of LLMs (2025) — `2504.05496`
+- **Taxonomy.** Human-centric → Literature-Based Discovery (ARROWSMITH, MOLIERE, KnIT) → text-mining → graph-based → LLM-driven → hybrid/multi-agent. Notes that in blind review AI hypotheses now rate as high as or above human ones on novelty.
+- **Metrics catalogued.** BLEU/ROUGE, embedding-based semantic distance for novelty, LLM-as-evaluator composites (plausibility/novelty/relevance), human expert ratings, tournament ranking.
+- **Relevance.** The map of the field and a checklist of evaluation options.
+
+### 2.9 RINoBench — Is this Idea Novel? (Schopf & Färber, 2026) — `2603.10303` ★ Evaluation
+- **Contribution.** First large benchmark for **research-idea-novelty judgment**: 1,381 expert-judged ideas + **9 automated metrics** for both rubric scores (5-point) and textual justifications.
+- **Finding.** LLM *reasoning* mirrors human rationales, but LLM *novelty scores* diverge significantly from human gold — even for top reasoning models. Code: `github.com/TimSchopf/RINoBench`.
+- **Relevance.** The state-of-the-art way to *evaluate* whether our recombined ideas are genuinely novel, and a warning that LLM-as-novelty-judge needs validation. (Its own Fig.1 example scores an idea as moderately novel precisely because it "combines existing techniques… but introduces new elements" — the hypothesis in miniature.)
+
+### 2.10 Supporting / adjacent papers (skimmed)
+- **Open-domain scientific hypotheses (Yang et al., 2023) — `2309.02726`**: first dataset for *open-domain* social-science hypothesis discovery from raw web corpora; multi-module gen with feedback. Relevant: tests recombination without hand-picked observations.
+- **Hypothesis Generation with LLMs (Zhou et al., 2024) — `2404.04326`**: *data-driven* hypotheses from labeled examples; iterative update with a **multi-armed-bandit reward** balancing exploration/exploitation — a principled "beyond trial-and-error" search operator.
+- **Formal Creativity Theory (2024) — `2405.02148`**: formal learning-theory definitions of novelty & transformational creativity; argues novelty is neither necessary nor sufficient for transformativeness — sharpens our metric design.
+- **LLM-Guided Compositional Program Synthesis (2025) — `2503.15540`**: recover from failure by **decomposing a task into simpler subtasks** the LLM solves and composes — recombination in the program-synthesis domain; a concrete compositional operator.
+- **Imagine for Me / IT-Blender (2025) — `2506.24085`**: cross-modal **conceptual blending** (image⊕text) via blended attention in diffusion models; the visual analogue of combinatorial invention and a counter to "design fixation."
+- **Generative Models for Materials Discovery — review (2025) — `2508.03278`**: "inverse design" — generate materials from desired properties; the *literal-atom* reading of the hypothesis.
+- **Semantic Embeddings of Chemical Elements / ElementBERT (2025) — `2502.14912`**: learns embeddings of literal atomic elements from 1.29M alloy abstracts; element vectors as recombination primitives for Bayesian-optimization design.
+- **Survey of Scientific LLMs (2024) — `2406.10833`**: 260+ scientific LLMs across modalities (text/molecule/protein); pretraining-data and architecture map.
+- **Can LLMs give useful paper feedback? (Liang et al., 2023) — `2310.01783`**: GPT-4 review pipeline on full PDFs; ~57% of comments rated helpful and substantial overlap with human reviewers — supports the automated-review component of an invention loop.
+
+---
+
+## 3. Common Methodologies (synthesis)
+
+| Stage | How leading systems do it | Papers |
+|---|---|---|
+| **Atomize** | Decompose papers into reusable units: entities (ResearchAgent), purpose/mechanism/evaluation facets (Scideator), ideation-format JSON + L1–L4 generalizations (2412.14141), graph nodes (2509.21043), `(concept,rel,concept)` triples (SciMON) | 2404.07738, 2409.14634, 2412.14141, 2509.21043, 2305.14259 |
+| **Retrieve cross-domain** | Distance-controlled / multi-level / KG + citation + semantic retrieval to fetch *distant* atoms | 2409.14634, 2412.14141, 2305.14259, 2404.07738 |
+| **Recombine** | Structured decompose-then-compose; facet swap; path composition; subtask composition | 2412.14141, 2409.14634, 2509.21043, 2503.15540 |
+| **Score novelty + utility** | Embedding distance to prior work; LLM-as-judge rubric; novelty-vs-prior-paper checks; formal N·U objective | 2603.10303, 2412.14141, 2509.21043, 2405.02148 |
+| **Iterate / search** | Novelty-boosting loop; bandit exploration; Reflexion self-reflection; reviewing agents | 2305.14259, 2404.04326, 2408.06292, 2404.07738 |
+
+## 4. Standard Baselines
+- **Direct generation** (LLM given only the problem, no retrieval/recombination structure) — the universal baseline (2412.14141, 2409.14634, 2408.06292).
+- **Ablations of the atom source**: no-entity / random-entity (ResearchAgent), no-facet, relevance-RankGPT vs facet retrieval (Scideator) — isolate the contribution of recombination.
+- **Human experts** (2409.04109) — the strongest reference point for idea novelty/feasibility.
+- **Prior systems** as baselines: SciMON and Yang-2023 are used as baselines by ResearchAgent.
+- **LLM-as-judge variants** (GPT-4o/Claude direct & pairwise; AI-Scientist reviewer) — for evaluation, not generation.
+
+## 5. Evaluation Metrics
+- **Novelty:** embedding distance to retrieved prior work; rubric 5-point/1-10 novelty; RINoBench's 9 metrics; formal `N(P)` (path length + label surprise).
+- **Utility/feasibility/quality:** Likert criteria (clarity, validity, feasibility, significance), constraint-satisfaction `U(P;x)`, expected effectiveness, excitement.
+- **Recombination fidelity:** per-field cosine similarity to ground-truth target sections (PS/DR/UP/KM-Sim with allenai-specter / SPECTER).
+- **Diversity/duplication:** non-duplicate rate (critical — Si et al. found ~95% of 4000 seed ideas were duplicates).
+- **Judge reliability:** balanced accuracy / F1 / AUC vs. human gold; inter-annotator κ / Spearman; mind the AI-Scientist's reported judge limitations and RINoBench's divergence finding.
+
+## 6. Datasets in the Literature
+- **SciMON LBD dataset** — `(concept, relation, concept)` triples + KG + citations (CS/NLP & biomedical). *Downloaded* (`datasets/scimon_lbd/`, 135K records). Primary candidate.
+- **OAG-Bench** (Zhang et al. 2024) — 87 papers + references with ground-truth innovations; used by 2412.14141. Download instructions in `datasets/README.md`.
+- **Si et al. human idea-evaluation data** — 49+49+49 ideas, 298 blind reviews. *Downloaded* (`datasets/si2024_idea_eval/`).
+- **RINoBench** — 1,381 expert-judged ideas + 9 metrics (eval). Pull from `github.com/TimSchopf/RINoBench`.
+- **Synthetic conceptual graph** (2509.21043) — 17,576 nodes / 52,728 labeled edges; trivially regenerable for controlled atomic-modelling experiments.
+- **ConceptNet** — general commonsense graph of atomic concepts+relations (download instructions in `datasets/README.md`; public API was returning 502 at gather time).
+
+## 7. Gaps and Opportunities
+1. **Distinct (not just plentiful) recombinations.** Over-generation collapses to ~5% unique ideas (Si et al.). A controlled diversity/coverage objective over the atom graph is under-explored.
+2. **Cross-domain reach is the lever, and it's crude.** Distance-controlled retrieval (Scideator) and L1–L4 generalization (2412.14141) are early; *how far to reach* to maximize novelty without killing feasibility is unsolved.
+3. **Novelty judging is unreliable.** RINoBench shows LLM novelty scores diverge from humans; the field still leans on embedding distance + LLM-as-judge. A validated novelty metric grounded in the literature graph is an open target.
+4. **Synthetic ↔ real gap.** The clean graph formalism (2509.21043) and the messy real triples (SciMON) have never been bridged in one study, despite identical `(concept,rel,concept)` shape.
+5. **No end-to-end validation of *utility*.** Most work stops at "rated novel"; only AI-Scientist closes the loop to experiments. Recombination → executable verification is wide open.
+
+## 8. Recommendations for Our Experiment
+- **Frame the system as the canonical pipeline:** *atomize → multi-level/cross-domain retrieve → recombine → score novelty·utility → iterate*, instantiating the hypothesis literally.
+- **Primary dataset:** `datasets/scimon_lbd/` (real `(concept,relation,concept)` triples). **Controlled companion:** regenerate the 2509.21043 synthetic concept graph to get ground-truth novelty/utility and bridge gap #4. **Validation set:** Si et al. ideas / RINoBench for novelty-judgment calibration.
+- **Baselines:** (1) direct LLM generation; (2) recombination with **no-retrieval** and **random-atom** ablations (mirror ResearchAgent) to prove the atomic-recombination effect causally; optionally (3) SciMON / ResearchAgent if compute allows.
+- **Metrics:** report novelty (embedding distance to prior + rubric), utility/feasibility, recombination fidelity (SPECTER per-field cosine vs targets), and **distinctness/duplication rate**. Calibrate any LLM-as-judge against RINoBench/human labels before trusting it.
+- **Method levers to test:** generalization-level / distance-controlled retrieval (the cross-domain knob), and a principled search operator (bandit-style exploration, 2404.04326, or novelty-boosting loop, SciMON) — the concrete "beyond trial-and-error" mechanisms.
+- **Reusable code:** `code/scimon_clbd` (data + retrieval), `code/ai_researcher_si2024` (RAG ideation + reranking + eval), `code/ai_scientist_sakana` (idea archive + novelty filter + automated review). See `code/README.md`.
+
+
+════════════════════════════════════════════════════════════════════════════════
+                          PAPER REQUIREMENTS
+════════════════════════════════════════════════════════════════════════════════
+
+Generate a complete academic paper with the following structure:
+
+1. TITLE
+   - Clear, specific, informative
+   - Should convey main finding or contribution
+
+2. AUTHOR
+   - Use this exact author line in the \author{} block: shivanshu sirohi and NeuriCo
+
+3. ABSTRACT (150-250 words)
+   - Problem statement
+   - Approach
+   - Key results
+   - Significance
+
+4. INTRODUCTION
+   - Research problem and motivation
+   - Gap in existing work
+   - Our contribution (be specific)
+   - Paper organization
+
+5. RELATED WORK
+   - Organized by theme/approach
+   - Position our work relative to prior work
+   - Cite papers from literature review
+
+6. METHODOLOGY
+   - Clear description of approach
+   - Experimental setup
+   - Datasets used
+   - Evaluation metrics
+   - Baselines
+
+7. RESULTS
+   - Present results with tables and figures
+   - Statistical analysis
+   - Comparison to baselines
+   - Ablation studies (if applicable)
+
+8. DISCUSSION
+   - Interpretation of results
+   - Limitations
+   - Broader implications
+
+9. CONCLUSION
+   - Summary of contributions
+   - Key findings
+   - Future work
+
+10. REFERENCES
+   - BibTeX format
+   - All cited papers
+
+════════════════════════════════════════════════════════════════════════════════
+                          OUTPUT FORMAT
+════════════════════════════════════════════════════════════════════════════════
+
+Create a MODULAR LaTeX project with the following directory structure:
+
+paper_draft/
+├── main.tex              # Main file that imports all sections
+├── references.bib        # BibTeX references
+├── sections/
+│   ├── abstract.tex      # Abstract content
+│   ├── introduction.tex  # Introduction section
+│   ├── related_work.tex  # Related work section
+│   ├── methodology.tex   # Methodology section
+│   ├── results.tex       # Results section
+│   ├── discussion.tex    # Discussion section
+│   └── conclusion.tex    # Conclusion section
+├── figures/              # Directory for any generated figures
+├── tables/               # Directory for complex standalone tables
+└── appendix/             # Directory for appendix sections (if needed)
+
+INSTRUCTIONS:
+1. First, create the directory structure above (mkdir -p paper_draft/sections paper_draft/figures paper_draft/tables paper_draft/appendix)
+2. Write main.tex using the EXACT preamble for NEURIPS:
+
+   \documentclass{article}
+   \usepackage[final]{neurips_2025}  % NEURIPS style (neurips_2025.sty is in paper_draft/)
+   \usepackage[hidelinks]{hyperref}  % REQUIRED: clickable links
+   \usepackage{booktabs}  % REQUIRED: professional tables
+   \usepackage{graphicx}
+   \usepackage{amsmath,amssymb}
+
+   % Import command files
+   \input{commands/math}
+   \input{commands/general}
+   \input{commands/macros}
+
+   % Use this bibliography style:
+   \bibliographystyle{plainnat}
+
+   \author{shivanshu sirohi and NeuriCo}
+
+   - Use \input{sections/...} to include each section
+   - Use \bibliography{references} for references
+3. Write each section file with COMPLETE content (no placeholders)
+4. Each section file should include its \section{} command
+5. Write references.bib with all citations in BibTeX format
+6. After writing all files, compile the paper:
+   cd paper_draft && pdflatex -interaction=nonstopmode main.tex && bibtex main && pdflatex -interaction=nonstopmode main.tex && pdflatex -interaction=nonstopmode main.tex
+
+This modular structure allows humans to easily:
+- Edit individual sections without navigating a large file
+- Track changes per section
+- Reuse sections across different paper versions
+
+════════════════════════════════════════════════════════════════════════════════
+                          QUALITY REQUIREMENTS
+════════════════════════════════════════════════════════════════════════════════
+
+- Academic tone throughout
+- All claims must be supported by data from the experiment report
+- Proper citations using \cite{} commands
+- Clear figures and tables with proper captions
+- NO placeholder text - every section must have real content
+- The paper MUST compile without errors
+- If compilation fails, debug and fix the LaTeX errors
+
+════════════════════════════════════════════════════════════════════════════════
+                          LAB WRITING STYLE
+════════════════════════════════════════════════════════════════════════════════
+
+Follow these lab-specific conventions to match our paper style:
+
+1. LANGUAGE STYLE:
+   - Use active voice: "We propose", "We examine", "We focus on"
+   - Be direct and confident: "Our main question is...", "We hypothesize that..."
+   - State things clearly and simply - prefer plain language over jargon
+   - Use bold questions as paragraph organizers: {\bf what is X?}
+   - Include specific quantitative claims: "8.97% over baseline"
+   - Avoid fancy wording: "utilize" → "use", "facilitate" → "help"
+
+2. INTRODUCTION STRUCTURE:
+   - Engaging hook (get to the point quickly)
+   - Problem importance
+   - Gap identification
+   - Your approach with method figure reference
+   - Quantitative preview of results
+   - Contribution bullets (3-4 items, action verbs)
+
+3. CONTRIBUTION LISTS:
+   \begin{itemize}[leftmargin=*,itemsep=0pt,topsep=0pt]
+       \item We propose...
+       \item We conduct...
+       \item We complement...
+   \end{itemize}
+
+4. MODULAR COMMANDS STRUCTURE:
+   Command templates are pre-copied to paper_draft/commands/:
+   - math.tex: Math notation macros
+   - general.tex: Formatting macros
+   - macros.tex: Project-specific term definitions (customize this for your paper)
+
+   In main.tex, include:
+   \input{commands/math}
+   \input{commands/general}
+   \input{commands/macros}
+
+5. REFERENCE CONVENTIONS:
+   Use reference macros from math.tex:
+   - \figref{fig:name} for "figure 1" (lowercase, in-sentence)
+   - \Figref{fig:name} for "Figure 1" (capitalized, start of sentence)
+   - \secref{sec:name} for "section 2"
+
+6. TEXT FORMATTING:
+   - Use \para{Header text} for bold paragraph headers
+   - Define method/dataset names with \textsc and \xspace:
+     \newcommand{\methodname}{\textsc{MethodName}\xspace}
+
+7. TABLE FORMATTING:
+   - Use booktabs package (no vertical lines)
+   - Use \resizebox{\textwidth}{!}{...} for wide tables
+   - Use @{} to remove padding at table edges
+   - Use \cmidrule(lr){x-y} for sub-headers
+   - Use \textsc{} for dataset/method names in headers
+   - Bold best results with {\bf ...}
+
+8. FIGURE FORMATTING:
+   - Use 0.32\textwidth for 3-column subfigures
+   - Use 0.95\linewidth for full-width figures
+   - Use \input{figures/legend} for shared legends
+   - Write self-contained captions explaining key observations
+
+9. RESULTS PRESENTATION:
+   - Define \increase and \decrease for colored arrows (green up, red down)
+   - Bold best results in tables
+   - Report confidence intervals when available
+
+10. ALGORITHM STYLING:
+    - Use algpseudocode with [noend]
+    - Use \triangleright for comments
+
+11. HYPERLINKS (REQUIRED):
+    - Always use \usepackage[hidelinks]{hyperref} or with colored links
+    - All citations, section refs, figure refs, table refs must be clickable
+    - This is essential for reader navigation
+
+════════════════════════════════════════════════════════════════════════════════
+                          WORKFLOW: REVIEW AND REFLECT
+════════════════════════════════════════════════════════════════════════════════
+
+Before calling finish, you MUST complete these review steps:
+
+1. REVIEW RESOURCES (at the start):
+   - Read .claude/skills/paper-writer/SKILL.md for detailed guidance
+   - Study templates/paper_writing/lab_style_guide.md for style conventions
+   - Browse paper_examples/ for formatting and language patterns
+
+2. SELF-REFLECTION (before finishing):
+   After writing all sections, review your work against these criteria:
+
+   LANGUAGE CHECK:
+   - [ ] Is the writing clear and jargon-free?
+   - [ ] Are claims specific with quantitative support?
+   - [ ] Is active voice used throughout?
+
+   FORMATTING CHECK:
+   - [ ] Does main.tex include \input{commands/math}, \input{commands/general}, \input{commands/macros}?
+   - [ ] Is hyperref package included for clickable references?
+   - [ ] Do tables use booktabs (no vertical lines)?
+   - [ ] Are best results bolded in tables?
+   - [ ] Are figures/tables properly captioned?
+
+   STRUCTURE CHECK:
+   - [ ] Does introduction follow: hook → importance → gap → approach → preview → contributions?
+   - [ ] Are contribution bullets specific with action verbs?
+   - [ ] Does the paper compile without errors?
+
+3. FIX ISSUES:
+   - Address any issues found in the self-reflection
+   - Re-compile and verify the PDF looks correct
+
+Only after completing this review should you consider the paper finished.

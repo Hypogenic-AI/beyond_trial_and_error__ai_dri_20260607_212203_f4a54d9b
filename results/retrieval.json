@@ -1,0 +1,4962 @@
+[
+  {
+    "qid": 0,
+    "near": [
+      "semi - structured tables",
+      "structured table",
+      "context - aware clause representations",
+      "multi - level data structure",
+      "first - order logical representation",
+      "fine - grained querying"
+    ],
+    "mid": [
+      "recognizing discourse relations",
+      "mona",
+      "pretraining steps",
+      "source content analysis",
+      "lexicographic work",
+      "personalized data - to - text support tool"
+    ],
+    "far": [
+      "dementia detection",
+      "pure customization method",
+      "embedding 's content",
+      "collective decisions",
+      "character - based psmt",
+      "tweet classification"
+    ],
+    "near_sim": 0.8731463551521301,
+    "mid_sim": 0.7252951264381409,
+    "far_sim": 0.6554955840110779,
+    "pool_size": 39981
+  },
+  {
+    "qid": 1,
+    "near": [
+      "generation of inconsistent natural language explanations",
+      "two - step reason selection",
+      "ontological re - engineering",
+      "rdf - to - text generation",
+      "reason - maintenance techniques",
+      "derivbase.hr"
+    ],
+    "mid": [
+      "data cleaning",
+      "typing problem",
+      "coherent topic segmentation and classification",
+      "symbolism",
+      "disfluency and asr errors",
+      "synonym substitution"
+    ],
+    "far": [
+      "manual segmentation",
+      "sentiment transfer task",
+      "curriculum design and teaching",
+      "joint feature selection",
+      "english ne recognition model",
+      "supervised classifiers"
+    ],
+    "near_sim": 0.8325652480125427,
+    "mid_sim": 0.6734471917152405,
+    "far_sim": 0.5982961654663086,
+    "pool_size": 39996
+  },
+  {
+    "qid": 2,
+    "near": [
+      "large - scale , open- vocabulary personality detection",
+      "personality prediction",
+      "personality models",
+      "personality identification",
+      "automatic personality classification task",
+      "personal profiles"
+    ],
+    "mid": [
+      "function word insertion",
+      "supervised attention mechanisms",
+      "crossentropy scores",
+      "lexicographic language model semiring",
+      "isomorphic target trees",
+      "disabling label smoothing"
+    ],
+    "far": [
+      "theoretical linguistic research",
+      "green approach",
+      "newspaper / scientific work citation linking",
+      "button presses",
+      "robots",
+      "speech / text task"
+    ],
+    "near_sim": 0.863888680934906,
+    "mid_sim": 0.7023114562034607,
+    "far_sim": 0.6420578956604004,
+    "pool_size": 39923
+  },
+  {
+    "qid": 3,
+    "near": [
+      "large - scale , open- vocabulary personality detection",
+      "author profiling",
+      "predictiveness of authorship",
+      "author profiles",
+      "author traits",
+      "identifying truthful vs. deceptive reviews"
+    ],
+    "mid": [
+      "term db organisation",
+      "term translation",
+      "vocabulary size",
+      "dynamic programming search",
+      "interpretation of contextually dependent constructs",
+      "natural language processing applications"
+    ],
+    "far": [
+      "dialectal arabic ( da )",
+      "hpsg generation",
+      "bayes minimal error probability",
+      "controllers",
+      "hierarchical attention neural model",
+      "unsupervised boundary detection"
+    ],
+    "near_sim": 0.8391274809837341,
+    "mid_sim": 0.6707568168640137,
+    "far_sim": 0.6126058101654053,
+    "pool_size": 38882
+  },
+  {
+    "qid": 4,
+    "near": [
+      "analysis of emotion characteristics",
+      "detection of emotion causes",
+      "fine - grained emotion recognition",
+      "detection and characterization of expressions of emotions",
+      "detection of complex emotions",
+      "multi - modal emotion recognition"
+    ],
+    "mid": [
+      "berkeley and stanford parsers",
+      "lexical and inflectional morphology features",
+      "neural parsers",
+      "graph partitioning model",
+      "speech context condition",
+      "lexicographers"
+    ],
+    "far": [
+      "massive annotation of taiwanese tombstones",
+      "pre - training objectives",
+      "disentanglement",
+      "metadata information",
+      "discursive grid approach",
+      "joint source - channel model"
+    ],
+    "near_sim": 0.919482946395874,
+    "mid_sim": 0.741671621799469,
+    "far_sim": 0.685826301574707,
+    "pool_size": 40000
+  },
+  {
+    "qid": 5,
+    "near": [
+      "well - formed natural language question",
+      "high - fidelity human annotated translation errors",
+      "non - derived unfound words",
+      "identifying well - formed natural language questions",
+      "natural question and response generation",
+      "ill - formed words"
+    ],
+    "mid": [
+      "modeling discourse coherence",
+      "tree approximations",
+      "lexical and relational similarity",
+      "grouping of text documents",
+      "debiasing conceptor",
+      "controlled default unification"
+    ],
+    "far": [
+      "uncertainty detection",
+      "mobile speech recognition",
+      "functional features",
+      "information management",
+      "disclosure classification",
+      "acknowledgments"
+    ],
+    "near_sim": 0.8386006951332092,
+    "mid_sim": 0.7099534869194031,
+    "far_sim": 0.6412248015403748,
+    "pool_size": 39570
+  },
+  {
+    "qid": 6,
+    "near": [
+      "data - to - text generation tasks",
+      "data - to - text generation task",
+      "graph - to - text generation",
+      "text - to - text generation",
+      "data - to - text generation",
+      "text generation problem"
+    ],
+    "mid": [
+      "head queries",
+      "commonsense descriptions",
+      "debiasing word embeddings",
+      "spoken language demonstration system",
+      "partial - label learning with conditional random fields",
+      "low resource languages"
+    ],
+    "far": [
+      "context awareness",
+      "uncertainty - driven adaptive decoding",
+      "feature space data augmentation methods",
+      "evaluator",
+      "neural extension",
+      "# hashtags"
+    ],
+    "near_sim": 0.8796243071556091,
+    "mid_sim": 0.709462583065033,
+    "far_sim": 0.6414894461631775,
+    "pool_size": 37869
+  },
+  {
+    "qid": 7,
+    "near": [
+      "nlp downstream tasks",
+      "pre - training and finetuning",
+      "coarse - to - fine model",
+      "coarse - to - fine models",
+      "coarse - to - fine method",
+      "bert - based scorer fine - tuned"
+    ],
+    "mid": [
+      "unknown morphological forms",
+      "annotation type systems",
+      "amharic sentiment classification",
+      "web - based analysis",
+      "finite - state approach",
+      "named entity ( ne ) tagging"
+    ],
+    "far": [
+      "textual entailment paradigm",
+      "deep learning based automatic speech recognition system",
+      "military intelligence",
+      "articulation - to - speech synthesis",
+      "agent design",
+      "functional subcategorizations"
+    ],
+    "near_sim": 0.8231802582740784,
+    "mid_sim": 0.6580261588096619,
+    "far_sim": 0.5893218517303467,
+    "pool_size": 39345
+  },
+  {
+    "qid": 8,
+    "near": [
+      "cross - language aligned word embeddings",
+      "cross - domain word embeddings",
+      "generaldomain and domain - specific word embedding models",
+      "task - oriented word embedding method",
+      "domain - specific word embeddings",
+      "word embedding ( cne )"
+    ],
+    "mid": [
+      "annotation tool",
+      "phone features",
+      "unified architecture",
+      "mned task",
+      "uploaded predictions",
+      "triple - level self - attention"
+    ],
+    "far": [
+      "binary branching tree structure",
+      "discrimination - and robustness - oriented learning algorithm",
+      "ancient china",
+      "systematic error typology",
+      "argument 's persuasiveness",
+      "multra system"
+    ],
+    "near_sim": 0.8899703621864319,
+    "mid_sim": 0.6660171151161194,
+    "far_sim": 0.5918240547180176,
+    "pool_size": 39245
+  },
+  {
+    "qid": 9,
+    "near": [
+      "end - to - end automatic speech translation",
+      "end - to - end speech translation",
+      "end - to - end speech recognition",
+      "limited - domain speech recognition tasks",
+      "limited - domain speech translation systems",
+      "neural automatic speech recognition ( asr )"
+    ],
+    "mid": [
+      "concrete syntax",
+      "source similarity",
+      "histogram of oriented gradient ( hog ) descriptors",
+      "latent semantic analysis",
+      "lexical semantics of utterances",
+      "multiobjective optimization ( moo ) based technique"
+    ],
+    "far": [
+      "anchor hmms",
+      "total or partial interactive disambiguation",
+      "discourse analysis",
+      "abductive interpretations",
+      "qualia structures",
+      "spatial question answering"
+    ],
+    "near_sim": 0.8946617245674133,
+    "mid_sim": 0.6723142266273499,
+    "far_sim": 0.602499783039093,
+    "pool_size": 39303
+  },
+  {
+    "qid": 10,
+    "near": [
+      "passage retrieval ( pr ) model",
+      "first - stage of passage retrieval",
+      "biomedical passage retrieval",
+      "passage retrieval",
+      "passage - based ranking",
+      "textual and deep - learning based methods"
+    ],
+    "mid": [
+      "annotation of word sequences",
+      "mikrokosmos knowledge - based mt system",
+      "preprocessing",
+      "automatic interpretation of genitives",
+      "learning machines",
+      "tensor based approach"
+    ],
+    "far": [
+      "dynamic routing policies",
+      "coordination problem game",
+      "tc resources",
+      "proposition banks",
+      "health domain",
+      "augmentative communication systems"
+    ],
+    "near_sim": 0.8303568959236145,
+    "mid_sim": 0.6350939869880676,
+    "far_sim": 0.5566874146461487,
+    "pool_size": 39993
+  },
+  {
+    "qid": 11,
+    "near": [
+      "multiple - domain dialogue corpus",
+      "automatic dialogue evaluation",
+      "online dialogue evaluation",
+      "multi - party dialogue dataset",
+      "cross - domain dialogue systems",
+      "end - to - end conversational systems"
+    ],
+    "mid": [
+      "reducing sparsity",
+      "distributional model",
+      "event - specific paraphrases",
+      "text normalization",
+      "clever filtering strategies",
+      "event - argument extraction"
+    ],
+    "far": [
+      "vivisect",
+      "type - driven distributional semantics",
+      "initialization methods",
+      "academic writing assistance",
+      "big five personality traits",
+      "motion modules"
+    ],
+    "near_sim": 0.8672075867652893,
+    "mid_sim": 0.6929592490196228,
+    "far_sim": 0.6290503144264221,
+    "pool_size": 39228
+  },
+  {
+    "qid": 12,
+    "near": [
+      "natural - language interface",
+      "low - resource natural language understanding",
+      "natural language understanding ( nlu ) models",
+      "natural language understanding ( nlu )",
+      "pre - trained natural language understanding",
+      "natural language understanding ( nlu ) engine"
+    ],
+    "mid": [
+      "story ending generation",
+      "encoding strategy",
+      "general reading facility",
+      "grafix",
+      "snli models",
+      "subjectivity word sense disambiguation"
+    ],
+    "far": [
+      "dynamic programming beam search",
+      "synthesis article generation",
+      "schema - oriented approach",
+      "nmt experiments",
+      "integrated penalty",
+      "cumulative priming"
+    ],
+    "near_sim": 0.8759333491325378,
+    "mid_sim": 0.7010462880134583,
+    "far_sim": 0.6292490363121033,
+    "pool_size": 39296
+  },
+  {
+    "qid": 13,
+    "near": [
+      "cross - lingual question answering task",
+      "multi - lingual question answering",
+      "question answering ( qa ) task",
+      "chinese question and answering system ( scacqa )",
+      "question answering ( qa ) model",
+      "extractive question answering ( qa ) formulation"
+    ],
+    "mid": [
+      "quantitative syntagmatic analysis",
+      "unsupervised method",
+      "semantic aggregation of entities",
+      "extracting and visualizing semantic dimensions",
+      "dialog schemata",
+      "auxiliary distribution based approach"
+    ],
+    "far": [
+      "literary works",
+      "coherent clustering",
+      "spectral characteristics",
+      "speech phenomena",
+      "unsupervised segmentation algorithm",
+      "genetic algorithm"
+    ],
+    "near_sim": 0.8707208037376404,
+    "mid_sim": 0.6408564448356628,
+    "far_sim": 0.5656941533088684,
+    "pool_size": 39522
+  },
+  {
+    "qid": 14,
+    "near": [
+      "frequently asked question ( faq ) retrieval task",
+      "question - answer ( qa ) ranking",
+      "context - aware question matching",
+      "question answering ( qa ) model",
+      "question answering ( qa ) task",
+      "open - domain question / answering"
+    ],
+    "mid": [
+      "lexicalized tree grammars",
+      "inferring consistent global step orderings",
+      "low resource grammatical error correction",
+      "syntactic and semantic parsing",
+      "english - to - korean translation",
+      "multisense embedding model"
+    ],
+    "far": [
+      "twitter event recognition",
+      "complex task",
+      "recurrent stacking of layers",
+      "humor",
+      "syntactic ' coupling ' features",
+      "neural model hypervec"
+    ],
+    "near_sim": 0.8841559290885925,
+    "mid_sim": 0.6285242438316345,
+    "far_sim": 0.5589218139648438,
+    "pool_size": 36983
+  },
+  {
+    "qid": 15,
+    "near": [
+      "named entity ( ne ) extraction systems",
+      "named - entity recognition ( ner ) tasks",
+      "named entity recognition ( ner ) system",
+      "named entity recognition ( ner ) dataset",
+      "two - step named entity recognizer",
+      "latent entities extraction ( lee )"
+    ],
+    "mid": [
+      "snap - batnet",
+      "extension of error patterns",
+      "document ranking",
+      "< portrait > approach",
+      "retrofitting model",
+      "flexible querying"
+    ],
+    "far": [
+      "biscayan",
+      "japanese vqa system",
+      "reflection dictionary ( ref )",
+      "voices",
+      "author attributes",
+      "bulgarian - polish online dictionary"
+    ],
+    "near_sim": 0.8673348426818848,
+    "mid_sim": 0.6740538477897644,
+    "far_sim": 0.6043637990951538,
+    "pool_size": 37795
+  },
+  {
+    "qid": 16,
+    "near": [
+      "cross - language sentiment classification ( clsc )",
+      "cross - domain sentiment classification problem",
+      "general - purpose german sentiment classification model",
+      "cross - domain sentiment classification",
+      "semi - supervised sentiment classification method",
+      "short - text sentiment analysis framework"
+    ],
+    "mid": [
+      "context - aware approach",
+      "maximum conditional likelihood estimation",
+      "e - c qa",
+      "human - machine interaction platform",
+      "japanese defining vocabulary",
+      "detecting errors"
+    ],
+    "far": [
+      "object detection benchmarks",
+      "internet connections",
+      "heterogeneous audio visual internet collection",
+      "neural transformer",
+      "automated review of medical coding",
+      "translating patent claims"
+    ],
+    "near_sim": 0.935560405254364,
+    "mid_sim": 0.736030638217926,
+    "far_sim": 0.6667657494544983,
+    "pool_size": 39944
+  },
+  {
+    "qid": 17,
+    "near": [
+      "semi - supervised fine - tuning",
+      "end - to - end learnable model",
+      "domain - adaptive fine - tuning",
+      "high - quality dataset",
+      "cross - instance tuning",
+      "unsupervised fine - tuning"
+    ],
+    "mid": [
+      "factorized embedding",
+      "human - like descriptions",
+      "aspect - oriented opinion mining",
+      "contextually relevant terms",
+      "meta relational learning",
+      "dialcrowd"
+    ],
+    "far": [
+      "joint transition - based dependency parsing",
+      "natural language interface management system ( nlims )",
+      "disambiguation and clustering techniques",
+      "prosody",
+      "visual aid",
+      "contextual valence shifters"
+    ],
+    "near_sim": 0.8812479972839355,
+    "mid_sim": 0.7156603932380676,
+    "far_sim": 0.6467111706733704,
+    "pool_size": 39900
+  },
+  {
+    "qid": 18,
+    "near": [
+      "question answering ( qa )",
+      "question answering ( qa ) model",
+      "question answering ( qa ) task",
+      "open - domain question answering",
+      "semi - supervised question answering",
+      "why - question answering"
+    ],
+    "mid": [
+      "corpus level topic information",
+      "topic keywords",
+      "vector - based semantic analysis",
+      "encoding tool",
+      "exploitation of source contexts",
+      "syntactic word clusters"
+    ],
+    "far": [
+      "neural network language models",
+      "typing of unlinkable entities",
+      "stimulus - reaction ' relation",
+      "alignment of two type systems",
+      "sensor",
+      "character - based embeddings"
+    ],
+    "near_sim": 0.9256706237792969,
+    "mid_sim": 0.7269455790519714,
+    "far_sim": 0.665438175201416,
+    "pool_size": 39976
+  },
+  {
+    "qid": 19,
+    "near": [
+      "resource - poor machine translation",
+      "english - indian language translation",
+      "german - to - english translation",
+      "low - resource target language translation",
+      "resource - poor statistical machine translation",
+      "indian language - indian language translation"
+    ],
+    "mid": [
+      "partially shared decoder",
+      "geoquery",
+      "speechdat databases",
+      "focus tree based iqa systems",
+      "human summaries",
+      "context - aware approach"
+    ],
+    "far": [
+      "speech recognition module",
+      "predicting situation entity types of clauses",
+      "slu model training",
+      "normalizing methods",
+      "automated classification of collaborative problem solving interactions",
+      "form"
+    ],
+    "near_sim": 0.8364758491516113,
+    "mid_sim": 0.6173380017280579,
+    "far_sim": 0.5528480410575867,
+    "pool_size": 38388
+  },
+  {
+    "qid": 20,
+    "near": [
+      "fine - grained fake news detection",
+      "covid-19 fake news detection",
+      "detecting machine - generated fake news",
+      "suspicious and trusted news posts",
+      "bangla fake news",
+      "evidence - based fact checking of claims"
+    ],
+    "mid": [
+      "set expansion problem",
+      "categorizations",
+      "multi - dimensional classification of structures",
+      "misspelling",
+      "embedding 's content",
+      "n - th order ergodic multigram hmm"
+    ],
+    "far": [
+      "margin",
+      "user 's linguistic behaviour",
+      "sequential modelling of word vectors",
+      "transitional elements",
+      "context - aware video encoder representations",
+      "monomeric - siamese convolutional neural network"
+    ],
+    "near_sim": 0.8402738571166992,
+    "mid_sim": 0.6695458292961121,
+    "far_sim": 0.6071500778198242,
+    "pool_size": 39420
+  },
+  {
+    "qid": 21,
+    "near": [
+      "morphological , grammatical , and semantic correlates",
+      "morpho - syntactic variation",
+      "morpho - syntactic properties",
+      "morpho - syntactic indicators",
+      "morpho - syntactic and lexical features",
+      "lexical , syntactic , and semantic features"
+    ],
+    "mid": [
+      "multiple classification problems",
+      "italian",
+      "general representation",
+      "holistic ratings",
+      "corpus - based measure",
+      "role projection task"
+    ],
+    "far": [
+      "retrieval system",
+      "lower layers",
+      "hashing based document retrieval approach",
+      "visual block",
+      "workflow of email - generated tasks",
+      "wmt 2020 quality estimation shared task"
+    ],
+    "near_sim": 0.8924546837806702,
+    "mid_sim": 0.7289071083068848,
+    "far_sim": 0.662834644317627,
+    "pool_size": 39201
+  },
+  {
+    "qid": 22,
+    "near": [
+      "depression - specific annotated corpus",
+      "depression",
+      "depression symptoms",
+      "depression detection",
+      "detecting depression",
+      "text - mining of danish health records"
+    ],
+    "mid": [
+      "mutant",
+      "bloom 's taxonomy",
+      "sliding alignment windows",
+      "ontology - based method",
+      "collection - level asymmetries",
+      "unsupervised lexicon - based resolution of unknown words"
+    ],
+    "far": [
+      "cts system",
+      "pictograms",
+      "platform agnostic formats",
+      "constituency - based grammars",
+      "interjections",
+      "speaker - independent speech recognition"
+    ],
+    "near_sim": 0.8124503493309021,
+    "mid_sim": 0.6341493725776672,
+    "far_sim": 0.5720717310905457,
+    "pool_size": 39897
+  },
+  {
+    "qid": 23,
+    "near": [
+      "open - domain question / answering",
+      "linked data - driven question answering",
+      "open - domain question answering",
+      "extractive question answering ( qa ) formulation",
+      "follow - up question generation model",
+      "automatic follow - up question generation"
+    ],
+    "mid": [
+      "semantic and syntactic polymorphism",
+      "weighted abduction",
+      "survey analysis",
+      "bidirectional encoder representations from transformers",
+      "ne translations",
+      "generating higher quality improvised responses"
+    ],
+    "far": [
+      "bootstrapping methods",
+      "morphological structure",
+      "occ emotion types",
+      "closed - loop feature mining",
+      "multiscale modeling",
+      "social - chem-101"
+    ],
+    "near_sim": 0.867645263671875,
+    "mid_sim": 0.6333674788475037,
+    "far_sim": 0.5569642782211304,
+    "pool_size": 39986
+  },
+  {
+    "qid": 24,
+    "near": [
+      "non - transparent argument structure",
+      "semantic bias",
+      "semantic role labeling of implicit arguments",
+      "semantic compatibility of co - arguments",
+      "coarse - grained argumentation features",
+      "argumentation structure parsing ( asp )"
+    ],
+    "mid": [
+      "phrasebased translation systems",
+      "pretraining approaches",
+      "plan - based theory of communication",
+      "large - scale data set",
+      "automatic corpora construction",
+      "smt decoder"
+    ],
+    "far": [
+      "tree - based decoder",
+      "convolutional neural network ( cnn )",
+      "code switching",
+      "perceived robot intelligence",
+      "extracting the temporal information",
+      "joint segmentation and classification framework ( jsc )"
+    ],
+    "near_sim": 0.8595479130744934,
+    "mid_sim": 0.6944116950035095,
+    "far_sim": 0.6168543696403503,
+    "pool_size": 39985
+  },
+  {
+    "qid": 25,
+    "near": [
+      "classification of abusive short - texts",
+      "identifying truthful vs. deceptive reviews",
+      "detection of abusive language",
+      "zero - shot abusive language detection",
+      "text - based deception detection",
+      "interpretable abusive content detection"
+    ],
+    "mid": [
+      "long distance contextual dependency",
+      "traditions",
+      "clusters of iconic images",
+      "dependency treelet string correspondence model ( dtsc )",
+      "competence",
+      "power generalizations"
+    ],
+    "far": [
+      "pointer network architecture",
+      "neural sequence - to - sequence learning",
+      "multi - modal nmt model",
+      "automated creation of aac communication boards",
+      "feature set selection",
+      "generation task"
+    ],
+    "near_sim": 0.8303447365760803,
+    "mid_sim": 0.5993930101394653,
+    "far_sim": 0.5392206311225891,
+    "pool_size": 39975
+  },
+  {
+    "qid": 26,
+    "near": [
+      "abstractive multi - document summarization task",
+      "multi - style abstractive summarization model",
+      "query focused multi - document abstractive summarization",
+      "abstractive summarization ( ssas )",
+      "cross - lingual summarization ( cls )",
+      "near - extractive summarization"
+    ],
+    "mid": [
+      "peer review text",
+      "derived form character - by - character",
+      "polarity classifier",
+      "bootstrapped neighborhood pooling",
+      "deterministic algorithm",
+      "subtree"
+    ],
+    "far": [
+      "mt output",
+      "low awareness situations",
+      "social signals",
+      "chatbot dialogue",
+      "computer philology",
+      "reversing gradients"
+    ],
+    "near_sim": 0.8593632578849792,
+    "mid_sim": 0.6722233891487122,
+    "far_sim": 0.5965847373008728,
+    "pool_size": 38483
+  },
+  {
+    "qid": 27,
+    "near": [
+      "classification of abusive short - texts",
+      "online deceptive opinion spam",
+      "re - tweeting",
+      "text - based deception detection",
+      "fake review detection",
+      "bangla fake news"
+    ],
+    "mid": [
+      "joint dependency model of morphological and syntactic structure",
+      "dictionary adaptation",
+      "semantic tasks",
+      "summary evaluation",
+      "contextually appropriate definitions",
+      "sales ranking"
+    ],
+    "far": [
+      "l0 prior",
+      "clinical question answering",
+      "unseen environments",
+      "layer - wise task performance monitoring",
+      "dynamic programming - based search algorithms",
+      "visual learning task"
+    ],
+    "near_sim": 0.8188602328300476,
+    "mid_sim": 0.6568419337272644,
+    "far_sim": 0.6057676672935486,
+    "pool_size": 37875
+  },
+  {
+    "qid": 28,
+    "near": [
+      "lithium natural language processing ( nlp ) system",
+      "cross - lingual nlp tasks",
+      "korean phrase structure grammar ( kpsg )",
+      "bridging the morpho - syntactic gap",
+      "morpho - semantic lexical rules ( mslrs )",
+      "vietnamese morpho - syntactic processing"
+    ],
+    "mid": [
+      "intranet mt system",
+      "purpose - oriented interpretation",
+      "cross - domain notions of relevance",
+      "supervised rule induction algorithm",
+      "context - aware embedding",
+      "fill - up method"
+    ],
+    "far": [
+      "joint learning approach",
+      "multi - hop question answering",
+      "handling cross - cutting properties",
+      "capsule network",
+      "rating scale methods",
+      "pdt development"
+    ],
+    "near_sim": 0.8435433506965637,
+    "mid_sim": 0.6639482975006104,
+    "far_sim": 0.5919502377510071,
+    "pool_size": 39406
+  },
+  {
+    "qid": 29,
+    "near": [
+      "dialogue self - play",
+      "emotional dialogue exchange patterns",
+      "high - level of dialogue",
+      "multidimensional taxonomy of dialogue acts",
+      "task - oriented dialogue",
+      "dialogue act recognition ( dar )"
+    ],
+    "mid": [
+      "multilingual tts system",
+      "compressed phoneme - like speech representations",
+      "morphological tasks",
+      "semantic classifiers",
+      "lexical , syntactic and semantic features",
+      "interpretation of contextually dependent constructs"
+    ],
+    "far": [
+      "weather forecasts",
+      "banshee tms32030",
+      "automated nlp - based approaches",
+      "learning algorithm",
+      "sequence segmentation",
+      "bert based models"
+    ],
+    "near_sim": 0.870075523853302,
+    "mid_sim": 0.6668105125427246,
+    "far_sim": 0.6093617081642151,
+    "pool_size": 39883
+  },
+  {
+    "qid": 30,
+    "near": [
+      "question answering ( qa )",
+      "fine - grained question - answer features",
+      "semi - supervised question answering",
+      "large - scale question pairs",
+      "identifying well - formed natural language questions",
+      "semi - automatically questions"
+    ],
+    "mid": [
+      "rich knowledge",
+      "reverse self - training",
+      "approximated optimal solution",
+      "yongning na",
+      "hierarchical system combination framework",
+      "generalized additive models"
+    ],
+    "far": [
+      "tag placement",
+      "enthymeme reconstruction",
+      "dialect identification",
+      "tempeval-2",
+      "visual - linguistic mapping",
+      "repair of speech act misunderstandings"
+    ],
+    "near_sim": 0.9275137782096863,
+    "mid_sim": 0.7715721130371094,
+    "far_sim": 0.7104339599609375,
+    "pool_size": 39164
+  },
+  {
+    "qid": 31,
+    "near": [
+      "low - resource domain - specific text translation",
+      "conditional masked translation model ( cmtm )",
+      "zero - shot multilingual translation",
+      "real - world translation scenario",
+      "end - to - end speech translation",
+      "fame interlingual speech - to- speech translation system"
+    ],
+    "mid": [
+      "ai2d - rst",
+      "extensible toolkit",
+      "relation guided bootstrapping ( rgb ) algorithm",
+      "deep metric learning method",
+      "progressive model",
+      "contextualised embedding models"
+    ],
+    "far": [
+      "detecting subjectivity",
+      "memory mechanism",
+      "interaction detection",
+      "cca measure",
+      "modeling personalization",
+      "clgvsm"
+    ],
+    "near_sim": 0.8013718724250793,
+    "mid_sim": 0.6048231720924377,
+    "far_sim": 0.535800039768219,
+    "pool_size": 39995
+  },
+  {
+    "qid": 32,
+    "near": [
+      "pre - training language models",
+      "language model pre - training",
+      "pre - trained language model",
+      "pre - training language encoders",
+      "separately trained language model ( gpt )",
+      "pre - trained language models"
+    ],
+    "mid": [
+      "ciccl",
+      "xlm",
+      "system bias detection",
+      "morphological disambiguation",
+      "two - pass inference",
+      "scalable probabilistic logic programming"
+    ],
+    "far": [
+      "affinely extended real number",
+      "articulated 3d skeleton",
+      "pinpointing positive implicit meaning",
+      "identifying parallel data",
+      "bootstrapping methods",
+      "bot detection"
+    ],
+    "near_sim": 0.9286451935768127,
+    "mid_sim": 0.7319466471672058,
+    "far_sim": 0.6512264013290405,
+    "pool_size": 39997
+  },
+  {
+    "qid": 33,
+    "near": [
+      "document - level relation extraction ( re )",
+      "document - level relation extraction ( dre )",
+      "training and evaluating relation extraction algorithms",
+      "document - level n - ary relation extraction",
+      "relation extraction ( re )",
+      "large - scale unsupervised relation extraction"
+    ],
+    "mid": [
+      "global output constraints",
+      "prosodic - syntactic treebank",
+      "systematic technique",
+      "equalized odds",
+      "downward inheritance",
+      "character sequences"
+    ],
+    "far": [
+      "personal and impersonal views",
+      "mt error analysis",
+      "acceptability measure",
+      "language learners",
+      "multimodal automatic and human evaluation schema",
+      "hybrid lattices"
+    ],
+    "near_sim": 0.8658053278923035,
+    "mid_sim": 0.6511430144309998,
+    "far_sim": 0.5759412050247192,
+    "pool_size": 39872
+  },
+  {
+    "qid": 34,
+    "near": [
+      "real - time crowd captioning",
+      "video captioning",
+      "real - time generation of more readable captions",
+      "video captioning model",
+      "closed - captions",
+      "caption sequence"
+    ],
+    "mid": [
+      "mixing context granularities",
+      "stabilizing conversations",
+      "opinionated tasks",
+      "coherence - based attention layer",
+      "document structuring module",
+      "multidisciplinary research"
+    ],
+    "far": [
+      "neural tensor network",
+      "deep generative model",
+      "automatic morphological analyzer",
+      "hotel dialogues",
+      "rule - based and learning techniques",
+      "joint inference mechanism"
+    ],
+    "near_sim": 0.8440015316009521,
+    "mid_sim": 0.6673941612243652,
+    "far_sim": 0.6108925342559814,
+    "pool_size": 39876
+  },
+  {
+    "qid": 35,
+    "near": [
+      "learning of code retrieval",
+      "code snippets",
+      "automatically generating the code - mixed text",
+      "code generation",
+      "icd code prediction",
+      "language - code mappings"
+    ],
+    "mid": [
+      "automated speech recognition",
+      "data augmentation",
+      "automatic identification of conversational implicatures",
+      "naive approach",
+      "reinforcement learner",
+      "relation classification model"
+    ],
+    "far": [
+      "temporal and causal relations",
+      "neural network based method",
+      "methodological framework",
+      "collocation",
+      "multimodal system",
+      "control mechanisms"
+    ],
+    "near_sim": 0.8027768731117249,
+    "mid_sim": 0.6146044731140137,
+    "far_sim": 0.5487424731254578,
+    "pool_size": 39934
+  },
+  {
+    "qid": 36,
+    "near": [
+      "language - specific pretraining",
+      "tansformer based natural language generation",
+      "machine translation based pre - training",
+      "topic - aware neural keyphrase generation",
+      "low - resource natural language generation",
+      "contextual augmentation of pretrained language models"
+    ],
+    "mid": [
+      "topical coherence",
+      "orthographic approaches",
+      "language - based web accessibility evaluation",
+      "joint extraction",
+      "discourse markers",
+      "intelligent tutoring system"
+    ],
+    "far": [
+      "residue set",
+      "interdisciplinary method",
+      "svm",
+      "singularity",
+      "thematic fit estimates",
+      "occurrence patterns"
+    ],
+    "near_sim": 0.8111202120780945,
+    "mid_sim": 0.6256623864173889,
+    "far_sim": 0.5526667237281799,
+    "pool_size": 39575
+  },
+  {
+    "qid": 37,
+    "near": [
+      "federated learning",
+      "end - to - end learning model",
+      "learning device",
+      "ever - learning tools",
+      "document - level structured learning model",
+      "prototype - driven learning"
+    ],
+    "mid": [
+      "constituent - based discriminative ranking",
+      "entity centric expansion",
+      "multi - layer standoff format",
+      "model invertibility regularization",
+      "probabilistic sequence labeling model",
+      "real - time interactive speeds"
+    ],
+    "far": [
+      "compound type identification",
+      "posterior information",
+      "bayesian framework",
+      "language - independent anaphora resolution system",
+      "time alignment problem",
+      "automatic annotation of earth observation image"
+    ],
+    "near_sim": 0.814227283000946,
+    "mid_sim": 0.5847311019897461,
+    "far_sim": 0.5214173793792725,
+    "pool_size": 38067
+  },
+  {
+    "qid": 38,
+    "near": [
+      "non - answerable predictions",
+      "underlying representation constraints ( urcs )",
+      "non - annotated datasets",
+      "cross - lingual adversarial dataset",
+      "large - scale question pairs",
+      "domain - specific dataset"
+    ],
+    "mid": [
+      "automatic book indexing",
+      "rule formation",
+      "feedback analysis",
+      "open source authoring aid",
+      "polarity classes",
+      "sentiment sentences"
+    ],
+    "far": [
+      "orthographical disjunctive agglutinative language",
+      "english speech database",
+      "conversational style of dialogue systems",
+      "international organizations",
+      "affect sampling method",
+      "control mechanism"
+    ],
+    "near_sim": 0.8567616939544678,
+    "mid_sim": 0.7352823615074158,
+    "far_sim": 0.669243574142456,
+    "pool_size": 39179
+  },
+  {
+    "qid": 39,
+    "near": [
+      "open - domain dialogue response generation",
+      "multi - turn dialogue response generation",
+      "monologue - to - dialogue generation",
+      "dialogue generation pre - training framework",
+      "multi - turn dialog generation",
+      "dialogue response generation"
+    ],
+    "mid": [
+      "binary distinction",
+      "parscit",
+      "stigma identification",
+      "mel - frequency cepstral coefficients",
+      "class prototype",
+      "translation filtering"
+    ],
+    "far": [
+      "ir techniques",
+      "transcoder",
+      "score prediction",
+      "genetic algorithm",
+      "feature - based representation",
+      "storium dataset"
+    ],
+    "near_sim": 0.8567051291465759,
+    "mid_sim": 0.6130366921424866,
+    "far_sim": 0.5494614839553833,
+    "pool_size": 39959
+  },
+  {
+    "qid": 40,
+    "near": [
+      "multi - domain text classification ( mdtc )",
+      "cross - domain text classification",
+      "multi - task text classification problems",
+      "deep - learning based text representation techniques",
+      "large - scale text classification task",
+      "large scale e - commerce text classification"
+    ],
+    "mid": [
+      "semantic knowledge base of contemporary chinese",
+      "attention based decoder",
+      "shared and private latent feature spaces",
+      "chi - square method",
+      "dependency chain representation",
+      "standardization"
+    ],
+    "far": [
+      "integration method",
+      "mt inspired strategies",
+      "phenotype candidates",
+      "expectation - maximisation algorithm",
+      "relation - aware attention",
+      "kr based systems"
+    ],
+    "near_sim": 0.8895214200019836,
+    "mid_sim": 0.7189486026763916,
+    "far_sim": 0.6444838047027588,
+    "pool_size": 39971
+  },
+  {
+    "qid": 41,
+    "near": [
+      "cross - lingual transfer learning nlu tasks",
+      "cross - domain text - tosql task",
+      "multilingual dataset ( x - wikire )",
+      "cross - lingual nlp tasks",
+      "multi - party dialogue dataset",
+      "cross - lingual question answering task"
+    ],
+    "mid": [
+      "single document speech - to - text summarization",
+      "sign languages",
+      "balkan phonological convergence",
+      "relational similarities",
+      "automatic modality tagger",
+      "distributions of word senses"
+    ],
+    "far": [
+      "disorder / attribute span identification",
+      "human - like model behavior",
+      "reference - based metrics",
+      "speech recognition technology",
+      "memory - augmented neural agent",
+      "lookahead features"
+    ],
+    "near_sim": 0.8409972786903381,
+    "mid_sim": 0.6181777119636536,
+    "far_sim": 0.5375829339027405,
+    "pool_size": 39979
+  },
+  {
+    "qid": 42,
+    "near": [
+      "derivbase.hr",
+      "high - level science domain inference patterns",
+      "semantic web rule language ( swrl )",
+      "high - quality rules",
+      "large - scale terminological resource",
+      "open - domain semantic parser"
+    ],
+    "mid": [
+      "generating tailored and concise system responses",
+      "compositional method",
+      "analysis - transfergeneration methodology",
+      "interlisp",
+      "seed corpus",
+      "linguistic and statistical language models"
+    ],
+    "far": [
+      "neural - network - based approaches",
+      "non - verbal behavior sequences",
+      "alternative plausibility ratings",
+      "mixup approach",
+      "neural discourse relation models",
+      "learning strategy"
+    ],
+    "near_sim": 0.82333904504776,
+    "mid_sim": 0.6965002417564392,
+    "far_sim": 0.6275432705879211,
+    "pool_size": 39991
+  },
+  {
+    "qid": 43,
+    "near": [
+      "text - based games",
+      "game - specific sentiment lexicon",
+      "web - based game",
+      "online word games",
+      "textual and deep - learning based methods",
+      "deep explorations of inter - sentence interactions"
+    ],
+    "mid": [
+      "automated compilation procedures",
+      "sequential probabilistic model",
+      "nvi",
+      "markovian discriminative modeling",
+      "probabilistic multilingual topic model",
+      "wikipedia infoboxes"
+    ],
+    "far": [
+      "human judgement data collection",
+      "alternative communication",
+      "drug administration",
+      "geometry - inspired attack",
+      "domain taxonomies",
+      "empirical approaches"
+    ],
+    "near_sim": 0.8377793431282043,
+    "mid_sim": 0.6591759324073792,
+    "far_sim": 0.5939955115318298,
+    "pool_size": 39963
+  },
+  {
+    "qid": 44,
+    "near": [
+      "sentence - level adversarial training procedure",
+      "question answering ( qa ) task",
+      "coarse - grained emotion groups",
+      "cloze - style question answering task",
+      "open - domain question answering",
+      "why - question answering"
+    ],
+    "mid": [
+      "medical concept network",
+      "acronyms",
+      "representation vectors",
+      "translation analysis",
+      "deep sentential context",
+      "non - autoregressive grammatical error correction"
+    ],
+    "far": [
+      "automatic segmentation",
+      "medical images",
+      "statistical modelling approaches",
+      "grounded textual summaries of georeferenced data",
+      "synthetic text - to - speech synthesis",
+      "joint learning of categories"
+    ],
+    "near_sim": 0.8460368514060974,
+    "mid_sim": 0.7131310105323792,
+    "far_sim": 0.6578197479248047,
+    "pool_size": 40000
+  },
+  {
+    "qid": 45,
+    "near": [
+      "natural language processing ( nlp ) applications",
+      "domain - specific nlp methods",
+      "natural language processing ( nlp ) research",
+      "natural language processing ( nlp ) technologies",
+      "natural language processing ( nlp ) tasks",
+      "natural language processing ( nlp ) systems"
+    ],
+    "mid": [
+      "automatic rumour verification",
+      "representation languages",
+      "sumarization task",
+      "slot filling and intent detection",
+      "open toolkit",
+      "humanities research"
+    ],
+    "far": [
+      "plan - based techniques",
+      "language - for - specific - purpose classroom",
+      "dual attention network",
+      "talkspurt deployment",
+      "cmm",
+      "historical perspectives"
+    ],
+    "near_sim": 0.9006483554840088,
+    "mid_sim": 0.718085527420044,
+    "far_sim": 0.6506132483482361,
+    "pool_size": 39955
+  },
+  {
+    "qid": 46,
+    "near": [
+      "adaptive and generic explanation pipeline",
+      "generating rationales",
+      "generation of inconsistent natural language explanations",
+      "generating justifications",
+      "user - provided helpfulness assessment",
+      "explainer"
+    ],
+    "mid": [
+      "attention - based context vector",
+      "transformer - based denoising autoencoder",
+      "pb - smt pipeline",
+      "pot framework",
+      "deep - learning tasks",
+      "local latent variables"
+    ],
+    "far": [
+      "dedicated sentence embeddings",
+      "slovak asr",
+      "clinical narrative analysis",
+      "contextualised embeddings",
+      "v&v methods",
+      "productions"
+    ],
+    "near_sim": 0.8135988712310791,
+    "mid_sim": 0.6530010104179382,
+    "far_sim": 0.590799868106842,
+    "pool_size": 39923
+  },
+  {
+    "qid": 47,
+    "near": [
+      "evidence - based fact checking of claims",
+      "high - level science domain inference patterns",
+      "automated fact checking",
+      "fact verification",
+      "automated fact - checking",
+      "fact checking systems"
+    ],
+    "mid": [
+      "task - oriented dialogue",
+      "bengali language",
+      "encoding tool",
+      "nlp education",
+      "detecting idiomatic expressions",
+      "linguistic biomarkers"
+    ],
+    "far": [
+      "conversation flow",
+      "language samples",
+      "seasonal or global events",
+      "sensing affective information",
+      "deep generative model",
+      "speech and language resources"
+    ],
+    "near_sim": 0.8508172035217285,
+    "mid_sim": 0.6685900688171387,
+    "far_sim": 0.600917637348175,
+    "pool_size": 39956
+  },
+  {
+    "qid": 48,
+    "near": [
+      "medical code assignment",
+      "learning of code retrieval",
+      "medical coding",
+      "disease codes",
+      "automated review of medical coding",
+      "medical concept normalization problem"
+    ],
+    "mid": [
+      "ambiguous errors",
+      "metaphor - identification",
+      "taxonomic principles",
+      "systematic technique",
+      "bilingual texts",
+      "retrieval operations"
+    ],
+    "far": [
+      "simultaneous speech translation",
+      "gujarati",
+      "vector - based recurrence",
+      "italian test",
+      "multi - party dialogues",
+      "cognitive processes"
+    ],
+    "near_sim": 0.7673122882843018,
+    "mid_sim": 0.5827041268348694,
+    "far_sim": 0.5096200108528137,
+    "pool_size": 39811
+  },
+  {
+    "qid": 49,
+    "near": [
+      "interactive question answering experience",
+      "question answering ( qa ) task",
+      "question answering ( qa ) model",
+      "in - house question answering system",
+      "question - answer ( qa ) pairs",
+      "tutorial question answering system"
+    ],
+    "mid": [
+      "rte system",
+      "logic - programmed analyser",
+      "sphinx - ii",
+      "implicit event indicators",
+      "similar meanings",
+      "user characteristics"
+    ],
+    "far": [
+      "child detection",
+      "location name recognition",
+      "hierarchical bayesian models",
+      "phoneme recognition",
+      "itransf",
+      "morphological databases"
+    ],
+    "near_sim": 0.8233904242515564,
+    "mid_sim": 0.5678567290306091,
+    "far_sim": 0.5090412497520447,
+    "pool_size": 39985
+  },
+  {
+    "qid": 50,
+    "near": [
+      "sign language ( sl )",
+      "sign language recognition",
+      "sign language",
+      "sign language translation",
+      "sign languages",
+      "american sign language"
+    ],
+    "mid": [
+      "semantically oriented word embeddings",
+      "neural labelling",
+      "u - compare",
+      "edits",
+      "dependency links",
+      "user reviews"
+    ],
+    "far": [
+      "gensim",
+      "ai - driven approach",
+      "attitude prediction",
+      "retrofitting model",
+      "hlt systems",
+      "automatic authorship attribution"
+    ],
+    "near_sim": 0.8582103848457336,
+    "mid_sim": 0.685441255569458,
+    "far_sim": 0.6214684844017029,
+    "pool_size": 39576
+  },
+  {
+    "qid": 51,
+    "near": [
+      "language learning system",
+      "computer - facilitated language - learning tool",
+      "high - quality language learners corpus",
+      "intelligent language tutoring systems ( ilts )",
+      "language and language learning",
+      "language learners"
+    ],
+    "mid": [
+      "two - pass mechanism",
+      "detection of wishes",
+      "automatic modification",
+      "text and image information",
+      "word category prediction",
+      "hybrid hierarchical structure"
+    ],
+    "far": [
+      "biological events",
+      "automated fake news detection systems",
+      "data preparation systems",
+      "qa subtasks",
+      "induction of greedy controllers",
+      "vote prediction"
+    ],
+    "near_sim": 0.8627049922943115,
+    "mid_sim": 0.6901319622993469,
+    "far_sim": 0.6252158284187317,
+    "pool_size": 39905
+  },
+  {
+    "qid": 52,
+    "near": [
+      "machine translation ( mt ) quality",
+      "machine translation ( mt ) output quality",
+      "task - specific and machine translation quality metrics",
+      "machine translation quality estimation",
+      "translation quality estimation",
+      "fine - grained translation quality assessment approach"
+    ],
+    "mid": [
+      "story writing evaluations",
+      "crowd - sourced judgments",
+      "unsupervised tokenization",
+      "linguistic rule",
+      "crab reader",
+      "inference mechanism"
+    ],
+    "far": [
+      "ensembles of classifiers",
+      "mixture of empathetic listeners",
+      "racial and gender bias of word representations",
+      "convolutional architecture",
+      "mutual - engagement",
+      "american , british and australian dialects"
+    ],
+    "near_sim": 0.8594338297843933,
+    "mid_sim": 0.6265514492988586,
+    "far_sim": 0.5611347556114197,
+    "pool_size": 39997
+  },
+  {
+    "qid": 53,
+    "near": [
+      "low - resource natural language generation",
+      "post - modifier generation",
+      "data - to - text generation",
+      "concept - to - text generation",
+      "data - to - text generation task",
+      "follow - up question generation model"
+    ],
+    "mid": [
+      "slot - gated modeling",
+      "adel",
+      "tamil pos tagging",
+      "source - side phonetic confusion information",
+      "wsd method",
+      "cl - cng"
+    ],
+    "far": [
+      "autoregressive models",
+      "message length",
+      "alignment based technique",
+      "optimization of an mdl - inspired objective function",
+      "boosting algorithm",
+      "s2sa+c"
+    ],
+    "near_sim": 0.8210241794586182,
+    "mid_sim": 0.6756882667541504,
+    "far_sim": 0.6115751266479492,
+    "pool_size": 39999
+  },
+  {
+    "qid": 54,
+    "near": [
+      "knowledge - augmented language model",
+      "lkb platform ( linguistic knowledge building )",
+      "linguistic knowledge builder ( lkb ) system",
+      "contextualizing representation in non - factoid question answering",
+      "linguistic knowledge discovery assistants",
+      "under - resourced language lakota"
+    ],
+    "mid": [
+      "chinese languages",
+      "information retrieval applications",
+      "automated assessment of spontaneous speech",
+      "multimodal conversational system",
+      "collaborative online database",
+      "prediction of pronunciation variation"
+    ],
+    "far": [
+      "neural mt system",
+      "crystalfeel",
+      "embedding prediction framework",
+      "syntagnet",
+      "magnitude",
+      "mixed network model"
+    ],
+    "near_sim": 0.8328383564949036,
+    "mid_sim": 0.6853125095367432,
+    "far_sim": 0.6139304041862488,
+    "pool_size": 39898
+  },
+  {
+    "qid": 55,
+    "near": [
+      "open information extraction ( openie ) triples",
+      "open information extraction ( oie )",
+      "sparsity of openie extractions",
+      "ontology - based information extraction system",
+      "open - domain relation extraction",
+      "open information extraction"
+    ],
+    "mid": [
+      "computer assisted coding",
+      "peer review text",
+      "morphological framework",
+      "phrase - based model",
+      "segmentation boundaries of words",
+      "feature - combination phase"
+    ],
+    "far": [
+      "multitask neural model",
+      "personalized persuasive dialogue system",
+      "encoder decoder attention mechanism",
+      "analysis of emotions and interpersonal relationships",
+      "phonological assimilation",
+      "colloquial arabic dialects"
+    ],
+    "near_sim": 0.846625804901123,
+    "mid_sim": 0.6153143048286438,
+    "far_sim": 0.5355168581008911,
+    "pool_size": 39490
+  },
+  {
+    "qid": 56,
+    "near": [
+      "product question answering",
+      "context - aware question matching",
+      "web - scale language - independent cataloging",
+      "open - domain search queries",
+      "large - scale question pairs",
+      "cross - domain answer selection"
+    ],
+    "mid": [
+      "japanese text",
+      "two - class classifier",
+      "tri - mixture model",
+      "automatic transformations",
+      "lightweight approaches",
+      "three - pass decoding"
+    ],
+    "far": [
+      "cmm",
+      "negative samples",
+      "pluto : mt",
+      "automated analysis of bangla poetry",
+      "combined recognizers",
+      "statistical estimation and inference"
+    ],
+    "near_sim": 0.8092080950737,
+    "mid_sim": 0.6124852299690247,
+    "far_sim": 0.543094277381897,
+    "pool_size": 39989
+  },
+  {
+    "qid": 57,
+    "near": [
+      "semi - automatic fake news detection",
+      "fine - grained fake news detection",
+      "automated fake news detection",
+      "fake news detection",
+      "covid-19 fake news detection",
+      "automated fake news detection systems"
+    ],
+    "mid": [
+      "symbolic learner",
+      "pretrained generative models",
+      "cross - lingual model training",
+      "hnm based scheme",
+      "word vector",
+      "applicative generative grammar"
+    ],
+    "far": [
+      "african llacan keyboard",
+      "universal data translator / verifier",
+      "base learners",
+      "continuous triple representation",
+      "cross - lingual identification of ambiguous discourse connectives",
+      "rapid prototyping"
+    ],
+    "near_sim": 0.9007142186164856,
+    "mid_sim": 0.621378481388092,
+    "far_sim": 0.5669180750846863,
+    "pool_size": 39967
+  },
+  {
+    "qid": 58,
+    "near": [
+      "limited - domain speech translation systems",
+      "speech - to - speech translation systems",
+      "spoken language translation ( slt ) task",
+      "speech - to - translation alignment",
+      "end - to - end automatic speech translation",
+      "speech - to - speech machine translation system"
+    ],
+    "mid": [
+      "la method",
+      "dialogue control mechanism",
+      "wmt 2011",
+      "topic - based classes",
+      "rhetorical syntax - driven model",
+      "detection"
+    ],
+    "far": [
+      "keyword of interest",
+      "cognate detection",
+      "virtual therapist",
+      "generic paraphrase - based approach",
+      "academic writing assistance",
+      "ostia algorithm"
+    ],
+    "near_sim": 0.9383324980735779,
+    "mid_sim": 0.7486817240715027,
+    "far_sim": 0.6802341938018799,
+    "pool_size": 39747
+  },
+  {
+    "qid": 59,
+    "near": [
+      "online social media content",
+      "ideology- and personality - specific groups",
+      "online persuasion strategies",
+      "hate and counter speech",
+      "user online social media content",
+      "hate crime"
+    ],
+    "mid": [
+      "evaluating dialogues",
+      "concepts",
+      "latent states",
+      "joint entity set expansion",
+      "user assumptions",
+      "attention scheme"
+    ],
+    "far": [
+      "softmax layer",
+      "panimages",
+      "optimization model",
+      "neural network cross - modal mappings",
+      "web service based machine translation",
+      "confinement relations"
+    ],
+    "near_sim": 0.8227434158325195,
+    "mid_sim": 0.629919707775116,
+    "far_sim": 0.5706530213356018,
+    "pool_size": 39990
+  },
+  {
+    "qid": 60,
+    "near": [
+      "abusive language and hate speech detection",
+      "automatic hate - speech and offensive language detection",
+      "hate speech detection",
+      "classification of abusive short - texts",
+      "detecting hate speech",
+      "hate speech classification"
+    ],
+    "mid": [
+      "referring expressions",
+      "distantly supervised data",
+      "baseline rules",
+      "general patterns",
+      "video+language omni - representation pre - training",
+      "edit - based unsupervised summarization"
+    ],
+    "far": [
+      "resource relations",
+      "intractable parameter tuning",
+      "cognitive tasks",
+      "engine training",
+      "supervisory signals",
+      "stability"
+    ],
+    "near_sim": 0.8604137301445007,
+    "mid_sim": 0.6235751509666443,
+    "far_sim": 0.560563325881958,
+    "pool_size": 36485
+  },
+  {
+    "qid": 61,
+    "near": [
+      "zero - shot ood detection task",
+      "zero - shot translation",
+      "zero - shot relation classification",
+      "zero - shot setting",
+      "zero - shot recognition",
+      "zero - shot adaptation setups"
+    ],
+    "mid": [
+      "database and algorithms",
+      "vector models",
+      "linguistic means",
+      "syntactic and semantic information",
+      "compiled code",
+      "translation law"
+    ],
+    "far": [
+      "psycholinguistic prediction",
+      "stock prediction",
+      "pragmatic constraints",
+      "responsiveness",
+      "user preferences",
+      "industrial use"
+    ],
+    "near_sim": 0.845081627368927,
+    "mid_sim": 0.6722967028617859,
+    "far_sim": 0.6088722348213196,
+    "pool_size": 38465
+  },
+  {
+    "qid": 62,
+    "near": [
+      "st and automatic speech recognition ( asr )",
+      "automatic speech recognition ( asr )",
+      "end - to - end automatic speech translation",
+      "limited - domain speech translation systems",
+      "speech - to - speech translation systems",
+      "speech - to - speech translation system"
+    ],
+    "mid": [
+      "german word order",
+      "cross - document inference",
+      "syntactic hypotheses",
+      "initiative",
+      "stress assignment",
+      "frame embeddings"
+    ],
+    "far": [
+      "subordinate clauses",
+      "translation - based knowledge graph embedding",
+      "categorical metadata representation",
+      "srl - unlabeled instances",
+      "continuous improvement framework",
+      "local ner decisions"
+    ],
+    "near_sim": 0.9071171283721924,
+    "mid_sim": 0.7242931723594666,
+    "far_sim": 0.6542498469352722,
+    "pool_size": 39923
+  },
+  {
+    "qid": 63,
+    "near": [
+      "corpus of clinical notes",
+      "out - of - domain sentences",
+      "wordnet for medical events ( wme )",
+      "cross - sentence extraction",
+      "unstructured text data",
+      "clinical note sentence language generation"
+    ],
+    "mid": [
+      "nlp experiments",
+      "segmental neural net ' ( snn )",
+      "chinese abbreviation generation",
+      "modified dirichlet distribution ( mdir )",
+      "discourse understanding",
+      "semi - automatic multi - dimensional markup"
+    ],
+    "far": [
+      "vector differences",
+      "graph convolutions",
+      "four - participant group facilitation framework",
+      "predicting comparison relations",
+      "tunisian dialect lexicon",
+      "reflective responses"
+    ],
+    "near_sim": 0.8311949372291565,
+    "mid_sim": 0.6807273030281067,
+    "far_sim": 0.618411123752594,
+    "pool_size": 39729
+  },
+  {
+    "qid": 64,
+    "near": [
+      "word - level prediction",
+      "pre - trained language models",
+      "word - level model",
+      "large - scale pretrained language models",
+      "semi - supervised word alignment model",
+      "word and sentence - level predictions"
+    ],
+    "mid": [
+      "pnr2",
+      "graph convolutions",
+      "structured representations of questions ( frames )",
+      "bilingual sentence pairs",
+      "generation",
+      "keyword - based queries"
+    ],
+    "far": [
+      "discourse information change rules ( dicrs )",
+      "visualizing and editing annotations",
+      "question premises",
+      "multilingual subjectivity analysis tools",
+      "reasoning analysis",
+      "power relations"
+    ],
+    "near_sim": 0.9380199313163757,
+    "mid_sim": 0.7990571856498718,
+    "far_sim": 0.7318801283836365,
+    "pool_size": 39314
+  },
+  {
+    "qid": 65,
+    "near": [
+      "data imbalance problem",
+      "multi - instance multi - label learning networks",
+      "multi - instance multi - label learning",
+      "imbalanced data",
+      "large - scale multi - domain dataset",
+      "outof - domain sample data"
+    ],
+    "mid": [
+      "source - side phonetic confusion information",
+      "document exploration",
+      "unsupervised lexicon - based resolution of unknown words",
+      "graph - based model",
+      "coherence assumption",
+      "informationtheoretic clustering algorithms"
+    ],
+    "far": [
+      "reciprocals",
+      "tensors",
+      "aggregation network",
+      "attention shifting",
+      "tree analyses",
+      "pronoun resolution task"
+    ],
+    "near_sim": 0.8806984424591064,
+    "mid_sim": 0.6981379389762878,
+    "far_sim": 0.6284562349319458,
+    "pool_size": 39995
+  },
+  {
+    "qid": 66,
+    "near": [
+      "cross - lingual sentence similarity scores",
+      "in - domain bilingual corpus",
+      "bilingual lexicon extraction ( ble )",
+      "translation - based cross - lingual information retrieval",
+      "cross - lingual information retrieval ( clir )",
+      "cross - lingual information retrieval"
+    ],
+    "mid": [
+      "unlabeled dialog data",
+      "systematic methodology",
+      "lstm structure",
+      "mandarin training data",
+      "structure - based match",
+      "automatic speech recognition ( asr )"
+    ],
+    "far": [
+      "online persuasion strategies",
+      "relation - aware inception network",
+      "historical studies",
+      "fully quantized transformer",
+      "positive and impolite relationships",
+      "single source shortest path ( sssp ) algorithm"
+    ],
+    "near_sim": 0.8970859050750732,
+    "mid_sim": 0.7241415977478027,
+    "far_sim": 0.652298629283905,
+    "pool_size": 38621
+  },
+  {
+    "qid": 67,
+    "near": [
+      "text segmentation ( ts )",
+      "text segmentation task",
+      "crf - based chinese word segmentation",
+      "cross - domain chinese word segmentation",
+      "unsupervised text segmentation algorithm",
+      "svm - based chinese word segmentation"
+    ],
+    "mid": [
+      "wmt12 quality estimation shared task",
+      "subjectivity and sentiment analysis",
+      "term definitions",
+      "case frames of verbs",
+      "coreference resolvers",
+      "training , bootstrapping and testing process"
+    ],
+    "far": [
+      "multidimensional affect lexicon",
+      "ontological analysis of frames and frame relations",
+      "evaluation and visualization tool",
+      "solar",
+      "children 's oral reading",
+      "plan - based analysis"
+    ],
+    "near_sim": 0.8475362658500671,
+    "mid_sim": 0.6399478316307068,
+    "far_sim": 0.5611589550971985,
+    "pool_size": 39870
+  },
+  {
+    "qid": 68,
+    "near": [
+      "natural language inference ( nli )",
+      "natural language inference task ( nli )",
+      "natural language processing ( nlp ) methods",
+      "natural language processing ( nlp ) research",
+      "natural language processing ( nlp )",
+      "natural language processing ( nlp ) problems"
+    ],
+    "mid": [
+      "lambek grammars",
+      "supervised classification algorithms",
+      "high - resource data",
+      "expansion",
+      "opinion targets",
+      "characters"
+    ],
+    "far": [
+      "residue set",
+      "learning decision lists",
+      "intranet mt system",
+      "repositories",
+      "marker - based filtering",
+      "best - worst scaling"
+    ],
+    "near_sim": 0.9328514933586121,
+    "mid_sim": 0.7787482142448425,
+    "far_sim": 0.71037358045578,
+    "pool_size": 39924
+  },
+  {
+    "qid": 69,
+    "near": [
+      "common text analysis platform ( ctap )",
+      "free text and scientific text processing tasks",
+      "multi - level annotated corpus of scientific papers",
+      "sub - textual information",
+      "cross - text type setting",
+      "semi - automatic terminology extraction tool"
+    ],
+    "mid": [
+      "ica",
+      "sequence - to - sequence data augmentation",
+      "trainable sentence planning",
+      "kanji",
+      "categorization",
+      "sparse coding"
+    ],
+    "far": [
+      "rbmt system",
+      "fully quantized transformer",
+      "sign space tracking",
+      "tamil fsm",
+      "online training procedure",
+      "browsers"
+    ],
+    "near_sim": 0.8372495770454407,
+    "mid_sim": 0.6813511252403259,
+    "far_sim": 0.6090825200080872,
+    "pool_size": 39739
+  },
+  {
+    "qid": 70,
+    "near": [
+      "processing long , complex narratives",
+      "story comprehension model",
+      "story generation",
+      "story ending generation",
+      "story generation task",
+      "textual narration of events"
+    ],
+    "mid": [
+      "shared model",
+      "knowledge base question answering system",
+      "deep models",
+      "manually annotated data",
+      "collaborative problem solving",
+      "feature distillation"
+    ],
+    "far": [
+      "aggression detection",
+      "metric unit test analysis",
+      "deep learning approaches",
+      "translation selection of collocation",
+      "machine - learning approach",
+      "undersampling method"
+    ],
+    "near_sim": 0.8602555394172668,
+    "mid_sim": 0.6993705630302429,
+    "far_sim": 0.640968382358551,
+    "pool_size": 39976
+  },
+  {
+    "qid": 71,
+    "near": [
+      "machine translation ( mt ) output quality",
+      "short - text datasets",
+      "machine translation ( mt ) quality",
+      "readable text ( corpus )",
+      "data - to - text corpora",
+      "large - scale text collection"
+    ],
+    "mid": [
+      "ontotag ontologies",
+      "lrn",
+      "indonesian sentences",
+      "tuple clusters",
+      "speech",
+      "latin treebank"
+    ],
+    "far": [
+      "lolita system",
+      "multiword expression recognition",
+      "government media manipulation",
+      "positioning",
+      "motion segments",
+      "facilitation model"
+    ],
+    "near_sim": 0.8868278861045837,
+    "mid_sim": 0.7400338649749756,
+    "far_sim": 0.6748023629188538,
+    "pool_size": 39943
+  },
+  {
+    "qid": 72,
+    "near": [
+      "determination of federal disability benefits",
+      "legal - decision corpora",
+      "legislative drafts",
+      "anglo - american common law systems",
+      "legal production of spanish jurisdiction",
+      "legislative editing"
+    ],
+    "mid": [
+      "wordnet semantic meaning",
+      "single and multi document summarisation",
+      "language expansion",
+      "lexicon - grammar",
+      "gaussian mixture models",
+      "morphological generation"
+    ],
+    "far": [
+      "contrastive connectives",
+      "abdominal lymph node mentions",
+      "automatic classification of sarcasm",
+      "similarity calculation",
+      "automated dialogue system",
+      "online learning paradigm"
+    ],
+    "near_sim": 0.8228364586830139,
+    "mid_sim": 0.6108096241950989,
+    "far_sim": 0.5584908127784729,
+    "pool_size": 39897
+  },
+  {
+    "qid": 73,
+    "near": [
+      "named entity recognition ( ner ) dataset",
+      "cross - domain named entity recognition",
+      "named entity recognition ( ner ) system",
+      "named entity recognition ( ner ) systems",
+      "named - entity recognition ( ner ) tasks",
+      "named entity recognition ( ner )"
+    ],
+    "mid": [
+      "non - contextual fasttext representations",
+      "encoder",
+      "machine transliteration model",
+      "formal descriptions of discourse relations",
+      "density - based novelty detection algorithm",
+      "preprocessors"
+    ],
+    "far": [
+      "real - world military applications",
+      "lookup algorithms",
+      "readership - oriented technical writing",
+      "internet memes understanding",
+      "segmental duration",
+      "style analysis"
+    ],
+    "near_sim": 0.9037587642669678,
+    "mid_sim": 0.6883446574211121,
+    "far_sim": 0.6167042255401611,
+    "pool_size": 39967
+  },
+  {
+    "qid": 74,
+    "near": [
+      "pre - training language encoders",
+      "language model compression",
+      "language model pre - training",
+      "pre - training language models",
+      "language - independent encoder representations",
+      "n - gram back - off language models"
+    ],
+    "mid": [
+      "clinical and biomedical text mining systems",
+      "name variations",
+      "discourse planning",
+      "cxg",
+      "sentiment lexica",
+      "computational linguistics tasks"
+    ],
+    "far": [
+      "k2q",
+      "internal knowledge structures",
+      "author traits",
+      "pedagogical resources",
+      "voice repair",
+      "time - offset interactions"
+    ],
+    "near_sim": 0.8184478282928467,
+    "mid_sim": 0.6644273400306702,
+    "far_sim": 0.5908486247062683,
+    "pool_size": 38913
+  },
+  {
+    "qid": 75,
+    "near": [
+      "non - comment blocks",
+      "corpus of comments",
+      "community - based post - editing",
+      "post - editing tasks",
+      "post - editing task",
+      "post - edits"
+    ],
+    "mid": [
+      "google translate",
+      "natural language generator",
+      "ltig lexicalization procedure",
+      "expert consultant systems",
+      "expert recommendations",
+      "statisticalbased method"
+    ],
+    "far": [
+      "personality prediction",
+      "attention bottleneck",
+      "soft forced decoding algorithm",
+      "fuzzy time spans",
+      "gpt-2 based uniformed framework",
+      "hardware - software codesign method"
+    ],
+    "near_sim": 0.8188846707344055,
+    "mid_sim": 0.6473775506019592,
+    "far_sim": 0.5877984166145325,
+    "pool_size": 39994
+  },
+  {
+    "qid": 76,
+    "near": [
+      "phrase - based language model ( pblm )",
+      "context - aware discriminative phrase selection",
+      "log - linear hierarchical phrase - based model",
+      "phrase - to - phrase alignment model",
+      "phrase - based hidden semi - markov approach",
+      "phrase - based model"
+    ],
+    "mid": [
+      "speechdat databases",
+      "compilation",
+      "reviewer sentiment",
+      "linguistically sound segmentation",
+      "document readability",
+      "sememe - incorporated models"
+    ],
+    "far": [
+      "rigid coupling",
+      "apva - turbo approach",
+      "deep convolutional networks",
+      "dialogue management",
+      "personality identification",
+      "trainable correction box module"
+    ],
+    "near_sim": 0.8844954371452332,
+    "mid_sim": 0.7420647144317627,
+    "far_sim": 0.6700882315635681,
+    "pool_size": 39996
+  },
+  {
+    "qid": 77,
+    "near": [
+      "speech and natural language processing ( nlp )",
+      "part of speech ( pos )",
+      "speech transcripts",
+      "end - to - end automatic speech translation",
+      "speech - to - text transcription",
+      "speech corpus transcript"
+    ],
+    "mid": [
+      "compact grammars",
+      "cdc task",
+      "coreference structures",
+      "dirichlet process ( dp ) model",
+      "bottom - up meta - embedding representation",
+      "typed dependency relations"
+    ],
+    "far": [
+      "peer review data",
+      "detecting downward - entailing operators ( deos )",
+      "air travel information service",
+      "attribute assignments",
+      "generic knowledge",
+      "adversarial reward learning"
+    ],
+    "near_sim": 0.8726098537445068,
+    "mid_sim": 0.6999403834342957,
+    "far_sim": 0.634178638458252,
+    "pool_size": 39772
+  },
+  {
+    "qid": 78,
+    "near": [
+      "sub - word similarity based search",
+      "high - snr training data",
+      "dense - sparse phrase encoding",
+      "task - specific word representation learning",
+      "data sparseness problem",
+      "sparse multi - scale grammars"
+    ],
+    "mid": [
+      "sentence planner",
+      "numerals",
+      "annotation approach",
+      "automatically extracted transcripts",
+      "materials informatics",
+      "big multilingual mt system"
+    ],
+    "far": [
+      "suspicious news posts",
+      "clausal types",
+      "majority class ( non - propaganda )",
+      "user misconceptions",
+      "emotion - enriched representations",
+      "tts"
+    ],
+    "near_sim": 0.8133730292320251,
+    "mid_sim": 0.680148184299469,
+    "far_sim": 0.6092067956924438,
+    "pool_size": 39779
+  },
+  {
+    "qid": 79,
+    "near": [
+      "fine - to - coarse manifesto text analysis",
+      "wide - coverage text generation",
+      "self - explaining documents",
+      "non - literal text reuse transformation process",
+      "semi - structured knowledge extraction",
+      "knowledge distillation approaches"
+    ],
+    "mid": [
+      "nict-2 nmt system",
+      "word association norms",
+      "logical inferences",
+      "syntactic units",
+      "japanese speakers",
+      "urdu language processing"
+    ],
+    "far": [
+      "twitter messages",
+      "environment model",
+      "video and query interactions",
+      "mental health - aware twitter users",
+      "dense features",
+      "elevator domain"
+    ],
+    "near_sim": 0.8238640427589417,
+    "mid_sim": 0.6865975856781006,
+    "far_sim": 0.6198243498802185,
+    "pool_size": 39994
+  },
+  {
+    "qid": 80,
+    "near": [
+      "higher - level clinical nlp tasks",
+      "domain - specific nlp methods",
+      "cross - lingual nlp tasks",
+      "clinical nlp tasks",
+      "natural language processing ( nlp ) applications",
+      "cross - lingual nlp"
+    ],
+    "mid": [
+      "transcribing images of text",
+      "baseclef *",
+      "iptranslator",
+      "treebank grammars",
+      "unsupervised topic modeling based adaption method",
+      "lexical development"
+    ],
+    "far": [
+      "antidepressant drug nonadherence",
+      "deciphering unknown scripts",
+      "frame - level cross - modal interaction",
+      "morphological analyzers",
+      "aggressive content",
+      "supervised classification algorithms"
+    ],
+    "near_sim": 0.8542463779449463,
+    "mid_sim": 0.673708438873291,
+    "far_sim": 0.6065044403076172,
+    "pool_size": 39470
+  },
+  {
+    "qid": 81,
+    "near": [
+      "sight - impaired users",
+      "web - based human interpreters",
+      "crowd - sourced human judgments",
+      "ageing deaf signers",
+      "super - senses",
+      "visually - impaired players"
+    ],
+    "mid": [
+      "probing tasks",
+      "learning light inference patterns",
+      "sequence - to - set semantic tagging",
+      "compositional operations",
+      "corpus resources",
+      "learning automation rules"
+    ],
+    "far": [
+      "tunisian broadcast news",
+      "knowledge - driven response generation",
+      "graph partitioning algorithms",
+      "incipient speech activity prediction",
+      "corpus level topic information",
+      "multilingual sentiment analysis ( msa )"
+    ],
+    "near_sim": 0.8049566149711609,
+    "mid_sim": 0.6796857714653015,
+    "far_sim": 0.623839795589447,
+    "pool_size": 39997
+  },
+  {
+    "qid": 82,
+    "near": [
+      "cross - language sentiment classification ( clsc )",
+      "cross - lingual sentiment analysis settings",
+      "sentiment analysis of code - mixed data",
+      "cross lingual sentiment analysis ( clsa ) tool",
+      "multilingual sentiment analysis ( msa )",
+      "short - text sentiment analysis framework"
+    ],
+    "mid": [
+      "reproduction of syntagmatic human assocation norms",
+      "short social media posts",
+      "manual rules",
+      "domain independent generator",
+      "product matching problem",
+      "unsupervised model"
+    ],
+    "far": [
+      "planning modules",
+      "ulfs",
+      "reinforcement learner",
+      "diversifiable bootstrapping algorithm",
+      "problem localization strategies",
+      "real user behaviour"
+    ],
+    "near_sim": 0.8606168627738953,
+    "mid_sim": 0.6751036047935486,
+    "far_sim": 0.6020535230636597,
+    "pool_size": 39570
+  },
+  {
+    "qid": 83,
+    "near": [
+      "german!english spoken language translation ( slt ) track",
+      "german - to - english translation task",
+      "english - to - chinese translation",
+      "linguistic code - switching evaluation ( lince )",
+      "enhanced language representation model ( ernie )",
+      "multilingual code - switched speech"
+    ],
+    "mid": [
+      "relatedness scores",
+      "digital study of literary texts",
+      "transferred embeddings",
+      "compact fp - tree",
+      "modal verbs",
+      "label noise model"
+    ],
+    "far": [
+      "intermediate stage",
+      "prior and posterior distributions",
+      "inversion algorithm",
+      "modernization",
+      "empirical methods",
+      "pet"
+    ],
+    "near_sim": 0.786142885684967,
+    "mid_sim": 0.6180368065834045,
+    "far_sim": 0.5491356253623962,
+    "pool_size": 38661
+  },
+  {
+    "qid": 84,
+    "near": [
+      "knowledge graph ( kg )",
+      "knowledge graph ( kg ) completion",
+      "knowledge graph embedding",
+      "task - specific word representation learning",
+      "knowledge graph - to - text generation",
+      "large - scale knowledge graphs"
+    ],
+    "mid": [
+      "conditional interpretation",
+      "prediction of case",
+      "semantics of characters",
+      "detecting discourse segments",
+      "hierarchical relation patterns",
+      "quantifiers"
+    ],
+    "far": [
+      "albert - bilstm",
+      "automatic temporal expression normalization",
+      "signspeak",
+      "editing of diagrams",
+      "automatic essay scoring",
+      "de / het gender classification"
+    ],
+    "near_sim": 0.8261899352073669,
+    "mid_sim": 0.6648923754692078,
+    "far_sim": 0.5962410569190979,
+    "pool_size": 37895
+  },
+  {
+    "qid": 85,
+    "near": [
+      "adversarial semantic decoupling",
+      "language service provider ( lsp )",
+      "engine ( api )",
+      "pre - training language models",
+      "language model pre - training",
+      "adversarial domain adaptation ( ada )"
+    ],
+    "mid": [
+      "multilingual texts",
+      "unpacking and transforming feature functions",
+      "synonym - antonym classification",
+      "linguistic descriptors",
+      "real data",
+      "learning compressed sentence representations"
+    ],
+    "far": [
+      "nonlinear and complex features",
+      "verb choice",
+      "gain ratio",
+      "human judgements",
+      "sales ranking",
+      "continuous sign language"
+    ],
+    "near_sim": 0.7214116454124451,
+    "mid_sim": 0.5717299580574036,
+    "far_sim": 0.5071551203727722,
+    "pool_size": 39752
+  },
+  {
+    "qid": 86,
+    "near": [
+      "transformer based pre - trained models",
+      "pre - training language models",
+      "adversarial semantic decoupling",
+      "language model pre - training",
+      "pre - training language encoders",
+      "transformer language models"
+    ],
+    "mid": [
+      "interpretation of domainspecific nominal compounds",
+      "mt facilities",
+      "connective lexicon",
+      "automatic extraction of entries",
+      "command - line tools",
+      "large scale summaries"
+    ],
+    "far": [
+      "radiology reporting",
+      "morphological segmentation step",
+      "sequential span classification",
+      "supervised and semisupervised preprocessing schemes",
+      "sentiment analysis of social data",
+      "resolution"
+    ],
+    "near_sim": 0.7313210964202881,
+    "mid_sim": 0.5733980536460876,
+    "far_sim": 0.5069103837013245,
+    "pool_size": 39737
+  },
+  {
+    "qid": 87,
+    "near": [
+      "fame interlingual speech - to- speech translation system",
+      "end - to - end speech translation",
+      "end - to - end automatic speech translation",
+      "speech - to - speech translation services",
+      "thai speech - to - speech translation system",
+      "speech - to - speech translation system"
+    ],
+    "mid": [
+      "composition methods",
+      "regularization of distinct strategies",
+      "abstractive summarization",
+      "categorial unification grammar",
+      "clinical abbreviation expansion",
+      "gaussian processes"
+    ],
+    "far": [
+      "diagnostic metric",
+      "early exit decisions",
+      "feedback analysis",
+      "case analysis",
+      "dp based solutions",
+      "image processing"
+    ],
+    "near_sim": 0.9234771728515625,
+    "mid_sim": 0.699047863483429,
+    "far_sim": 0.6327093243598938,
+    "pool_size": 39998
+  },
+  {
+    "qid": 88,
+    "near": [
+      "multiply - annotated opinion corpus",
+      "fine - grained opinion extraction",
+      "single - document summarizer",
+      "fine - grained opinion analysis",
+      "sentence - level sentiment analysis",
+      "corpora of news articles"
+    ],
+    "mid": [
+      "syntactic criteria",
+      "event extraction tasks",
+      "pos induction",
+      "measure of surprisal",
+      "grammatical error correction",
+      "ensembling"
+    ],
+    "far": [
+      "gender attribution",
+      "pronunciation adaptation",
+      "analysis of clear productions",
+      "ambiguity in punctuation",
+      "intonation modeling approach",
+      "cnn and lstm layers"
+    ],
+    "near_sim": 0.9025034308433533,
+    "mid_sim": 0.7584947943687439,
+    "far_sim": 0.6966999173164368,
+    "pool_size": 39457
+  },
+  {
+    "qid": 89,
+    "near": [
+      "higher - order labeled dependency parsing",
+      "dependency - based large - scale treebank",
+      "dependency tree parsing ( dtp ) approach",
+      "low - resource universal dependency parsing",
+      "dependency tree - to - tree reordering",
+      "prague dependency treebank ( pdt )"
+    ],
+    "mid": [
+      "cwes",
+      "few - shot kg completion",
+      "wikipedia categories",
+      "ablation",
+      "coreference task",
+      "generation of german monologues"
+    ],
+    "far": [
+      "multimodal sentiment analysis",
+      "cognitively inspired model",
+      "live broadcasts",
+      "knowledge inquired questions",
+      "bidirectional recurrent neural network based approach",
+      "learningbased approach"
+    ],
+    "near_sim": 0.9292625784873962,
+    "mid_sim": 0.7731220126152039,
+    "far_sim": 0.7084347605705261,
+    "pool_size": 37760
+  },
+  {
+    "qid": 90,
+    "near": [
+      "automatic hate - speech and offensive language detection",
+      "abusive language and hate speech detection",
+      "offensive language identification ( oli )",
+      "zero - shot abusive language detection",
+      "hate speech detection",
+      "classification of abusive short - texts"
+    ],
+    "mid": [
+      "automatic scoring metrics",
+      "online collaborative language resource development",
+      "extraction of biomolecular events",
+      "lexicalized hmms",
+      "erroneous annotations",
+      "event embedding"
+    ],
+    "far": [
+      "orchid",
+      "stochastic constraint - based frameworks",
+      "constraint - based method",
+      "reconstruction training",
+      "confidence measures",
+      "pcfg - based model"
+    ],
+    "near_sim": 0.8807070851325989,
+    "mid_sim": 0.6381135582923889,
+    "far_sim": 0.5746914148330688,
+    "pool_size": 37631
+  },
+  {
+    "qid": 91,
+    "near": [
+      "text - to - sql parsing",
+      "query and sentence chunking",
+      "identifying well - formed natural language questions",
+      "well - formed natural language question",
+      "simplex noun phrases ( snps )",
+      "natural language processing ( nlp ) problem"
+    ],
+    "mid": [
+      "transliteration mining technique",
+      "simultaneous topic and opinion polarity analysis",
+      "sequences of language - based emotion",
+      "sentential semantics",
+      "weighted formalisms",
+      "domain - diverse corpus"
+    ],
+    "far": [
+      "incremental learning",
+      "iteration process",
+      "articulatory movement timeseries",
+      "author profiling",
+      "global optimum",
+      "proxy a - distance"
+    ],
+    "near_sim": 0.7858364582061768,
+    "mid_sim": 0.6323731541633606,
+    "far_sim": 0.5649359822273254,
+    "pool_size": 39005
+  },
+  {
+    "qid": 92,
+    "near": [
+      "cross - document coreference resolution",
+      "cross - document coreference system",
+      "cross - caption coreference resolution",
+      "coreference resolution ( cr )",
+      "domain - specific coreference resolution",
+      "web - based coreference annotation suite"
+    ],
+    "mid": [
+      "universal structural constraints",
+      "news system",
+      "cleaned dataset",
+      "sentence order",
+      "meaning instantiation",
+      "correction rules"
+    ],
+    "far": [
+      "entail reward",
+      "handwritten text recognition",
+      "classroom spoken data",
+      "human perceptions",
+      "modality information",
+      "variational autoencoders"
+    ],
+    "near_sim": 0.9063528180122375,
+    "mid_sim": 0.7076146602630615,
+    "far_sim": 0.6399067640304565,
+    "pool_size": 39896
+  },
+  {
+    "qid": 93,
+    "near": [
+      "commonsense transformers ( comet )",
+      "semi - structured commonsense inference rules",
+      "multi - domain semantic interpretation",
+      "general common - sense reasoning",
+      "common - sense queries",
+      "large - scale ontology"
+    ],
+    "mid": [
+      "abstracts",
+      "crowdsourcing sources",
+      "histogram equalization ( heq )",
+      "corpus of written artificial dialogs",
+      "seediq",
+      "medical information extraction pipelines"
+    ],
+    "far": [
+      "bilingual speech corpus",
+      "fig",
+      "empdg",
+      "mismatched noise distributions",
+      "morphologically based - method",
+      "attentive sequential context - response matching"
+    ],
+    "near_sim": 0.9000396132469177,
+    "mid_sim": 0.748268187046051,
+    "far_sim": 0.6828206181526184,
+    "pool_size": 39978
+  },
+  {
+    "qid": 94,
+    "near": [
+      "detecting the negation scope",
+      "( grounded ) language acquisition",
+      "grammatical framework ( gf )",
+      "cross - linguistic grammar resource",
+      "non - pronominal expressions",
+      "literal - first psycholinguistic hypothesis"
+    ],
+    "mid": [
+      "mid-3d",
+      "short chat messages",
+      "surface construction labeling ( scl )",
+      "rule - based graph rewriting operations",
+      "multilingual support",
+      "real - time wizard of oz dialogues"
+    ],
+    "far": [
+      "term recognition",
+      "distill responses",
+      "pairwise classifier",
+      "lattice - based framework",
+      "entrainments",
+      "noise - contrastive estimation"
+    ],
+    "near_sim": 0.83943110704422,
+    "mid_sim": 0.665421724319458,
+    "far_sim": 0.5960381627082825,
+    "pool_size": 39959
+  },
+  {
+    "qid": 95,
+    "near": [
+      "bpe ( subword units )",
+      "document - level neural machine translation",
+      "document - level neural machine translation models",
+      "character - level neural machine translation",
+      "neural machine translation ( bgan - nmt )",
+      "neural machine translation ( nmt )"
+    ],
+    "mid": [
+      "diminutive suffix",
+      "semisupervised method",
+      "smoothing",
+      "local rules",
+      "ranking of lexicon entries",
+      "two - stage logistic regression framework"
+    ],
+    "far": [
+      "relation scores",
+      "pragmatic approach",
+      "bridging anaphora resolution",
+      "module execution sequencing",
+      "appropriateness",
+      "human brain activation phenomena"
+    ],
+    "near_sim": 0.8840462565422058,
+    "mid_sim": 0.7096958160400391,
+    "far_sim": 0.6424552798271179,
+    "pool_size": 36556
+  },
+  {
+    "qid": 96,
+    "near": [
+      "cross - domain answer selection",
+      "text - based answer selection",
+      "candidate answer extraction",
+      "web - derived selectional preferences",
+      "english - language web search - engine queries",
+      "answer selection models"
+    ],
+    "mid": [
+      "latent states",
+      "hybrid feature selection method",
+      "machine - learning based model",
+      "context generalization",
+      "corpus of tutorial dialogs",
+      "diversified corpora"
+    ],
+    "far": [
+      "normalizing methods",
+      "relation - aware representation of nodes",
+      "japanese - english machine translation system",
+      "rational noisy - channel model",
+      "license handling",
+      "light verb constructions"
+    ],
+    "near_sim": 0.8596096038818359,
+    "mid_sim": 0.7081906199455261,
+    "far_sim": 0.6393156051635742,
+    "pool_size": 38804
+  },
+  {
+    "qid": 97,
+    "near": [
+      "question generation ( qg )",
+      "automatic follow - up question generation",
+      "follow - up question generation model",
+      "user - controlled natural language question generation",
+      "answer generation",
+      "cross - domain answer selection"
+    ],
+    "mid": [
+      "sprite - based model",
+      "multilingual model framework",
+      "hybrid concept representations",
+      "fluency features",
+      "wizard of oz ( woz ) system",
+      "bbn"
+    ],
+    "far": [
+      "lstm - networks",
+      "gender recognition scheme",
+      "phonetic alignment",
+      "tramooc",
+      "recurrent network",
+      "training datasets"
+    ],
+    "near_sim": 0.872157871723175,
+    "mid_sim": 0.66608065366745,
+    "far_sim": 0.5981904864311218,
+    "pool_size": 38804
+  },
+  {
+    "qid": 98,
+    "near": [
+      "sentiment analysis of code - mixed tweets",
+      "beep ! korean corpus of online news comments",
+      "open - domain targeted sentiment analysis",
+      "twitter sentiment analysis",
+      "sentiment analysis of social data",
+      "analysis of social media textual content"
+    ],
+    "mid": [
+      "detection of spatial relations",
+      "persona - based multi - turn dialogue model",
+      "multi - thread implementation",
+      "generating natural language adversarial examples",
+      "weakly supervised components",
+      "eye - tracking"
+    ],
+    "far": [
+      "noise - robustness techniques",
+      "real world application",
+      "synthetic data",
+      "medical dialogues",
+      "mp3 player",
+      "dag"
+    ],
+    "near_sim": 0.8362419009208679,
+    "mid_sim": 0.6321471333503723,
+    "far_sim": 0.5644557476043701,
+    "pool_size": 36315
+  },
+  {
+    "qid": 99,
+    "near": [
+      "named entity ( ne ) extraction systems",
+      "golden ( gold entity ) retriever",
+      "named entity recognition ( ner ) system",
+      "named entity ( ne ) information",
+      "named entity recognition ( ner ) systems",
+      "named entity recognition ner )"
+    ],
+    "mid": [
+      "structured parallel data",
+      "reduced pattern structure",
+      "valency lexicons",
+      "mso - sentences",
+      "analogical learner",
+      "transition - based dependency parsing language model"
+    ],
+    "far": [
+      "speaker models",
+      "monitoring of animal infectious diseases",
+      "subsystem",
+      "interactive - predictive computer - assisted translation",
+      "communicative commonalities",
+      "software localisation"
+    ],
+    "near_sim": 0.864056408405304,
+    "mid_sim": 0.615358829498291,
+    "far_sim": 0.5439565181732178,
+    "pool_size": 39676
+  },
+  {
+    "qid": 100,
+    "near": [
+      "online abuse detection",
+      "detection of abusive language",
+      "abuse detection",
+      "classification of abusive short - texts",
+      "online abuse",
+      "interpretable abusive content detection"
+    ],
+    "mid": [
+      "compositional queries",
+      "optimal clustering",
+      "generalized phrase structure grammar",
+      "edit - based unsupervised summarization",
+      "legal entity assignments",
+      "ritel interactive question answering system"
+    ],
+    "far": [
+      "modals",
+      "cosmos qa",
+      "location information",
+      "bayesian deep learning method",
+      "speechrecorder software",
+      "parameterized sentence planner"
+    ],
+    "near_sim": 0.8664316534996033,
+    "mid_sim": 0.6603538990020752,
+    "far_sim": 0.6073084473609924,
+    "pool_size": 39924
+  },
+  {
+    "qid": 101,
+    "near": [
+      "multi - domain text classification ( mdtc )",
+      "large - scale text classification task",
+      "multi - task text classification problems",
+      "large scale e - commerce text classification",
+      "cross - domain text classification",
+      "semi - supervised short text classification"
+    ],
+    "mid": [
+      "construction of the sequences",
+      "industrial nlp applications",
+      "np system",
+      "incremental bayesian model",
+      "discrete and continuous scales",
+      "smoothed inverse frequency ( sif )"
+    ],
+    "far": [
+      "mobile devices",
+      "dp generation",
+      "positional ngram model",
+      "probing methodology",
+      "diversified opinion interactivity",
+      "phonology - based changes"
+    ],
+    "near_sim": 0.9090685844421387,
+    "mid_sim": 0.7025609016418457,
+    "far_sim": 0.6337621212005615,
+    "pool_size": 39819
+  },
+  {
+    "qid": 102,
+    "near": [
+      "multi - domain text mining tasks",
+      "multi - domain text classification ( mdtc )",
+      "large scale e - commerce text classification",
+      "multi - task text classification problems",
+      "cross - domain text classification",
+      "bi - term topic model ( btm )"
+    ],
+    "mid": [
+      "metadata standards",
+      "theoretically - motivated reliability indicators",
+      "asr tuning procedures",
+      "arabert",
+      "lexical acquisition task",
+      "self - attention heads"
+    ],
+    "far": [
+      "closed test",
+      "variational bayesian algorithm",
+      "bert - based hierarchical aggregation model",
+      "embedkgqa",
+      "expected event frequencies",
+      "representation of original sense of chinese characters"
+    ],
+    "near_sim": 0.8795854449272156,
+    "mid_sim": 0.6935084462165833,
+    "far_sim": 0.6227909922599792,
+    "pool_size": 38772
+  },
+  {
+    "qid": 103,
+    "near": [
+      "post - editing machine translation ( pemt )",
+      "post - editing machine translation outputs",
+      "machine - translation post - editing task",
+      "automatic machine translation post - editing systems",
+      "post - editing machine translation",
+      "post - edited machine translation"
+    ],
+    "mid": [
+      "automated evaluation procedures",
+      "meta features",
+      "bridging phenomenon",
+      "long range reordering",
+      "mbr decoding",
+      "shake - and - bake like transfer approach"
+    ],
+    "far": [
+      "conditional random field ( crf ) layer",
+      "semitic language of amharic ( ethiopia )",
+      "event information",
+      "rasta processing",
+      "attribution relations corpus",
+      "learning strategies"
+    ],
+    "near_sim": 0.8366119861602783,
+    "mid_sim": 0.6190454363822937,
+    "far_sim": 0.553459882736206,
+    "pool_size": 39753
+  },
+  {
+    "qid": 104,
+    "near": [
+      "fine - grained entity typing",
+      "fine - grained semantic typing",
+      "fine - grained entity type constraints",
+      "automated entity type representation ( autoeter )",
+      "fine - grained entity type classification",
+      "fine - grained typing of geo - entities"
+    ],
+    "mid": [
+      "text characteristics",
+      "information access",
+      "translation decoding",
+      "probabilistic model - based methods",
+      "implementation framework",
+      "argument embeddings"
+    ],
+    "far": [
+      "syllable - based models",
+      "authorship analysis",
+      "predicting emotions",
+      "language - adversarial training",
+      "ranking documents",
+      "transductive transfer learning"
+    ],
+    "near_sim": 0.9041056632995605,
+    "mid_sim": 0.7006680369377136,
+    "far_sim": 0.6334485411643982,
+    "pool_size": 39823
+  },
+  {
+    "qid": 105,
+    "near": [
+      "semantic textual similarity ( sts ) task",
+      "text matching network ( tmn )",
+      "sub - word similarity based search",
+      "english - language web search - engine queries",
+      "aggregated semantic matching ( asm )",
+      "text - to - sql"
+    ],
+    "mid": [
+      "unification of sorted feature structures",
+      "modelling of word associations",
+      "hypernym detection",
+      "functional programming language",
+      "dictionary of hedging cues",
+      "sign"
+    ],
+    "far": [
+      "evita",
+      "dutch dysarthric speech database",
+      "s^2agentt",
+      "semiparametric regression modeling",
+      "dynamic parameters",
+      "rational relations"
+    ],
+    "near_sim": 0.8768706321716309,
+    "mid_sim": 0.6924734711647034,
+    "far_sim": 0.6260108947753906,
+    "pool_size": 39842
+  },
+  {
+    "qid": 106,
+    "near": [
+      "domain - independent data augmentation technique",
+      "large - scale noisy training data",
+      "semi - supervised training approach",
+      "jointly labeled large - scale dataset",
+      "unsupervised pre - training method",
+      "multi - label learning"
+    ],
+    "mid": [
+      "sub - instructions",
+      "discussions",
+      "attention framework",
+      "classification of individual phonemes",
+      "translation ambiguity",
+      "stylometric features"
+    ],
+    "far": [
+      "functors",
+      "static and dynamic social networks of characters",
+      "segmentation of japanese katakana words",
+      "latent word - word influencer relationships",
+      "bert 's contextualized embeddings",
+      "word - pronunciation pairs"
+    ],
+    "near_sim": 0.9323078989982605,
+    "mid_sim": 0.758905827999115,
+    "far_sim": 0.6904537081718445,
+    "pool_size": 39998
+  },
+  {
+    "qid": 107,
+    "near": [
+      "single document speech - to - text summarization",
+      "zero - shot cross - lingual summarization",
+      "text summarization task",
+      "multi - document news and abstract alignments",
+      "generative short - text conversation",
+      "extractive spoken document summarization"
+    ],
+    "mid": [
+      "relatedness of words",
+      "representation of documents",
+      "structural divergences",
+      "inflectional properties",
+      "lattice bleu oracle scores",
+      "referent prediction"
+    ],
+    "far": [
+      "runyankore",
+      "joint deep learning model",
+      "sds",
+      "eckert iv projection",
+      "pointer - generator transformers",
+      "set partitioning"
+    ],
+    "near_sim": 0.8796617984771729,
+    "mid_sim": 0.7136289477348328,
+    "far_sim": 0.6438339352607727,
+    "pool_size": 38964
+  },
+  {
+    "qid": 108,
+    "near": [
+      "neural machine translation ( nmt ) model",
+      "neural machine translation ( bgan - nmt )",
+      "neural machine translation ( nmt ) systems",
+      "transformer neural machine translation ( nmt ) architecture",
+      "multilingual neural machine translation ( nmt )",
+      "neural machine translation ( nmt )"
+    ],
+    "mid": [
+      "japanese el",
+      "perplexity - based method",
+      "fine - grained context - response relevance difference",
+      "lexical data sparseness",
+      "optimization problem",
+      "feature distillation"
+    ],
+    "far": [
+      "clustering of text documents",
+      "collaborative problem solving",
+      "fl'amework",
+      "iac 2.0 schema",
+      "satm",
+      "data - driven , transition - based approach"
+    ],
+    "near_sim": 0.9411280155181885,
+    "mid_sim": 0.7287303805351257,
+    "far_sim": 0.6538744568824768,
+    "pool_size": 39994
+  },
+  {
+    "qid": 109,
+    "near": [
+      "domain - specific query translation",
+      "text - to - sql parsing",
+      "text - to - sql technique",
+      "english - language web search - engine queries",
+      "reverse - engineer text categorization",
+      "text - to - sql"
+    ],
+    "mid": [
+      "parallel treebanks",
+      "computer operations",
+      "transliterating urdu",
+      "author differentiation",
+      "pipeline model",
+      "clir"
+    ],
+    "far": [
+      "financial domain",
+      "video game skyrim",
+      "resolution of pronominal anaphora",
+      "distance modeling",
+      "spider task",
+      "joint information model"
+    ],
+    "near_sim": 0.84303879737854,
+    "mid_sim": 0.6853232383728027,
+    "far_sim": 0.6194422245025635,
+    "pool_size": 39800
+  },
+  {
+    "qid": 110,
+    "near": [
+      "cross - lingual augmentation approach",
+      "cross - lingual nlp tasks",
+      "reversal - based textual data augmentation",
+      "cross - lingual transfer learning nlu tasks",
+      "textual data augmentation",
+      "monolingual data augmentation"
+    ],
+    "mid": [
+      "xml models",
+      "psycholinguistic models of sentence processing",
+      "semi - crf",
+      "medical , scientific , domain",
+      "r - nes",
+      "holistic score"
+    ],
+    "far": [
+      "n - v pairs",
+      "mt paradigms",
+      "variety adaptation",
+      "law",
+      "bioelmo architecture",
+      "distance measures"
+    ],
+    "near_sim": 0.8177976608276367,
+    "mid_sim": 0.6151130199432373,
+    "far_sim": 0.5393836498260498,
+    "pool_size": 39752
+  },
+  {
+    "qid": 111,
+    "near": [
+      "multi - instance multi - label learning networks",
+      "multi - label transfer learning approach",
+      "multi - instance multi - label learning",
+      "jointly labeled large - scale dataset",
+      "weakly - supervised concept - based adversarial learning",
+      "large - scale human - labeled dataset"
+    ],
+    "mid": [
+      "linguistically inspired features",
+      "explicit alignment model",
+      "finite - state parser",
+      "reintel shared task",
+      "simplified language",
+      "real summarization data"
+    ],
+    "far": [
+      "cognition scheme",
+      "hedge detection",
+      "tsp model",
+      "nmf ensembles",
+      "teacher - student training",
+      "conservative dollo phylogeny"
+    ],
+    "near_sim": 0.8353657722473145,
+    "mid_sim": 0.670292854309082,
+    "far_sim": 0.6023104786872864,
+    "pool_size": 39909
+  },
+  {
+    "qid": 112,
+    "near": [
+      "general - purpose sentence embeddings",
+      "syntax - ignorant n - gram embeddings",
+      "non - contextual neural embeddings",
+      "unsupervised cross - lingual word embeddings",
+      "bottom - up sentence embeddings",
+      "unsupervised cross - lingual mappings of word embeddings"
+    ],
+    "mid": [
+      "cnn classifier",
+      "factor graph",
+      "dynamic information extending",
+      "topic assistant",
+      "dialogue tasks",
+      "dialog act classification"
+    ],
+    "far": [
+      "prototype - driven learning",
+      "acceptance scores",
+      "audio database",
+      "modelling uncertainty",
+      "a * stack decoder algorithm",
+      "scientific research"
+    ],
+    "near_sim": 0.8919299244880676,
+    "mid_sim": 0.6865825653076172,
+    "far_sim": 0.6146327257156372,
+    "pool_size": 39926
+  },
+  {
+    "qid": 113,
+    "near": [
+      "named entity recognition ( ner ) dataset",
+      "named - entity recognition ( ner ) tasks",
+      "named entity recognition ( ner )",
+      "named entity recognition ( ner ) systems",
+      "cross - domain named entity recognition",
+      "named entity normalization ( nen )"
+    ],
+    "mid": [
+      "constructing japanese word vectors",
+      "query processing",
+      "mining parallel data",
+      "hierarchical models",
+      "annotation context",
+      "adt theory"
+    ],
+    "far": [
+      "morphological , phonological or graphemic variation",
+      "contradiction pairs",
+      "babelnet",
+      "prediction of prepositions",
+      "pooling layer",
+      "automatic ie pattern acquisition"
+    ],
+    "near_sim": 0.8800997138023376,
+    "mid_sim": 0.7008657455444336,
+    "far_sim": 0.6353526711463928,
+    "pool_size": 39997
+  },
+  {
+    "qid": 114,
+    "near": [
+      "multilingual neural machine translation ( nmt )",
+      "multiple language pairs ( multilingual transliteration )",
+      "multi - source neural machine translation",
+      "sequence - to - sequence neural multilingual translation",
+      "multi - domain neural machine translation",
+      "pre - trained multilingual language models"
+    ],
+    "mid": [
+      "recognition and classification of expressions of commonsense psychology",
+      "arabic auto - generated texts",
+      "webaffix",
+      "manually created gold standard",
+      "noisy heterogeneous web data",
+      "relationship argument combinations"
+    ],
+    "far": [
+      "cross - market model adaptation",
+      "semti - kamols grammar model",
+      "bot detection",
+      "early exit probability",
+      "children 's writing",
+      "storyline generation"
+    ],
+    "near_sim": 0.9141621589660645,
+    "mid_sim": 0.7357365489006042,
+    "far_sim": 0.6631858348846436,
+    "pool_size": 39997
+  },
+  {
+    "qid": 115,
+    "near": [
+      "domain of independent news",
+      "multi - document news and abstract alignments",
+      "source - language paraphrase information",
+      "sentence - level edits",
+      "post - modifier text",
+      "domain and the news domain"
+    ],
+    "mid": [
+      "contextual measures",
+      "quality evaluation materials",
+      "unsupervised settings",
+      "selectional patterns",
+      "sumerian logograms",
+      "querying very large treebanks"
+    ],
+    "far": [
+      "region detection",
+      "gesture - speech alignment",
+      "incremental learning framework",
+      "eye - tracking approaches",
+      "representation learning",
+      "radiology reporting"
+    ],
+    "near_sim": 0.7960901260375977,
+    "mid_sim": 0.6611571311950684,
+    "far_sim": 0.5943239331245422,
+    "pool_size": 39953
+  },
+  {
+    "qid": 116,
+    "near": [
+      "end - to - end dialog systems",
+      "automatic dialog evaluation",
+      "non - dialog data",
+      "dialog - based systems",
+      "dialog system domain",
+      "dialog system applications"
+    ],
+    "mid": [
+      "html files",
+      "text segments",
+      "grammar and style checking",
+      "lexicalized rules",
+      "similarity scoring",
+      "formal semantic theories"
+    ],
+    "far": [
+      "chinese characters coding scheme",
+      "spatial referring expressions",
+      "mandarin syllables",
+      "sequential problems",
+      "type - based vsm",
+      "coarse - grained typing of scientific biological documents"
+    ],
+    "near_sim": 0.8817068934440613,
+    "mid_sim": 0.6467587351799011,
+    "far_sim": 0.5894951224327087,
+    "pool_size": 39689
+  },
+  {
+    "qid": 117,
+    "near": [
+      "pre - trained contextualized embeddings",
+      "multilingual word embeddings ( mwes )",
+      "cross - lingual contextualized word embeddings",
+      "cross - language aligned word embeddings",
+      "pre - trained contextualized character embeddings",
+      "non - contextual neural embeddings"
+    ],
+    "mid": [
+      "semantic extensions of po",
+      "head - filler schema",
+      "redundant document pairs of interest",
+      "paraphrase pairs",
+      "mental models ( mm ) hypothesis",
+      "generalized data augmentation"
+    ],
+    "far": [
+      "multi - hop inference",
+      "heuristic - based technique",
+      "axcell",
+      "mandarin chinense",
+      "learning with unlabeled data",
+      "spatial instruction - giving systems"
+    ],
+    "near_sim": 0.9304249286651611,
+    "mid_sim": 0.7082834243774414,
+    "far_sim": 0.6350671648979187,
+    "pool_size": 39956
+  },
+  {
+    "qid": 118,
+    "near": [
+      "recipe text generation",
+      "machine - translating e - commerce product listings",
+      "real - time generation of more readable captions",
+      "e - commerce product search",
+      "image caption generation",
+      "cold - start aware user and product attention"
+    ],
+    "mid": [
+      "diathesis alternation patterns",
+      "pattern matching and clustering algorithms",
+      "language analyzer",
+      "neural machine translation domain adaptation",
+      "multi - agent explanation strategies",
+      "annotation guideline"
+    ],
+    "far": [
+      "minimum risk annealing",
+      "ontology - based medication conversational agent",
+      "external knowledge",
+      "control strategies",
+      "prior and posterior distributions",
+      "syntactic dependency structures"
+    ],
+    "near_sim": 0.7723069787025452,
+    "mid_sim": 0.5991148352622986,
+    "far_sim": 0.5414769649505615,
+    "pool_size": 39992
+  },
+  {
+    "qid": 119,
+    "near": [
+      "image caption generation",
+      "real - time generation of more readable captions",
+      "recipe text generation",
+      "image paragraph captioning ( imap )",
+      "machine - translating e - commerce product listings",
+      "discriminative post - editing"
+    ],
+    "mid": [
+      "local distributional similarity scores",
+      "reuse of structured and unstructured resources",
+      "knowledge - grounded dialogue generation",
+      "boundary - aware neural model",
+      "structural and semantic information",
+      "mined dataset"
+    ],
+    "far": [
+      "merging algorithms",
+      "articulation disorders",
+      "definition qa systems",
+      "pp attachment decisions",
+      "decoder integration",
+      "syntactic ' coupling ' features"
+    ],
+    "near_sim": 0.7844285368919373,
+    "mid_sim": 0.6181579232215881,
+    "far_sim": 0.5567919611930847,
+    "pool_size": 37934
+  },
+  {
+    "qid": 120,
+    "near": [
+      "visually - aware language representations",
+      "textual instructions",
+      "sentence - level adaptation",
+      "natural - language interface",
+      "intelligent language tutoring systems ( ilts )",
+      "high - level instructions"
+    ],
+    "mid": [
+      "corpus - based learning technique",
+      "automated dialogue system",
+      "articulatory features",
+      "rule induction approach",
+      "tsp model",
+      "persian preprocessing toolkits"
+    ],
+    "far": [
+      "scalable and distributed content processing methods",
+      "swedish scientific medical corpus",
+      "automatic plagiarism detection systems",
+      "closure state",
+      "hybridqa",
+      "ensemble knowledge transfer"
+    ],
+    "near_sim": 0.8454145789146423,
+    "mid_sim": 0.7165908217430115,
+    "far_sim": 0.6539896130561829,
+    "pool_size": 39943
+  },
+  {
+    "qid": 121,
+    "near": [
+      "delexicalized cross - lingual parsing",
+      "multi - domain text mining tasks",
+      "cross - domain text classification",
+      "cross - domain parsing",
+      "cross - lingual parser selection",
+      "direct cross - lingual parsing"
+    ],
+    "mid": [
+      "summary content quality",
+      "pronouns",
+      "multimodal asr systems",
+      "proper name identification",
+      "pronoun resolution",
+      "multichannel discourse"
+    ],
+    "far": [
+      "relaxation",
+      "hardware",
+      "approximate inference procedures",
+      "rating task presentation",
+      "predicting adverse drug events",
+      "pop - constructed spaces"
+    ],
+    "near_sim": 0.8537824749946594,
+    "mid_sim": 0.6994521021842957,
+    "far_sim": 0.6190239787101746,
+    "pool_size": 39842
+  },
+  {
+    "qid": 122,
+    "near": [
+      "question generation ( qg )",
+      "automatic follow - up question generation",
+      "follow - up question generation model",
+      "generation of fluent , natural sounding queries",
+      "data - to - text generation task",
+      "data - to - text generation tasks"
+    ],
+    "mid": [
+      "user - friendly graphic interface",
+      "language groups",
+      "negated events",
+      "gpsg",
+      "spatial question answering",
+      "alternate classification tasks"
+    ],
+    "far": [
+      "temporal interpretation",
+      "word embeddings of aspect phrases",
+      "visual recognition tasks",
+      "acoustic - prosodic cues",
+      "bootstrapping procedure",
+      "feature - based representation"
+    ],
+    "near_sim": 0.8741984963417053,
+    "mid_sim": 0.6773445010185242,
+    "far_sim": 0.61326664686203,
+    "pool_size": 39422
+  },
+  {
+    "qid": 123,
+    "near": [
+      "domain - specific subcorpus",
+      "domain - independent subcorpus",
+      "large - scale semantic structure",
+      "automatic fine - grained semantic classification",
+      "semi - supervised semantic parsing",
+      "domain - specific largest connected components"
+    ],
+    "mid": [
+      "objective measure",
+      "query tool",
+      "grounded verb semantics",
+      "parallel fragments",
+      "voice search",
+      "user specific topic distribution"
+    ],
+    "far": [
+      "arabic - english statistical and neural machine translation",
+      "brazilian portuguese sentences",
+      "deep adversarial learning",
+      "dialogue data",
+      "japanese - english patent translation",
+      "online slur usage"
+    ],
+    "near_sim": 0.882973849773407,
+    "mid_sim": 0.7555198073387146,
+    "far_sim": 0.6843884587287903,
+    "pool_size": 39678
+  },
+  {
+    "qid": 124,
+    "near": [
+      "nlp classification tasks",
+      "nlp - tasks",
+      "posterior regularization ( pr )",
+      "pre - trained lms",
+      "classifier chains ( cc )",
+      "multi - label classification measures"
+    ],
+    "mid": [
+      "extraction of attachment candidates",
+      "rare events",
+      "common association basis",
+      "questionnaire survey",
+      "contextually related terms",
+      "conceptual norms"
+    ],
+    "far": [
+      "propaganda labels",
+      "scattertext",
+      "span representations",
+      "single source shortest path algorithm",
+      "dot1",
+      "email speech acts"
+    ],
+    "near_sim": 0.8876515030860901,
+    "mid_sim": 0.7639170289039612,
+    "far_sim": 0.6948506236076355,
+    "pool_size": 39890
+  },
+  {
+    "qid": 125,
+    "near": [
+      "medical image report labeling",
+      "medical images",
+      "multi - modal text+image models",
+      "bi - text correspondences",
+      "full - text document retrieval",
+      "fine - grained interest matching"
+    ],
+    "mid": [
+      "mt evaluations",
+      "blazing fast system",
+      "unsupervised features",
+      "a * algorithm",
+      "decision tree induction",
+      "paraphrase knowledge"
+    ],
+    "far": [
+      "java",
+      "risk preferences",
+      "extraction of word subsequences",
+      "syllable - word segmentation",
+      "information gain expectation",
+      "gaze data"
+    ],
+    "near_sim": 0.7964692115783691,
+    "mid_sim": 0.63542640209198,
+    "far_sim": 0.5726880431175232,
+    "pool_size": 39991
+  },
+  {
+    "qid": 126,
+    "near": [
+      "multi - modal text+image models",
+      "medical image report labeling",
+      "bi - text correspondences",
+      "medical images",
+      "image - to - latex translation task",
+      "gnn - based cross - domain transfer framework"
+    ],
+    "mid": [
+      "text - to - speech synthesis",
+      "unified syntactic model",
+      "coreference patterns",
+      "noun ambiguity",
+      "twitter named entity recognition",
+      "lexical parallelism"
+    ],
+    "far": [
+      "segment choice models",
+      "distributed stochastic learning processes",
+      "functional subscores",
+      "multi - type multi - span network",
+      "corpus - based discourse understanding",
+      "automatic monitoring and training of cognitive functions"
+    ],
+    "near_sim": 0.7834522128105164,
+    "mid_sim": 0.6264224052429199,
+    "far_sim": 0.5623260140419006,
+    "pool_size": 39975
+  },
+  {
+    "qid": 127,
+    "near": [
+      "fixed - length representation of the text",
+      "text representation techniques",
+      "data - to - text techniques",
+      "summary - level text similarity metrics",
+      "common text analysis platform ( ctap )",
+      "text pre - processing"
+    ],
+    "mid": [
+      "candidate page pairs",
+      "pre - processor",
+      "verbal features",
+      "time - series data mining techniques",
+      "coarse - grained emotion groups",
+      "attentional spaces"
+    ],
+    "far": [
+      "summary of lecture utterances",
+      "embodied conversational agents",
+      "self - disclosure behavior",
+      "multimodal learning",
+      "knowledge transfer",
+      "babelnet"
+    ],
+    "near_sim": 0.8605780601501465,
+    "mid_sim": 0.7109419703483582,
+    "far_sim": 0.6386194825172424,
+    "pool_size": 39666
+  },
+  {
+    "qid": 128,
+    "near": [
+      "biomedical events extraction",
+      "bio - event extraction",
+      "biomedical event extraction",
+      "biomedical event extraction system",
+      "extraction of complex event types",
+      "automatic extraction of domain terms"
+    ],
+    "mid": [
+      "posterior regularization ( pr )",
+      "encoded speech feature",
+      "dialogue state tracking ( dst )",
+      "multilingual systems",
+      "grammatical gender",
+      "interlingua"
+    ],
+    "far": [
+      "tactical component",
+      "multi - robot dialogue",
+      "online active learning",
+      "dominance",
+      "transfer learning ( tl )",
+      "intermediate stage"
+    ],
+    "near_sim": 0.8935324549674988,
+    "mid_sim": 0.7282202243804932,
+    "far_sim": 0.6562303900718689,
+    "pool_size": 37495
+  },
+  {
+    "qid": 129,
+    "near": [
+      "general - purpose sentence embeddings",
+      "domain - specific word embeddings",
+      "large - scale word embeddings",
+      "bottom - up sentence embeddings",
+      "skip - gram word embeddings",
+      "generaldomain and domain - specific word embedding models"
+    ],
+    "mid": [
+      "apriori algorithm",
+      "nar sequence generation tasks",
+      "mesh terms",
+      "principle components",
+      "transliteration problem",
+      "affective lexicon"
+    ],
+    "far": [
+      "lrs production",
+      "louds",
+      "junction tree algorithm",
+      "cist system",
+      "clinical decision support systems",
+      "language learner test"
+    ],
+    "near_sim": 0.8977845311164856,
+    "mid_sim": 0.7286284565925598,
+    "far_sim": 0.6613304615020752,
+    "pool_size": 37027
+  },
+  {
+    "qid": 130,
+    "near": [
+      "digital archive of french research articles",
+      "cross - lingual nlp",
+      "corpus of german tweets",
+      "open - source nlp toolkit",
+      "large - scale nlp applications",
+      "domain - specific nlp methods"
+    ],
+    "mid": [
+      "state transitions",
+      "business taxonomies",
+      "sarcasm target identification",
+      "case label systems",
+      "discontinuous structures",
+      "pos features"
+    ],
+    "far": [
+      "modality annotations",
+      "perceptual classification",
+      "hidden backoff models",
+      "language - code mappings",
+      "enterprise legal litigation",
+      "pitch curves"
+    ],
+    "near_sim": 0.8571858406066895,
+    "mid_sim": 0.7091405987739563,
+    "far_sim": 0.6479930281639099,
+    "pool_size": 39947
+  },
+  {
+    "qid": 131,
+    "near": [
+      "computational linguistics ( cl )",
+      "extra - linguistic information",
+      "linguistic and non - linguistic features",
+      "linguistic data consortium ( ldc)s model",
+      "extra - linguistic facts",
+      "cross - linguistic resources"
+    ],
+    "mid": [
+      "semiautomatic and automatic annotation checking",
+      "private text data",
+      "identification of similar text",
+      "knowledge - based question answering",
+      "novice domains",
+      "evaluation template"
+    ],
+    "far": [
+      "interactive capability",
+      "second life",
+      "frustration prediction",
+      "classification of filipino speech rhythm",
+      "extraction of handwritten text images",
+      "re - implemented hpb system"
+    ],
+    "near_sim": 0.9343583583831787,
+    "mid_sim": 0.766182005405426,
+    "far_sim": 0.6889901757240295,
+    "pool_size": 36926
+  },
+  {
+    "qid": 132,
+    "near": [
+      "named entity ( ne ) information",
+      "named entity ( ne ) tagging",
+      "named entity ( ne ) extraction systems",
+      "named - entity recognition ( ner ) tasks",
+      "zero - shot abusive language detection",
+      "named entity ( ne ) annotation"
+    ],
+    "mid": [
+      "phone substitution",
+      "mixed representation",
+      "opin - ion summaries of online reviews",
+      "lmf - xml bilingual dictionaries",
+      "information collection and integration",
+      "punctuation insertion"
+    ],
+    "far": [
+      "multimodal automatic and human evaluation schema",
+      "neural style component",
+      "lfg",
+      "transformation criteria",
+      "system features",
+      "computer programming"
+    ],
+    "near_sim": 0.7947261929512024,
+    "mid_sim": 0.60052090883255,
+    "far_sim": 0.5394251942634583,
+    "pool_size": 39067
+  },
+  {
+    "qid": 133,
+    "near": [
+      "real task - oriented dialogue datasets",
+      "task - oriented interlingua - based spoken dialogues",
+      "multi - domain multi - modal dialogue system",
+      "transferable dialogue state generator ( trade )",
+      "dialogue act recognition ( dar )",
+      "multi - party dialogue dataset"
+    ],
+    "mid": [
+      "acoustic model compensation methods",
+      "time - constrained descriptions",
+      "bespoke columnar corpus database ( lexidb )",
+      "integrated sequence labeling model",
+      "suicidal - oriented word embeddings",
+      "large - scale data set"
+    ],
+    "far": [
+      "suspicious and trusted news posts",
+      "automation rules",
+      "co - curricular learning ' method",
+      "elevator domain",
+      "nict-2 nmt system",
+      "user 's view"
+    ],
+    "near_sim": 0.8239114284515381,
+    "mid_sim": 0.5980259776115417,
+    "far_sim": 0.521770179271698,
+    "pool_size": 39718
+  },
+  {
+    "qid": 134,
+    "near": [
+      "real task - oriented dialogue datasets",
+      "multi - domain task - oriented dialogues",
+      "task - oriented dialogue datasets",
+      "sequential dialogue encoder network",
+      "task - oriented interlingua - based spoken dialogues",
+      "multi - domain dialogue system"
+    ],
+    "mid": [
+      "dbn framework",
+      "text complexity",
+      "induced grammars",
+      "arabic text genres",
+      "statistical and relational learning",
+      "cloze - style reading comprehension"
+    ],
+    "far": [
+      "dl - based approach",
+      "subsequential transducers",
+      "bayesian reader identification",
+      "data organization",
+      "scispacy",
+      "identification of the critical posts"
+    ],
+    "near_sim": 0.8664653301239014,
+    "mid_sim": 0.6138107180595398,
+    "far_sim": 0.5408895611763,
+    "pool_size": 38254
+  },
+  {
+    "qid": 135,
+    "near": [
+      "pre - trained models",
+      "mixture - of - experts formulation",
+      "multi - representation ensembles",
+      "pre - trained model",
+      "out - of - sample representation learning",
+      "well - trained model"
+    ],
+    "mid": [
+      "information extraction techniques",
+      "syntax - based mt system",
+      "query - directed sparse attention",
+      "selectional preference induction",
+      "similar language translation shared task",
+      "verifying factual consistency"
+    ],
+    "far": [
+      "text ellipsis resolution",
+      "contextualised word embeddings",
+      "automatic sentiment analysis",
+      "diachronic dictionary",
+      "referential expressions",
+      "scottish gaelic"
+    ],
+    "near_sim": 0.8619930148124695,
+    "mid_sim": 0.7055873274803162,
+    "far_sim": 0.6280471086502075,
+    "pool_size": 39748
+  },
+  {
+    "qid": 136,
+    "near": [
+      "context - sensitive generation of conversational responses",
+      "conversational response generation",
+      "open - domain dialogue response generation",
+      "generative short - text conversation",
+      "multi - turn dialogue response generation",
+      "generating conversational responses"
+    ],
+    "mid": [
+      "shallow parsing",
+      "neural semantic role labeling model",
+      "first story detection",
+      "arabic twitter data",
+      "nlp services",
+      "character - level neural network"
+    ],
+    "far": [
+      "documents with metadata",
+      "learning systems",
+      "mapped embedding",
+      "uncertainty - aware label refinement",
+      "confidence estimation",
+      "scd - based method"
+    ],
+    "near_sim": 0.8650665879249573,
+    "mid_sim": 0.6566948294639587,
+    "far_sim": 0.5918270349502563,
+    "pool_size": 36702
+  },
+  {
+    "qid": 137,
+    "near": [
+      "low - resource natural language understanding",
+      "low - resource natural language understanding tasks",
+      "pre - trained natural language understanding",
+      "natural language understanding ( nlu )",
+      "natural language understanding ( nlu ) models",
+      "large - scale pretrained language models"
+    ],
+    "mid": [
+      "computational applications",
+      "thoughtful comments",
+      "class distinctions",
+      "context based classification method",
+      "feature detectors",
+      "embedding path"
+    ],
+    "far": [
+      "qa tempeval",
+      "harvesting social media data",
+      "dialogue management",
+      "monologues",
+      "common introspection techniques",
+      "arms"
+    ],
+    "near_sim": 0.9470431208610535,
+    "mid_sim": 0.78389573097229,
+    "far_sim": 0.7135373950004578,
+    "pool_size": 39604
+  },
+  {
+    "qid": 138,
+    "near": [
+      "dialog state tracking",
+      "dialog state tracking challenge",
+      "dialogue state tracking ( dst )",
+      "dialog state tracker",
+      "end - to - end dialog systems",
+      "task - oriented dialog systems"
+    ],
+    "mid": [
+      "rp - dnn",
+      "multilingual lexicon",
+      "acquisition of new constructions",
+      "argument delivery techniques",
+      "mi'kmaq language modelling",
+      "word segmentations"
+    ],
+    "far": [
+      "event structures of emotion",
+      "random forest system combination approach",
+      "subsentential alignment",
+      "categorial grammars",
+      "embedding semantic similarity",
+      "budgeted submodular maximization problem"
+    ],
+    "near_sim": 0.8487306237220764,
+    "mid_sim": 0.6521098017692566,
+    "far_sim": 0.5978976488113403,
+    "pool_size": 39989
+  },
+  {
+    "qid": 139,
+    "near": [
+      "document - level neural machine translation",
+      "task - specific token embeddings",
+      "document - level neural machine translation models",
+      "token - level adaptive training",
+      "character - level neural machine translation",
+      "wide - context neural language models"
+    ],
+    "mid": [
+      "speech - based er process",
+      "example - based metonymy recognition",
+      "semantics - oriented attention",
+      "pairwise features",
+      "repetitive and routine technical documents",
+      "affective analysis"
+    ],
+    "far": [
+      "causal inference",
+      "senseval-2 data",
+      "visualization of gradient - based explanations",
+      "data rejuvenation",
+      "rational model",
+      "change relatives"
+    ],
+    "near_sim": 0.8724911212921143,
+    "mid_sim": 0.7201673984527588,
+    "far_sim": 0.6487686038017273,
+    "pool_size": 39830
+  },
+  {
+    "qid": 140,
+    "near": [
+      "named entity recognition ( ner ) system",
+      "named entity recognition ( ner ) systems",
+      "named entity recognition ( ner )",
+      "named entity recognition ( ner ) dataset",
+      "named - entity recognition ( ner ) tasks",
+      "cross - domain named entity recognition"
+    ],
+    "mid": [
+      "long - distance information",
+      "graph convolution based model",
+      "less resourced languages",
+      "subtitling",
+      "summary generation",
+      "rina"
+    ],
+    "far": [
+      "spelling error correction techniques",
+      "concreteness values",
+      "traditions",
+      "alternative communication",
+      "g2lc",
+      "german adverbial participles"
+    ],
+    "near_sim": 0.9337814450263977,
+    "mid_sim": 0.6817520260810852,
+    "far_sim": 0.6125198602676392,
+    "pool_size": 39529
+  },
+  {
+    "qid": 141,
+    "near": [
+      "amr - to - text generation",
+      "data - to - text generation tasks",
+      "data - to - text generation task",
+      "concept - to - text generation",
+      "neural text generation ( modulo beam size )",
+      "multilingual amr - to - text models"
+    ],
+    "mid": [
+      "objective function learning",
+      "aspect - based sentiment analysis model",
+      "universal graphic character writer",
+      "recall rates",
+      "pseudo training data",
+      "small structured editor"
+    ],
+    "far": [
+      "spatial approximation sample hierarchy ( sash )",
+      "global expression information",
+      "change patterns",
+      "dutch noun - adjective matrices",
+      "robust neural classifier",
+      "observed data"
+    ],
+    "near_sim": 0.8345929980278015,
+    "mid_sim": 0.6396154761314392,
+    "far_sim": 0.575523316860199,
+    "pool_size": 39142
+  },
+  {
+    "qid": 142,
+    "near": [
+      "near - extractive summarization",
+      "task - specific text",
+      "extractive single - document summarization",
+      "extractive multi - document summarization",
+      "single - sentence and comprehensible textual summaries",
+      "in - domainmonolingual texts"
+    ],
+    "mid": [
+      "predictive information",
+      "' substring ' product",
+      "positive and negative polarity",
+      "multi - level decoder structure",
+      "speech repairs",
+      "unsupervised"
+    ],
+    "far": [
+      "recurrent neural network",
+      "partitionings",
+      "interactive communication services",
+      "gps",
+      "normalising audio transcriptions",
+      "visual co - presence"
+    ],
+    "near_sim": 0.8928148150444031,
+    "mid_sim": 0.7409675717353821,
+    "far_sim": 0.6756678223609924,
+    "pool_size": 39948
+  },
+  {
+    "qid": 143,
+    "near": [
+      "extremely imbalanced multi - label text classification",
+      "semi - supervised text classification",
+      "semi - supervised sentiment classification method",
+      "semi - supervised sentiment classification",
+      "multi - label text classification",
+      "large - scale text classification task"
+    ],
+    "mid": [
+      "textual entailment paradigm",
+      "word swapping",
+      "flexible inference",
+      "attention vectors",
+      "regular expression analyzer",
+      "lexical and syntactic adaptation"
+    ],
+    "far": [
+      "slice sampling",
+      "memory - based learner",
+      "german adverbial participles",
+      "generating personalized recipes",
+      "sitelevel knowledge",
+      "semantically typed relational triples"
+    ],
+    "near_sim": 0.8800806403160095,
+    "mid_sim": 0.7414159178733826,
+    "far_sim": 0.6801113486289978,
+    "pool_size": 39944
+  },
+  {
+    "qid": 144,
+    "near": [
+      "predicate - function - argument annotation",
+      "structure - dependent phenomenon of main clause tense",
+      "manual annotation of tense and aspect",
+      "japanese predicate - argument structure analysis",
+      "predicate - argument structure analysis ( pasa )",
+      "japanese predicate argument structure ( pas ) analysis"
+    ],
+    "mid": [
+      "representational stability analysis ( resta )",
+      "supert",
+      "rethinking mechanism",
+      "instamap",
+      "situation model",
+      "semantic distance"
+    ],
+    "far": [
+      "featurization",
+      "diversity penalty",
+      "loss minimization",
+      "aspect - based document similarity approach",
+      "acquisition systems",
+      "twin - candidate model"
+    ],
+    "near_sim": 0.8289270997047424,
+    "mid_sim": 0.6671399474143982,
+    "far_sim": 0.600841224193573,
+    "pool_size": 38467
+  },
+  {
+    "qid": 145,
+    "near": [
+      "computer - aided manual tagging",
+      "hand - annotation of markables",
+      "morphological annotation",
+      "syntactic pre - annotation",
+      "morphology - aware word - segmentation",
+      "finite - state morphological analyser"
+    ],
+    "mid": [
+      "three - pass decoding",
+      "complex constraints",
+      "generic plan recognition",
+      "nefnir",
+      "process model",
+      "narrativity feature"
+    ],
+    "far": [
+      "ilp - based multi - document summarization",
+      "generalized maximum spanning arborescence problem",
+      "emotion - related markers",
+      "security",
+      "projection",
+      "policy argument reasoning"
+    ],
+    "near_sim": 0.847430408000946,
+    "mid_sim": 0.6865764260292053,
+    "far_sim": 0.6161521077156067,
+    "pool_size": 39717
+  },
+  {
+    "qid": 146,
+    "near": [
+      "pop songs",
+      "song review summaries",
+      "tone - based and tune - based approach",
+      "non - linguistic music context",
+      "music genre taxonomy",
+      "hindi songs"
+    ],
+    "mid": [
+      "finegrained annotation scheme",
+      "dynamically adapted weighting scheme",
+      "headline sentiment tagging",
+      "pre - processing modules",
+      "data - oriented parsing ( dop )",
+      "multimodal models"
+    ],
+    "far": [
+      "spatial containment relations",
+      "deeply embedded knowledge representation & reasoning",
+      "independence assumptions",
+      "man - machine communication",
+      "task success",
+      "event extraction and ordering"
+    ],
+    "near_sim": 0.789271354675293,
+    "mid_sim": 0.5930668711662292,
+    "far_sim": 0.5364065766334534,
+    "pool_size": 39991
+  },
+  {
+    "qid": 147,
+    "near": [
+      "medication entities",
+      "clinical sub - domain",
+      "entity centric expansion ( entice )",
+      "clinical entity detection",
+      "clinical named entity recognition",
+      "cross - specialty medical named entity recognition"
+    ],
+    "mid": [
+      "crf based sequence classifier",
+      "helpfulness model",
+      "interleaving parsing",
+      "suffix",
+      "unknown intents",
+      "human rationales"
+    ],
+    "far": [
+      "prior and posterior knowledge selection",
+      "neural sequence labeling",
+      "partial cognates",
+      "spelling checking and correction",
+      "main memory",
+      "training process"
+    ],
+    "near_sim": 0.8049319386482239,
+    "mid_sim": 0.6644017696380615,
+    "far_sim": 0.6025269627571106,
+    "pool_size": 39924
+  },
+  {
+    "qid": 148,
+    "near": [
+      "low - resourced indian languages",
+      "low- and middle - density languages",
+      "acutely low - resource languages",
+      "mixed - dialectal resources",
+      "less - resourced and morphologically rich languages",
+      "cross - lingual services"
+    ],
+    "mid": [
+      "dependency mapping",
+      "representation of german pp - verb collocations",
+      "text- and image - derived features",
+      "language - agnostic deep neural system",
+      "model adaptation",
+      "two - step conditional random field model"
+    ],
+    "far": [
+      "automated data augmentation policy search methods",
+      "emotional aspects",
+      "interactive learning approach",
+      "iterative similarity propagation method",
+      "default component",
+      "mapreduce"
+    ],
+    "near_sim": 0.8873327374458313,
+    "mid_sim": 0.6796876788139343,
+    "far_sim": 0.6121260523796082,
+    "pool_size": 38804
+  },
+  {
+    "qid": 149,
+    "near": [
+      "automatic paraphrase identification ( pi )",
+      "paraphrase database ( ppdb )",
+      "encoder - decoder paraphrase model",
+      "aligned corpus of paraphrases",
+      "word - level and phrase - level paraphrases",
+      "paraphrase - based semi - supervised learning"
+    ],
+    "mid": [
+      "japanese noisy text",
+      "sequential probabilistic model",
+      "interactive translation prediction systems",
+      "attentional seq2seq model",
+      "meta - evaluation experiments",
+      "factorizations"
+    ],
+    "far": [
+      "phonetic transcriptions",
+      "second language learners",
+      "automated oral proficiency scoring",
+      "language - enabled applications",
+      "assessment techniques",
+      "dialogue policy learning"
+    ],
+    "near_sim": 0.8664655089378357,
+    "mid_sim": 0.6978468894958496,
+    "far_sim": 0.630398690700531,
+    "pool_size": 39908
+  },
+  {
+    "qid": 150,
+    "near": [
+      "nlp - tasks",
+      "difficult - to - predict words",
+      "document - level neural machine translation models",
+      "large - scale pretrained language models",
+      "language - model - trained rnns",
+      "large - scale nlp systems"
+    ],
+    "mid": [
+      "bilingually scarce scenarios",
+      "gru",
+      "philippine languages",
+      "korean - english mt system",
+      "qud annotation",
+      "semantic markup"
+    ],
+    "far": [
+      "squirrel",
+      "focusing frameworks",
+      "negative life event classification",
+      "continual language learning",
+      "stock movement prediction",
+      "target chains"
+    ],
+    "near_sim": 0.8998834490776062,
+    "mid_sim": 0.775080680847168,
+    "far_sim": 0.7092499732971191,
+    "pool_size": 39695
+  },
+  {
+    "qid": 151,
+    "near": [
+      "answer - driven deep question generation",
+      "question answering ( qa ) task",
+      "question answering over kg ( kgqa ) task",
+      "question answering ( qa ) model",
+      "open - domain question answering",
+      "open - domain question / answering"
+    ],
+    "mid": [
+      "document matching",
+      "tibetan treebank",
+      "automated relation extraction",
+      "character composition model",
+      "detection of noisy translations",
+      "dutch - flemish comprehensive approach"
+    ],
+    "far": [
+      "hierarchical system combination framework",
+      "sparse coefficient vector",
+      "processing methods",
+      "transformation - based paradigm",
+      "computerized method",
+      "temporal referencing method"
+    ],
+    "near_sim": 0.8004958629608154,
+    "mid_sim": 0.597402036190033,
+    "far_sim": 0.5345308780670166,
+    "pool_size": 39885
+  },
+  {
+    "qid": 152,
+    "near": [
+      "pre - training language models",
+      "language model pre - training",
+      "pre - trained language model based active learning",
+      "pre - training language encoders",
+      "generating natural language adversarial examples",
+      "pre - trained language model"
+    ],
+    "mid": [
+      "detection of key events",
+      "translator",
+      "tweet stance classification task",
+      "snap - batnet",
+      "umls semantic type features",
+      "label to label connection"
+    ],
+    "far": [
+      "iula2standoff",
+      "sota",
+      "selfore",
+      "translator education",
+      "inheritance hierarchy",
+      "strength dynamics"
+    ],
+    "near_sim": 0.8591355681419373,
+    "mid_sim": 0.6953951716423035,
+    "far_sim": 0.6249181628227234,
+    "pool_size": 39911
+  },
+  {
+    "qid": 153,
+    "near": [
+      "context - sensitive spelling detection and correction model",
+      "chinese spelling error correction",
+      "context - dependent spelling correction",
+      "context - sensitive spelling correction",
+      "chinese spelling check",
+      "context - dependent spelling errors"
+    ],
+    "mid": [
+      "interactive tool",
+      "arc - level constraints",
+      "correlation scores",
+      "low - level policy",
+      "manually created gold standard",
+      "taxonomy categorization"
+    ],
+    "far": [
+      "tracing facility",
+      "automated workflow technology",
+      "common introspection techniques",
+      "qa process",
+      "inference rule discovery",
+      "jointly inferring topics"
+    ],
+    "near_sim": 0.8538883328437805,
+    "mid_sim": 0.6608254313468933,
+    "far_sim": 0.5919600129127502,
+    "pool_size": 39685
+  },
+  {
+    "qid": 154,
+    "near": [
+      "large - scale multimodal language dataset",
+      "multimodal language dataset",
+      "language & cross - modal pre - training",
+      "large - scale domain - specific multimodal dataset",
+      "aligned multimodal and multilingual corpus",
+      "multilingual multimodal machine translation"
+    ],
+    "mid": [
+      "propagative attention learning model",
+      "adjoin operation",
+      "sequential tagging",
+      "system combination method",
+      "detecting semantic errors",
+      "first - order models"
+    ],
+    "far": [
+      "hierarchical location prediction neural network",
+      "multilayered analysis system",
+      "satire detection",
+      "np structure",
+      "flash - animations",
+      "banshee tms32030"
+    ],
+    "near_sim": 0.8709642291069031,
+    "mid_sim": 0.6776395440101624,
+    "far_sim": 0.6060341000556946,
+    "pool_size": 39429
+  },
+  {
+    "qid": 155,
+    "near": [
+      "natural language understanding ( nlu ) models",
+      "document - level neural machine translation models",
+      "natural language understanding ( nlu )",
+      "pre - trained natural language understanding",
+      "pseudo - natural machine translation task",
+      "real - world natural language processing systems"
+    ],
+    "mid": [
+      "speech technology",
+      "statistical support",
+      "dyck language",
+      "professional post - editors",
+      "linguistic fieldwork",
+      "labeled samples"
+    ],
+    "far": [
+      "slo level assessment",
+      "cohesive devices",
+      "key information guide network ( kign )",
+      "ccg",
+      "prepositional objects",
+      "virtual evidence"
+    ],
+    "near_sim": 0.8995588421821594,
+    "mid_sim": 0.7664126753807068,
+    "far_sim": 0.6989703178405762,
+    "pool_size": 39997
+  },
+  {
+    "qid": 156,
+    "near": [
+      "domain - specific sentiment expression",
+      "subjectivity and sentiment analysis ( ssa )",
+      "highly domain - salient polarity words",
+      "short - text sentiment analysis framework",
+      "domain - oriented sentiment analysis",
+      "sentence - level polarity classification"
+    ],
+    "mid": [
+      "complex emotions learning",
+      "wexea",
+      "social media predictive analytics",
+      "derived expressions",
+      "banfakenews",
+      "dynamic context augmentation"
+    ],
+    "far": [
+      "platform specific user behavior",
+      "cts systems",
+      "kernel - based framework",
+      "adversarial learning approach",
+      "complex query nodes",
+      "timeline construction system"
+    ],
+    "near_sim": 0.8646435141563416,
+    "mid_sim": 0.7007868885993958,
+    "far_sim": 0.6309385895729065,
+    "pool_size": 38362
+  },
+  {
+    "qid": 157,
+    "near": [
+      "natural question and response generation",
+      "paraphrase augmented response generation ( parg ) framework",
+      "data - to - text generation tasks",
+      "data - to - text generation task",
+      "question generation ( qg )",
+      "user - controlled natural language question generation"
+    ],
+    "mid": [
+      "search and retrieval",
+      "source language analyzer",
+      "uima applications",
+      "japanese predicate argument structure analysis ( pasa )",
+      "grammatical classification and semantic correctness classification dataset",
+      "state transitions"
+    ],
+    "far": [
+      "knowledge based approach",
+      "geodesic distance estimation",
+      "favourability analysis",
+      "gradient boosting model",
+      "residual connections",
+      "sexism detection"
+    ],
+    "near_sim": 0.8600470423698425,
+    "mid_sim": 0.6757130026817322,
+    "far_sim": 0.615027666091919,
+    "pool_size": 38381
+  },
+  {
+    "qid": 158,
+    "near": [
+      "multi - modal grounded language learning",
+      "sentence - plan - ranker ( spr )",
+      "sequence and chunk information",
+      "self - supervised text planning",
+      "sequencing tasks",
+      "sequence to sequence task"
+    ],
+    "mid": [
+      "modelling tree - like hierarchical data",
+      "supervised topic modeling",
+      "baseline scores",
+      "syntactic and phonological factors",
+      "nlp systems",
+      "large - scale dataset"
+    ],
+    "far": [
+      "segmentation tool",
+      "convolutional network",
+      "embedding learning procedure",
+      "classification - based approach",
+      "generics",
+      "gibbs distribution"
+    ],
+    "near_sim": 0.789445698261261,
+    "mid_sim": 0.6470782160758972,
+    "far_sim": 0.5845513939857483,
+    "pool_size": 37632
+  },
+  {
+    "qid": 159,
+    "near": [
+      "fine - grained similarity",
+      "large - scale domain - specific multimodal dataset",
+      "discriminative post - editing",
+      "square - meanroot ( smr ) similarity",
+      "mutual k - nearest neighbor graphs",
+      "low ( cosine ) similarity"
+    ],
+    "mid": [
+      "xml models",
+      "node function",
+      "lexical robustness",
+      "fusion techniques",
+      "kermit",
+      "literal vectors"
+    ],
+    "far": [
+      "learning - based named entity recognition",
+      "preprocessing of textual diagnostic criteria",
+      "unification - based tree - adjoining grammar",
+      "collexeme analysis",
+      "debate topic expansion",
+      "fallback component"
+    ],
+    "near_sim": 0.8799996972084045,
+    "mid_sim": 0.7453129291534424,
+    "far_sim": 0.67805415391922,
+    "pool_size": 39991
+  }
+]

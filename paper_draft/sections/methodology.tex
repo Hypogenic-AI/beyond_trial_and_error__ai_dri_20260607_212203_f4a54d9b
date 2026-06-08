@@ -1,0 +1,95 @@
+\section{Methodology}
+\label{sec:method}
+
+\subsection{Problem formulation}
+We model invention as recovering a missing building block. Each testbed instance is a real link
+$(s, r, t)$ mined from a published paper, where $s$ is a seed problem/goal, $r$ is the relation
+``used for'', and $t$ is the target concept the authors actually combined in. Given an atom knowledge
+base $\gK$ of existing concepts and the problem context $s$, an operator produces a proposed building
+block $\hat{t}$. We ask whether deliberately recombining retrieved atoms from $\gK$ yields a better
+$\hat{t}$---more faithful to $t$, more novel, more distinct---than generating $\hat{t}$ directly.
+
+\para{Testbed.} We use the \scimon literature-based-discovery dataset \citep{wang2024scimon},
+\texttt{forward=False} subset, so the task is \emph{``to achieve this goal given this problem,
+propose the existing block to combine in.''} We sample $N{=}160$ instances (seed $42$), filtered to
+non-trivial contexts ($\ge 12$ words) and concept-sized targets ($\le 8$ words). The target $t$ is
+ground truth: what real researchers invented.
+
+\para{Atom knowledge base.} We mine $40{,}000$ unique concept phrases (entities and outputs) from the
+\scimon training split---the pool of ``existing atoms''---and embed them with \specter
+\citep{specter2020}, a citation-informed scientific embedding.
+
+\para{Retrieval and distance bands.} For each instance we embed the problem context and rank atoms by
+cosine similarity. To prevent answer leakage we drop the ground-truth target and any atom with cosine
+$>0.88$ to it (plus substring matches), so the operator is never simply handed the answer---the
+realistic invention setting. From the filtered ranking we form three distance bands: \textsc{Near}
+(top), \textsc{Mid} ($50$th percentile), and \textsc{Far} ($90$th percentile). Mean band similarities
+are well separated ($0.86$/$0.68$/$0.61$).
+
+\subsection{Operators (conditions)}
+Each operator returns an invention of the form \texttt{NAME: <concept>} $+$ \texttt{WHY: <one
+sentence>}. \tabref{tab:conditions} summarizes the conditions.
+
+\begin{table}[t]
+    \centering
+    \caption{Operators compared. \Direct is the trial-and-error baseline; \Relevant is the naive
+    recombination hypothesis; \Random is the priming control. Band operators (Experiment~2) vary
+    retrieval distance. \Structured (Experiment~4) abstracts atoms to principles before recombining.}
+    \label{tab:conditions}
+    \begin{tabular}{@{}lll@{}}
+        \toprule
+        \textbf{Operator} & \textbf{Atoms shown} & \textbf{Role} \\
+        \midrule
+        \Direct          & none            & trial-and-error baseline \\
+        \Relevant        & 6 \textsc{Near} atoms  & the naive hypothesis \\
+        \Random          & 6 random atoms  & control for ``more text''/priming \\
+        \BandMid\,/\,\BandFar & 6 \textsc{Mid}\,/\,\textsc{Far} atoms & cross-domain reach (Exp~2) \\
+        \Structured      & 6 \textsc{Near} atoms (hidden) & abstract $\to$ recombine $\to$ critique (Exp~4) \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\para{The structured operator.} Diagnosing anchoring (\secref{sec:results}) motivates a three-step
+operator that implements a minimal version of the machinery in \citet{lu2024combinatorial} and
+\citet{baek2024researchagent}:
+\begin{enumerate}[leftmargin=*,itemsep=1pt,topsep=2pt]
+    \item \textbf{Abstract.} Map each of the $6$ retrieved \textsc{Near} atoms to its underlying
+    transferable principle or function (multi-level generalization).
+    \item \textbf{Recombine.} Synthesize a building block by combining $\ge 2$ principles (or by
+    analogical transfer), \emph{with the surface atom strings hidden}---the key de-anchoring move.
+    \item \textbf{Critique and revise.} A self-review pass that checks feasibility and explicitly
+    rejects mere echoes or renames of a single supplied element.
+\end{enumerate}
+
+\subsection{Models}
+\para{Experiments 1--3.} Generator and judge are \qwensm-Instruct (bf16, HuggingFace Transformers
+with SDPA attention, $4\times$ RTX A6000) \citep{qwen2025}. All outputs are real model generations,
+not simulations. We used local open-weights inference because the provided API key was
+quota-exhausted; this is more reproducible.
+
+\para{Experiment 4.} To test external validity we re-run the identical contrasts on a second, larger
+model, \qwenlg-Instruct (via OpenRouter), judged by a different-family model, \gemini, directly
+addressing the self-judging caveat of Experiments~1--3. Generation temperature is $0.7$ with a
+$180$-token cap; Experiment~3 over-generates $M{=}8$ samples at temperature $1.0$ on a $60$-instance
+subset.
+
+\subsection{Metrics}
+\para{Recombination fidelity.} Cosine of the proposal to the ground-truth target $t$, with both
+\specter \citep{specter2020} and \mpnet \citep{reimers2019sentencebert} for robustness---did the model
+recover the real invention?
+\para{Novelty.} $1-\cos(\text{proposal}, \text{context})$ and $1-\max\cos(\text{proposal}, \gK)$,
+the field-standard embedding proxies.
+\para{Judged quality.} A blind, shuffled LLM judge rates Novelty, Feasibility, and Relevance on
+$1$--$10$.
+\para{Distinctness.} Number of agglomerative embedding clusters (cosine $\ge 0.8$ merges) per $8$
+over-generated samples.
+\para{Anchoring/echo.} Fraction of proposals that literally contain one of the $6$ supplied atoms
+(measured against the same, unshown atoms for \Direct).
+
+\subsection{Statistical analysis}
+We compare conditions on identical instances with the paired Wilcoxon signed-rank test, report
+rank-biserial correlation (\rbc) as effect size and $95\%$ bootstrap confidence intervals
+($10$k resamples), and correct the H1 family with Holm--Bonferroni. Cross-domain trends use Spearman
+$\rho$; the echo-flag flip uses McNemar's test. We set $\alpha{=}0.05$. The full run is $\approx
+2{,}560$ generations and $800$ judgments, $\approx 20$ minutes wall-clock on the A6000s at \$0 API cost
+for Experiments~1--3.

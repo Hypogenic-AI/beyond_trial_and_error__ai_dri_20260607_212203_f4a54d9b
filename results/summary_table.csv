@@ -1,0 +1,6 @@
+condition,fidelity_specter,fidelity_mpnet,novelty_ctx,j_novelty,j_feasibility,j_relevance
+direct,0.777,0.233,0.284,6.67,6.86,7.56
+recombine_relevant,0.763,0.206,0.162,6.53,6.3,7.39
+recombine_random,0.77,0.181,0.317,6.6,6.14,7.02
+band_mid,0.769,0.171,0.324,6.66,6.19,7.08
+band_far,0.741,0.155,0.39,6.66,6.16,6.95

@@ -1,0 +1,356 @@
+[
+  {
+    "id": "2409.04109",
+    "file": "2409.04109_si2024_llms_generate_novel_research_ideas.pdf",
+    "title": "Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers",
+    "authors": [
+      "Chenglei Si",
+      "Diyi Yang",
+      "Tatsunori Hashimoto"
+    ],
+    "year": 2024,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.CY",
+      "cs.HC",
+      "cs.LG"
+    ],
+    "abstract": "Recent advancements in large language models (LLMs) have sparked optimism about their potential to accelerate scientific discovery, with a growing number of works proposing research agents that autonomously generate and validate new ideas. Despite this, no evaluations have shown that LLM systems can take the very first step of producing novel, expert-level ideas, let alone perform the entire research process. We address this by establishing an experimental design that evaluates research idea generation while controlling for confounders and performs the first head-to-head comparison between expert NLP researchers and an LLM ideation agent. By recruiting over 100 NLP researchers to write novel ideas and blind reviews of both LLM and human ideas, we obtain the first statistically significant conclusion on current LLM capabilities for research ideation: we find LLM-generated ideas are judged as more novel (p < 0.05) than human expert ideas while being judged slightly weaker on feasibility. Studying our agent baselines closely, we identify open problems in building and evaluating research agents, including failures of LLM self-evaluation and their lack of diversity in generation. Finally, we acknowledge that human judgements of novelty can be difficult, even by experts, and propose an end-to-end study design which recruits researchers to execute these ideas into full projects, enabling us to study whether these novelty and feasibility judgements result in meaningful differences in research outcome.",
+    "pdf_url": "https://arxiv.org/pdf/2409.04109v1"
+  },
+  {
+    "id": "2408.06292",
+    "file": "2408.06292_lu2024_ai_scientist_automated_discovery.pdf",
+    "title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+    "authors": [
+      "Chris Lu",
+      "Cong Lu",
+      "Robert Tjarko Lange",
+      "Jakob Foerster",
+      "Jeff Clune",
+      "David Ha"
+    ],
+    "year": 2024,
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "abstract": "One of the grand challenges of artificial general intelligence is developing agents capable of conducting scientific research and discovering new knowledge. While frontier models have already been used as aides to human scientists, e.g. for brainstorming ideas, writing code, or prediction tasks, they still conduct only a small part of the scientific process. This paper presents the first comprehensive framework for fully automatic scientific discovery, enabling frontier large language models to perform research independently and communicate their findings. We introduce The AI Scientist, which generates novel research ideas, writes code, executes experiments, visualizes results, describes its findings by writing a full scientific paper, and then runs a simulated review process for evaluation. In principle, this process can be repeated to iteratively develop ideas in an open-ended fashion, acting like the human scientific community. We demonstrate its versatility by applying it to three distinct subfields of machine learning: diffusion modeling, transformer-based language modeling, and learning dynamics. Each idea is implemented and developed into a full paper at a cost of less than $15 per paper. To evaluate the generated papers, we design and validate an automated reviewer, which we show achieves near-human performance in evaluating paper scores. The AI Scientist can produce papers that exceed the acceptance threshold at a top machine learning conference as judged by our automated reviewer. This approach signifies the beginning of a new era in scientific discovery in machine learning: bringing the transformative benefits of AI agents to the entire research process of AI itself, and taking us closer to a world where endless affordable creativity and innovation can be unleashed on the world's most challenging problems. Our code is open-sourced at https://github.com/SakanaAI/AI-Scientist",
+    "pdf_url": "https://arxiv.org/pdf/2408.06292v3"
+  },
+  {
+    "id": "2404.07738",
+    "file": "2404.07738_baek2024_researchagent_idea_generation.pdf",
+    "title": "ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models",
+    "authors": [
+      "Jinheon Baek",
+      "Sujay Kumar Jauhar",
+      "Silviu Cucerzan",
+      "Sung Ju Hwang"
+    ],
+    "year": 2024,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "The pace of scientific research, vital for improving human life, is complex, slow, and needs specialized expertise. Meanwhile, novel, impactful research often stems from both a deep understanding of prior work, and a cross-pollination of ideas across domains and fields. To enhance the productivity of researchers, we propose ResearchAgent, which leverages the encyclopedic knowledge and linguistic reasoning capabilities of Large Language Models (LLMs) to assist them in their work. This system automatically defines novel problems, proposes methods and designs experiments, while iteratively refining them based on the feedback from collaborative LLM-powered reviewing agents. Specifically, starting with a core scientific paper, ResearchAgent is augmented not only with relevant publications by connecting information over an academic graph but also entities retrieved from a knowledge store derived from shared underlying concepts mined across numerous papers. Then, mimicking a scientific approach to improving ideas with peer discussions, we leverage multiple LLM-based ReviewingAgents that provide reviews and feedback via iterative revision processes. These reviewing agents are instantiated with human preference-aligned LLMs whose criteria for evaluation are elicited from actual human judgments via LLM prompting. We experimentally validate our ResearchAgent on scientific publications across multiple disciplines, showing its effectiveness in generating novel, clear, and valid ideas based on both human and model-based evaluation results. Our initial foray into AI-mediated scientific research has important implications for the development of future systems aimed at supporting researchers in their ideation and operationalization of novel work.",
+    "pdf_url": "https://arxiv.org/pdf/2404.07738v2"
+  },
+  {
+    "id": "2305.14259",
+    "file": "2305.14259_wang2023_scimon_inspiration_novelty.pdf",
+    "title": "SciMON: Scientific Inspiration Machines Optimized for Novelty",
+    "authors": [
+      "Qingyun Wang",
+      "Doug Downey",
+      "Heng Ji",
+      "Tom Hope"
+    ],
+    "year": 2023,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "We explore and enhance the ability of neural language models to generate novel scientific directions grounded in literature. Work on literature-based hypothesis generation has traditionally focused on binary link prediction--severely limiting the expressivity of hypotheses. This line of work also does not focus on optimizing novelty. We take a dramatic departure with a novel setting in which models use as input background contexts (e.g., problems, experimental settings, goals), and output natural language ideas grounded in literature. We present SciMON, a modeling framework that uses retrieval of \"inspirations\" from past scientific papers, and explicitly optimizes for novelty by iteratively comparing to prior papers and updating idea suggestions until sufficient novelty is achieved. Comprehensive evaluations reveal that GPT-4 tends to generate ideas with overall low technical depth and novelty, while our methods partially mitigate this issue. Our work represents a first step toward evaluating and developing language models that generate new ideas derived from the scientific literature",
+    "pdf_url": "https://arxiv.org/pdf/2305.14259v7"
+  },
+  {
+    "id": "2309.02726",
+    "file": "2309.02726_yang2023_open_domain_scientific_hypotheses.pdf",
+    "title": "Large Language Models for Automated Open-domain Scientific Hypotheses Discovery",
+    "authors": [
+      "Zonglin Yang",
+      "Xinya Du",
+      "Junxian Li",
+      "Jie Zheng",
+      "Soujanya Poria",
+      "Erik Cambria"
+    ],
+    "year": 2023,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "abstract": "Hypothetical induction is recognized as the main reasoning type when scientists make observations about the world and try to propose hypotheses to explain those observations. Past research on hypothetical induction is under a constrained setting: (1) the observation annotations in the dataset are carefully manually handpicked sentences (resulting in a close-domain setting); and (2) the ground truth hypotheses are mostly commonsense knowledge, making the task less challenging. In this work, we tackle these problems by proposing the first dataset for social science academic hypotheses discovery, with the final goal to create systems that automatically generate valid, novel, and helpful scientific hypotheses, given only a pile of raw web corpus. Unlike previous settings, the new dataset requires (1) using open-domain data (raw web corpus) as observations; and (2) proposing hypotheses even new to humanity. A multi-module framework is developed for the task, including three different feedback mechanisms to boost performance, which exhibits superior performance in terms of both GPT-4 based and expert-based evaluation. To the best of our knowledge, this is the first work showing that LLMs are able to generate novel (''not existing in literature'') and valid (''reflecting reality'') scientific hypotheses.",
+    "pdf_url": "https://arxiv.org/pdf/2309.02726v3"
+  },
+  {
+    "id": "2412.14141",
+    "file": "2412.14141_lu2024_llms_combinatorial_creativity.pdf",
+    "title": "LLMs can Realize Combinatorial Creativity: Generating Creative Ideas via LLMs for Scientific Research",
+    "authors": [
+      "Tianyang Gu",
+      "Jingjin Wang",
+      "Zhihao Zhang",
+      "HaoHong Li"
+    ],
+    "year": 2024,
+    "categories": [
+      "cs.AI"
+    ],
+    "abstract": "Scientific idea generation has been extensively studied in creativity theory and computational creativity research, providing valuable frameworks for understanding and implementing creative processes. However, recent work using Large Language Models (LLMs) for research idea generation often overlooks these theoretical foundations. We present a framework that explicitly implements combinatorial creativity theory using LLMs, featuring a generalization-level retrieval system for cross-domain knowledge discovery and a structured combinatorial process for idea generation. The retrieval system maps concepts across different abstraction levels to enable meaningful connections between disparate domains, while the combinatorial process systematically analyzes and recombines components to generate novel solutions. Experiments on the OAG-Bench dataset demonstrate our framework's effectiveness, consistently outperforming baseline approaches in generating ideas that align with real research developments (improving similarity scores by 7\\%-10\\% across multiple metrics). Our results provide strong evidence that LLMs can effectively realize combinatorial creativity when guided by appropriate theoretical frameworks, contributing both to practical advancement of AI-assisted research and theoretical understanding of machine creativity.",
+    "pdf_url": "https://arxiv.org/pdf/2412.14141v2"
+  },
+  {
+    "id": "2509.21043",
+    "file": "2509.21043_combinatorial_creativity_generalization_frontier.pdf",
+    "title": "Combinatorial Creativity: A New Frontier in Generalization Abilities",
+    "authors": [
+      "Samuel Schapiro",
+      "Sumuk Shashidhar",
+      "Alexi Gladstone",
+      "Jonah Black",
+      "Royce Moon",
+      "Dilek Hakkani-Tur",
+      "Lav R. Varshney"
+    ],
+    "year": 2025,
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Artificial intelligence (AI) systems, and Large Language Models (LLMs) in particular, are increasingly employed for creative tasks like scientific idea generation, constituting a form of generalization from training data unaddressed by existing conceptual frameworks. Despite its similarities to compositional generalization (CG), combinatorial creativity (CC) is an open-ended ability. Instead of evaluating for accuracy or correctness against fixed targets, which would contradict the open-ended nature of CC, we propose a theoretical framework and algorithmic task for evaluating outputs by their degrees of novelty and utility. From here, we make several important empirical contributions: (1) We obtain the first insights into the scaling behavior of creativity for LLMs. (2) We discover that, for fixed compute budgets, there exist optimal model depths and widths for creative ability. (3) We find that the ideation-execution gap, whereby LLMs excel at generating novel scientific ideas but struggle to ensure their practical feasibility, may be explained by a more fundamental novelty-utility tradeoff characteristic of creativity algorithms in general. Though our findings persist up to the 100M scale, frontier models today are well into the billions of parameters. Therefore, our conceptual framework and empirical findings can best serve as a starting point for understanding and improving the creativity of frontier-size models today, as we begin to bridge the gap between human and machine intelligence.",
+    "pdf_url": "https://arxiv.org/pdf/2509.21043v5"
+  },
+  {
+    "id": "2504.05496",
+    "file": "2504.05496_survey_hypothesis_generation_llm.pdf",
+    "title": "A Survey on Hypothesis Generation for Scientific Discovery in the Era of Large Language Models",
+    "authors": [
+      "Atilla Kaan Alkan",
+      "Shashwat Sourav",
+      "Maja Jablonska",
+      "Simone Astarita",
+      "Rishabh Chakrabarty",
+      "Nikhil Garuda",
+      "Pranav Khetarpal",
+      "Maciej Pi\u00f3ro"
+    ],
+    "year": 2025,
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "Hypothesis generation is a fundamental step in scientific discovery, yet it is increasingly challenged by information overload and disciplinary fragmentation. Recent advances in Large Language Models (LLMs) have sparked growing interest in their potential to enhance and automate this process. This paper presents a comprehensive survey of hypothesis generation with LLMs by (i) reviewing existing methods, from simple prompting techniques to more complex frameworks, and proposing a taxonomy that categorizes these approaches; (ii) analyzing techniques for improving hypothesis quality, such as novelty boosting and structured reasoning; (iii) providing an overview of evaluation strategies; and (iv) discussing key challenges and future directions, including multimodal integration and human-AI collaboration. Our survey aims to serve as a reference for researchers exploring LLMs for hypothesis generation.",
+    "pdf_url": "https://arxiv.org/pdf/2504.05496v1"
+  },
+  {
+    "id": "2405.02148",
+    "file": "2405.02148_formal_creativity_theory_novelty.pdf",
+    "title": "Towards a Formal Creativity Theory: Preliminary results in Novelty and Transformativeness",
+    "authors": [
+      "Lu\u00eds Esp\u00edrito Santo",
+      "Geraint Wiggins",
+      "Am\u00edlcar Cardoso"
+    ],
+    "year": 2024,
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "abstract": "Formalizing creativity-related concepts has been a long-term goal of Computational Creativity. To the same end, we explore Formal Learning Theory in the context of creativity. We provide an introduction to the main concepts of this framework and a re-interpretation of terms commonly found in creativity discussions, proposing formal definitions for novelty and transformational creativity. This formalisation marks the beginning of a research branch we call Formal Creativity Theory, exploring how learning can be included as preparation for exploratory behaviour and how learning is a key part of transformational creative behaviour. By employing these definitions, we argue that, while novelty is neither necessary nor sufficient for transformational creativity in general, when using an inspiring set, rather than a sequence of experiences, an agent actually requires novelty for transformational creativity to occur.",
+    "pdf_url": "https://arxiv.org/pdf/2405.02148v1"
+  },
+  {
+    "id": "2409.14634",
+    "file": "2409.14634_scideator_facet_recombination.pdf",
+    "title": "Human-LLM Compound System for Scientific Ideation through Facet Recombination and Novelty Evaluation",
+    "authors": [
+      "Marissa Radensky",
+      "Simra Shahid",
+      "Raymond Fok",
+      "Pao Siangliulue",
+      "Tom Hope",
+      "Daniel S. Weld"
+    ],
+    "year": 2024,
+    "categories": [
+      "cs.HC",
+      "cs.AI"
+    ],
+    "abstract": "The scientific ideation process often involves blending facets of existing papers to create new ideas. We contribute Scideator, the first human-LLM system for facet-based scientific ideation. Starting from user-provided papers, Scideator extracts key facets -- purposes, mechanisms, and evaluations -- from these and related papers, allowing users to interactively recombine facets to synthesize ideas. Scideator is driven by three design choices: (1) human-in-the-loop facet recombination, in which users select facets from retrieved papers and the system generates ideas by finding analogies across them via the Faceted Idea Generator module; (2) distance-controlled retrieval via the Analogous Paper Facet Finder module, which surfaces papers ranging from the same topic to entirely different areas to provide a spectrum of directions; and (3) facet-based novelty verification via the Idea Novelty Checker module, a retrieve-then-rerank pipeline that helps users to evaluate idea originality using facets. In a user study with computer science researchers, Scideator provided significantly more creativity support than a baseline using the same backbone LLM without our facet-based modules, particularly in idea exploration and expressiveness. Ablations further show that the facets benefit the novelty checker: facet-based retrieve-then-rerank surfaces more relevant papers than standard retrieval and re-ranking, and a facet-grounded novelty classifier outperforms classifiers that reason over unstructured ideas and papers.",
+    "pdf_url": "https://arxiv.org/pdf/2409.14634v7"
+  },
+  {
+    "id": "2503.15540",
+    "file": "2503.15540_llm_guided_compositional_program_synthesis.pdf",
+    "title": "LLM-Guided Compositional Program Synthesis",
+    "authors": [
+      "Ruhma Khan",
+      "Sumit Gulwani",
+      "Vu Le",
+      "Arjun Radhakrishna",
+      "Ashish Tiwari",
+      "Gust Verbruggen"
+    ],
+    "year": 2025,
+    "categories": [
+      "cs.PL",
+      "cs.SE"
+    ],
+    "abstract": "Program synthesis from input-output examples, also called programming by example (PBE), has had tremendous impact on automating end-user tasks. Large language models (LLMs) have the ability to solve PBE tasks by generating code in different target languages, but they can fail unpredictably. To recover for failure, most approaches, such as self-reflection, use the LLM to solve the same task, but with a richer context. We introduce a novel technique that recovers from failure by constructing simpler subtasks for the LLM to solve. Our approach performs compositional program synthesis using LLMs, where LLM not only guides the decomposition of the PBE task into subtasks, but also solves the subtasks. We present different strategies for decomposing the original task. We experimentally show that our approach can solve challenging task instances that are not solved by self-reflection alone.",
+    "pdf_url": "https://arxiv.org/pdf/2503.15540v1"
+  },
+  {
+    "id": "2508.03278",
+    "file": "2508.03278_generative_models_materials_discovery_review.pdf",
+    "title": "Artificial Intelligence and Generative Models for Materials Discovery -- A Review",
+    "authors": [
+      "Albertus Denny Handoko",
+      "Riko I Made"
+    ],
+    "year": 2025,
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cs.AI",
+      "physics.app-ph"
+    ],
+    "abstract": "High throughput experimentation tools, machine learning (ML) methods, and open material databases are radically changing the way new materials are discovered. From the experimentally driven approach in the past, we are moving quickly towards the artificial intelligence (AI) driven approach, realizing the 'inverse design' capabilities that allow the discovery of new materials given the desired properties. This review aims to discuss different principles of AI-driven generative models that are applicable for materials discovery, including different materials representations available for this purpose. We will also highlight specific applications of generative models in designing new catalysts, semiconductors, polymers, or crystals while addressing challenges such as data scarcity, computational cost, interpretability, synthesizability, and dataset biases. Emerging approaches to overcome limitations and integrate AI with experimental workflows will be discussed, including multimodal models, physics informed architectures, and closed-loop discovery systems. This review aims to provide insights for researchers aiming to harness AI's transformative potential in accelerating materials discovery for sustainability, healthcare, and energy innovation.",
+    "pdf_url": "https://arxiv.org/pdf/2508.03278v1"
+  },
+  {
+    "id": "2603.10303",
+    "file": "2603.10303_is_this_idea_novel_benchmark.pdf",
+    "title": "Is this Idea Novel? An Automated Benchmark for Judgment of Research Ideas",
+    "authors": [
+      "Tim Schopf",
+      "Michael F\u00e4rber"
+    ],
+    "year": 2026,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "abstract": "Judging the novelty of research ideas is crucial for advancing science, enabling the identification of unexplored directions, and ensuring contributions meaningfully extend existing knowledge rather than reiterate minor variations. However, given the exponential growth of scientific literature, manually judging the novelty of research ideas through literature reviews is labor-intensive, subjective, and infeasible at scale. Therefore, recent efforts have proposed automated approaches for research idea novelty judgment. Yet, evaluation of these approaches remains largely inconsistent and is typically based on non-standardized human evaluations, hindering large-scale, comparable evaluations. To address this, we introduce RINoBench, the first comprehensive benchmark for large-scale evaluation of research idea novelty judgments. It comprises 1,381 research ideas derived from and judged by human experts as well as nine automated evaluation metrics designed to assess both rubric-based novelty scores and textual justifications of novelty judgments. Using this benchmark, we evaluate several state-of-the-art large language models (LLMs) on their ability to judge the novelty of research ideas. Our findings reveal that while LLM-generated reasoning closely mirrors human rationales, this alignment does not reliably translate into accurate novelty judgments, which diverge significantly from human gold standard judgments - even among leading reasoning-capable models. Data and code available at: https://github.com/TimSchopf/RINoBench.",
+    "pdf_url": "https://arxiv.org/pdf/2603.10303v1"
+  },
+  {
+    "id": "2506.24085",
+    "file": "2506.24085_imagine_for_me_conceptual_blending.pdf",
+    "title": "Imagine for Me: Creative Conceptual Blending of Real Images and Text via Blended Attention",
+    "authors": [
+      "Wonwoong Cho",
+      "Yanxia Zhang",
+      "Yan-Ying Chen",
+      "David I. Inouye"
+    ],
+    "year": 2025,
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "abstract": "Blending visual and textual concepts into a new visual concept is a unique and powerful trait of human beings that can fuel creativity. However, in practice, cross-modal conceptual blending for humans is prone to cognitive biases, like design fixation, which leads to local minima in the design space. In this paper, we propose a T2I diffusion adapter \"IT-Blender\" that can automate the blending process to enhance human creativity. Prior works related to cross-modal conceptual blending are limited in encoding a real image without loss of details or in disentangling the image and text inputs. To address these gaps, IT-Blender leverages pretrained diffusion models (SD and FLUX) to blend the latent representations of a clean reference image with those of the noisy generated image. Combined with our novel blended attention, IT-Blender encodes the real reference image without loss of details and blends the visual concept with the object specified by the text in a disentangled way. Our experiment results show that IT-Blender outperforms the baselines by a large margin in blending visual and textual concepts, shedding light on the new application of image generative models to augment human creativity.",
+    "pdf_url": "https://arxiv.org/pdf/2506.24085v2"
+  },
+  {
+    "id": "2502.14912",
+    "file": "2502.14912_semantic_embeddings_chemical_elements.pdf",
+    "title": "Semantic Embeddings of Chemical Elements for Enhanced Materials Inference and Discovery",
+    "authors": [
+      "Yunze Jia",
+      "Yuehui Xian",
+      "Yangyang Xu",
+      "Pengfei Dang",
+      "Xiangdong Ding",
+      "Jun Sun",
+      "Yumei Zhou",
+      "Dezhen Xue"
+    ],
+    "year": 2025,
+    "categories": [
+      "cs.CL",
+      "cond-mat.mtrl-sci",
+      "cs.LG"
+    ],
+    "abstract": "We present a framework for generating universal semantic embeddings of chemical elements to advance materials inference and discovery. This framework leverages ElementBERT, a domain-specific BERT-based natural language processing model trained on 1.29 million abstracts of alloy-related scientific papers, to capture latent knowledge and contextual relationships specific to alloys. These semantic embeddings serve as robust elemental descriptors, consistently outperforming traditional empirical descriptors with significant improvements across multiple downstream tasks. These include predicting mechanical and transformation properties, classifying phase structures, and optimizing materials properties via Bayesian optimization. Applications to titanium alloys, high-entropy alloys, and shape memory alloys demonstrate up to 23% gains in prediction accuracy. Our results show that ElementBERT surpasses general-purpose BERT variants by encoding specialized alloy knowledge. By bridging contextual insights from scientific literature with quantitative inference, our framework accelerates the discovery and optimization of advanced materials, with potential applications extending beyond alloys to other material classes.",
+    "pdf_url": "https://arxiv.org/pdf/2502.14912v2"
+  },
+  {
+    "id": "2406.10833",
+    "file": "2406.10833_survey_scientific_llms.pdf",
+    "title": "A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery",
+    "authors": [
+      "Yu Zhang",
+      "Xiusi Chen",
+      "Bowen Jin",
+      "Sheng Wang",
+      "Shuiwang Ji",
+      "Wei Wang",
+      "Jiawei Han"
+    ],
+    "year": 2024,
+    "categories": [
+      "cs.CL"
+    ],
+    "abstract": "In many scientific fields, large language models (LLMs) have revolutionized the way text and other modalities of data (e.g., molecules and proteins) are handled, achieving superior performance in various applications and augmenting the scientific discovery process. Nevertheless, previous surveys on scientific LLMs often concentrate on one or two fields or a single modality. In this paper, we aim to provide a more holistic view of the research landscape by unveiling cross-field and cross-modal connections between scientific LLMs regarding their architectures and pre-training techniques. To this end, we comprehensively survey over 260 scientific LLMs, discuss their commonalities and differences, as well as summarize pre-training datasets and evaluation tasks for each field and modality. Moreover, we investigate how LLMs have been deployed to benefit scientific discovery. Resources related to this survey are available at https://github.com/yuzhimanhua/Awesome-Scientific-Language-Models.",
+    "pdf_url": "https://arxiv.org/pdf/2406.10833v3"
+  },
+  {
+    "id": "2310.01783",
+    "file": "2310.01783_hypothesis_search_inductive_reasoning_llm.pdf",
+    "title": "Can large language models provide useful feedback on research papers? A large-scale empirical analysis",
+    "authors": [
+      "Weixin Liang",
+      "Yuhui Zhang",
+      "Hancheng Cao",
+      "Binglu Wang",
+      "Daisy Ding",
+      "Xinyu Yang",
+      "Kailas Vodrahalli",
+      "Siyu He"
+    ],
+    "year": 2023,
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL",
+      "cs.HC"
+    ],
+    "abstract": "Expert feedback lays the foundation of rigorous research. However, the rapid growth of scholarly production and intricate knowledge specialization challenge the conventional scientific feedback mechanisms. High-quality peer reviews are increasingly difficult to obtain. Researchers who are more junior or from under-resourced settings have especially hard times getting timely feedback. With the breakthrough of large language models (LLM) such as GPT-4, there is growing interest in using LLMs to generate scientific feedback on research manuscripts. However, the utility of LLM-generated feedback has not been systematically studied. To address this gap, we created an automated pipeline using GPT-4 to provide comments on the full PDFs of scientific papers. We evaluated the quality of GPT-4's feedback through two large-scale studies. We first quantitatively compared GPT-4's generated feedback with human peer reviewer feedback in 15 Nature family journals (3,096 papers in total) and the ICLR machine learning conference (1,709 papers). The overlap in the points raised by GPT-4 and by human reviewers (average overlap 30.85% for Nature journals, 39.23% for ICLR) is comparable to the overlap between two human reviewers (average overlap 28.58% for Nature journals, 35.25% for ICLR). The overlap between GPT-4 and human reviewers is larger for the weaker papers. We then conducted a prospective user study with 308 researchers from 110 US institutions in the field of AI and computational biology to understand how researchers perceive feedback generated by our GPT-4 system on their own papers. Overall, more than half (57.4%) of the users found GPT-4 generated feedback helpful/very helpful and 82.4% found it more beneficial than feedback from at least some human reviewers. While our findings show that LLM-generated feedback can help researchers, we also identify several limitations.",
+    "pdf_url": "https://arxiv.org/pdf/2310.01783v1"
+  },
+  {
+    "id": "2404.04326",
+    "file": "2404.04326_zhou2024_hypothesis_generation_llm.pdf",
+    "title": "Hypothesis Generation with Large Language Models",
+    "authors": [
+      "Yangqiaoyu Zhou",
+      "Haokun Liu",
+      "Tejes Srivastava",
+      "Hongyuan Mei",
+      "Chenhao Tan"
+    ],
+    "year": 2024,
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.CY",
+      "cs.LG"
+    ],
+    "abstract": "Effective generation of novel hypotheses is instrumental to scientific progress. So far, researchers have been the main powerhouse behind hypothesis generation by painstaking data analysis and thinking (also known as the Eureka moment). In this paper, we examine the potential of large language models (LLMs) to generate hypotheses. We focus on hypothesis generation based on data (i.e., labeled examples). To enable LLMs to handle arbitrarily long contexts, we generate initial hypotheses from a small number of examples and then update them iteratively to improve the quality of hypotheses. Inspired by multi-armed bandits, we design a reward function to inform the exploitation-exploration tradeoff in the update process. Our algorithm is able to generate hypotheses that enable much better predictive performance than few-shot prompting in classification tasks, improving accuracy by 31.7% on a synthetic dataset and by 13.9%, 3.3% and, 24.9% on three real-world datasets. We also outperform supervised learning by 12.8% and 11.2% on two challenging real-world datasets. Furthermore, we find that the generated hypotheses not only corroborate human-verified theories but also uncover new insights for the tasks.",
+    "pdf_url": "https://arxiv.org/pdf/2404.04326v3"
+  }
+]

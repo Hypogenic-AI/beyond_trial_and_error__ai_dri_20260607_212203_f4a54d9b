@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "stages": {
+    "resource_finder": {
+      "success": true,
+      "skipped": true
+    },
+    "experiment_runner": {
+      "success": true,
+      "return_code": 0,
+      "elapsed_time": 952.0417363643646,
+      "log_file": "/workspaces/beyond_trial_and_error__ai_dri_20260607_212203_f4a54d9b/logs/execution_claude.log",
+      "transcript_file": "/workspaces/beyond_trial_and_error__ai_dri_20260607_212203_f4a54d9b/logs/execution_claude_transcript.jsonl"
+    }
+  },
+  "work_dir": "/workspaces/beyond_trial_and_error__ai_dri_20260607_212203_f4a54d9b"
+}

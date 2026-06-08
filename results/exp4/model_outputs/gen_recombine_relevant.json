@@ -1,0 +1,1122 @@
+[
+  {
+    "qid": 0,
+    "condition": "recombine_relevant",
+    "name": "First-Order Logical Representation",
+    "why": "Combining first-order logical representation with hierarchical tables allows for precise symbolic reasoning that captures complex hierarchical indexing and implicit relationships, improving numerical and semantic understanding.",
+    "raw": "NAME: First-Order Logical Representation\nWHY: Combining first-order logical representation with hierarchical tables allows for precise symbolic reasoning that captures complex hierarchical indexing and implicit relationships, improving numerical and semantic understanding."
+  },
+  {
+    "qid": 1,
+    "condition": "recombine_relevant",
+    "name": "Ontological Re-Engineering",
+    "why": "Ontological Re-Engineering can help structure the knowledge and relationships in a way that improves the model's ability to handle out-of-distribution data by ensuring consistency and coherence in the generated rationales.",
+    "raw": "NAME: Ontological Re-Engineering\nWHY: Ontological Re-Engineering can help structure the knowledge and relationships in a way that improves the model's ability to handle out-of-distribution data by ensuring consistency and coherence in the generated rationales."
+  },
+  {
+    "qid": 2,
+    "condition": "recombine_relevant",
+    "name": "Self-Reported Personality Traits",
+    "why": "Combining self-reported personality traits from user profiles with existing personality profiling models can enhance the accuracy and breadth of personality predictions, leveraging the rich but noisy data for improved model training and validation.",
+    "raw": "NAME: Self-Reported Personality Traits\nWHY: Combining self-reported personality traits from user profiles with existing personality profiling models can enhance the accuracy and breadth of personality predictions, leveraging the rich but noisy data for improved model training and validation."
+  },
+  {
+    "qid": 3,
+    "condition": "recombine_relevant",
+    "name": "Transfer Learning with Pretrained Models",
+    "why": "Leveraging pretrained models on large, diverse datasets can improve the accuracy of personality trait prediction by providing robust feature representations, even when training on smaller, noisy social media datasets.",
+    "raw": "NAME: Transfer Learning with Pretrained Models\nWHY: Leveraging pretrained models on large, diverse datasets can improve the accuracy of personality trait prediction by providing robust feature representations, even when training on smaller, noisy social media datasets."
+  },
+  {
+    "qid": 4,
+    "condition": "recombine_relevant",
+    "name": "Multi-modal emotion recognition",
+    "why": "Combining multi-modal emotion recognition integrates visual, auditory, and textual cues to better simulate human-like emotional perception and understanding.",
+    "raw": "NAME: Multi-modal emotion recognition\nWHY: Combining multi-modal emotion recognition integrates visual, auditory, and textual cues to better simulate human-like emotional perception and understanding."
+  },
+  {
+    "qid": 5,
+    "condition": "recombine_relevant",
+    "name": "Counterfactual Data Augmentation",
+    "why": "By generating counterfactual examples that challenge existing biases, the model can be trained to recognize and mitigate stereotypical responses, thereby improving the handling of biased prompts.",
+    "raw": "NAME: Counterfactual Data Augmentation\nWHY: By generating counterfactual examples that challenge existing biases, the model can be trained to recognize and mitigate stereotypical responses, thereby improving the handling of biased prompts."
+  },
+  {
+    "qid": 6,
+    "condition": "recombine_relevant",
+    "name": "Style Transfer Mechanism",
+    "why": "Incorporating a style transfer mechanism allows for targeted modification of text formality without the need for large-scale parallel training data, improving text formalization in text revision tasks.",
+    "raw": "NAME: Style Transfer Mechanism\nWHY: Incorporating a style transfer mechanism allows for targeted modification of text formality without the need for large-scale parallel training data, improving text formalization in text revision tasks."
+  },
+  {
+    "qid": 7,
+    "condition": "recombine_relevant",
+    "name": "Coarse-to-Fine Model",
+    "why": "Combining a coarse-to-fine model with existing PLM fine-tuning methods can progressively refine the model's understanding, leading to better performance on downstream tasks.",
+    "raw": "NAME: Coarse-to-Fine Model\nWHY: Combining a coarse-to-fine model with existing PLM fine-tuning methods can progressively refine the model's understanding, leading to better performance on downstream tasks."
+  },
+  {
+    "qid": 8,
+    "condition": "recombine_relevant",
+    "name": "Task-Oriented Word Embedding Method",
+    "why": "Combining this method ensures that the embeddings are optimized for specific downstream tasks, reducing overfitting to similarity tasks and improving overall model performance.",
+    "raw": "NAME: Task-Oriented Word Embedding Method\nWHY: Combining this method ensures that the embeddings are optimized for specific downstream tasks, reducing overfitting to similarity tasks and improving overall model performance."
+  },
+  {
+    "qid": 9,
+    "condition": "recombine_relevant",
+    "name": "Text-Enhanced CTC",
+    "why": "Combining text-only corpus with CTC through a text-enhanced approach allows the model to leverage abundant text data to improve phonetic and linguistic consistency, thereby enhancing domain adaptation in scenarios with limited audio-text pairs.",
+    "raw": "NAME: Text-Enhanced CTC\nWHY: Combining text-only corpus with CTC through a text-enhanced approach allows the model to leverage abundant text data to improve phonetic and linguistic consistency, thereby enhancing domain adaptation in scenarios with limited audio-text pairs."
+  },
+  {
+    "qid": 10,
+    "condition": "recombine_relevant",
+    "name": "Sentence-BERT",
+    "why": "Combining Sentence-BERT enables the model to capture sentence-level semantics, addressing the issue of internal representation conflicts within passages by generating more granular and coherent sentence representations.",
+    "raw": "NAME: Sentence-BERT\nWHY: Combining Sentence-BERT enables the model to capture sentence-level semantics, addressing the issue of internal representation conflicts within passages by generating more granular and coherent sentence representations."
+  },
+  {
+    "qid": 11,
+    "condition": "recombine_relevant",
+    "name": "Adversarial Dialogue Generation",
+    "why": "By using an adversarial network to generate incoherent dialogues, we can create more realistic and varied negative examples that better reflect the nuances of human-machine interactions, improving the quality of training data for conversation-level metrics.",
+    "raw": "NAME: Adversarial Dialogue Generation\nWHY: By using an adversarial network to generate incoherent dialogues, we can create more realistic and varied negative examples that better reflect the nuances of human-machine interactions, improving the quality of training data for conversation-level metrics."
+  },
+  {
+    "qid": 12,
+    "condition": "recombine_relevant",
+    "name": "Multimodal Pre-trained Transformer",
+    "why": "Combining a multimodal pre-trained transformer with existing NLU models enhances language understanding by integrating visual context, improving performance on visual-language tasks.",
+    "raw": "NAME: Multimodal Pre-trained Transformer\nWHY: Combining a multimodal pre-trained transformer with existing NLU models enhances language understanding by integrating visual context, improving performance on visual-language tasks."
+  },
+  {
+    "qid": 13,
+    "condition": "recombine_relevant",
+    "name": "Cross-Lingual Knowledge Transfer",
+    "why": "Combining this with multi-lingual BERT (mBERT) allows leveraging high-resource language data to improve QA performance in low-resource languages by transferring learned linguistic and semantic knowledge.",
+    "raw": "NAME: Cross-Lingual Knowledge Transfer\nWHY: Combining this with multi-lingual BERT (mBERT) allows leveraging high-resource language data to improve QA performance in low-resource languages by transferring learned linguistic and semantic knowledge."
+  },
+  {
+    "qid": 14,
+    "condition": "recombine_relevant",
+    "name": "Context-Aware Question Matching",
+    "why": "Combining it with question retrieval enhances the relevance of retrieved questions, improving QA performance while maintaining high inference speed.",
+    "raw": "NAME: Context-Aware Question Matching\nWHY: Combining it with question retrieval enhances the relevance of retrieved questions, improving QA performance while maintaining high inference speed."
+  },
+  {
+    "qid": 15,
+    "condition": "recombine_relevant",
+    "name": "Latent Entities Extraction (LEE)",
+    "why": "Combining LEE with the generative model can help align the optimization objective with the task by explicitly modeling and extracting latent entities, thereby reducing incorrect biases in the generative process.",
+    "raw": "NAME: Latent Entities Extraction (LEE)\nWHY: Combining LEE with the generative model can help align the optimization objective with the task by explicitly modeling and extracting latent entities, thereby reducing incorrect biases in the generative process."
+  },
+  {
+    "qid": 16,
+    "condition": "recombine_relevant",
+    "name": "Cross-Domain Sentiment Classification",
+    "why": "Combining it with the sentiment classifier enhances its ability to generalize and adapt to out-of-distribution examples by leveraging diverse training data from different domains.",
+    "raw": "NAME: Cross-Domain Sentiment Classification\nWHY: Combining it with the sentiment classifier enhances its ability to generalize and adapt to out-of-distribution examples by leveraging diverse training data from different domains."
+  },
+  {
+    "qid": 17,
+    "condition": "recombine_relevant",
+    "name": "High-Quality Dataset",
+    "why": "Combining a high-quality dataset with probing fine-tuned models allows for a more accurate and reliable analysis of how dataset size impacts the effectiveness of fine-tuning, thereby addressing the neglected aspect in current studies.",
+    "raw": "NAME: High-Quality Dataset\nWHY: Combining a high-quality dataset with probing fine-tuned models allows for a more accurate and reliable analysis of how dataset size impacts the effectiveness of fine-tuning, thereby addressing the neglected aspect in current studies."
+  },
+  {
+    "qid": 18,
+    "condition": "recombine_relevant",
+    "name": "Why-Question Answering",
+    "why": "Combining it solves the problem by specifically addressing the need for explanations that clarify the aims and evaluation criteria of feature highlighting methods.",
+    "raw": "NAME: Why-Question Answering\nWHY: Combining it solves the problem by specifically addressing the need for explanations that clarify the aims and evaluation criteria of feature highlighting methods."
+  },
+  {
+    "qid": 19,
+    "condition": "recombine_relevant",
+    "name": "Low-Resource Target Language Translation",
+    "why": "Combining this approach with the specific needs and concerns of Armenian can leverage limited data and resources to improve machine translation between English and Armenian.",
+    "raw": "NAME: Low-Resource Target Language Translation\nWHY: Combining this approach with the specific needs and concerns of Armenian can leverage limited data and resources to improve machine translation between English and Armenian."
+  },
+  {
+    "qid": 20,
+    "condition": "recombine_relevant",
+    "name": "Evidence-Based Fact Checking of Claims",
+    "why": "Combining this building block automates the verification process by using existing evidence to assess the veracity of claims, reducing the reliance on manual fact-checkers and efficiently handling the volume of misinformation.",
+    "raw": "NAME: Evidence-Based Fact Checking of Claims\nWHY: Combining this building block automates the verification process by using existing evidence to assess the veracity of claims, reducing the reliance on manual fact-checkers and efficiently handling the volume of misinformation."
+  },
+  {
+    "qid": 21,
+    "condition": "recombine_relevant",
+    "name": "Morpho-syntactic and Lexical Features",
+    "why": "Combining morpho-syntactic and lexical features captures both structural and contextual changes in word usage, enhancing the prediction of meaning shifts.",
+    "raw": "NAME: Morpho-syntactic and Lexical Features\nWHY: Combining morpho-syntactic and lexical features captures both structural and contextual changes in word usage, enhancing the prediction of meaning shifts."
+  },
+  {
+    "qid": 22,
+    "condition": "recombine_relevant",
+    "name": "Depression-Specific Annotated Corpus",
+    "why": "Combining a depression-specific annotated corpus with the existing text mining models can enhance the accuracy and sensitivity of detecting depression scales by providing contextually rich training data.",
+    "raw": "NAME: Depression-Specific Annotated Corpus\nWHY: Combining a depression-specific annotated corpus with the existing text mining models can enhance the accuracy and sensitivity of detecting depression scales by providing contextually rich training data."
+  },
+  {
+    "qid": 23,
+    "condition": "recombine_relevant",
+    "name": "Linked Data-Driven Question Answering",
+    "why": "Combining it with the retriever-reader framework allows for a unified interface to access and reason over both structured and unstructured data, enhancing answer reasoning.",
+    "raw": "NAME: Linked Data-Driven Question Answering\nWHY: Combining it with the retriever-reader framework allows for a unified interface to access and reason over both structured and unstructured data, enhancing answer reasoning."
+  },
+  {
+    "qid": 24,
+    "condition": "recombine_relevant",
+    "name": "Semantic Role Labeling of Implicit Arguments",
+    "why": "By identifying and labeling implicit arguments, this method can help uncover and mitigate hidden biases in argumentation, improving the intrinsic bias detection and reduction in computational argumentation systems.",
+    "raw": "NAME: Semantic Role Labeling of Implicit Arguments\nWHY: By identifying and labeling implicit arguments, this method can help uncover and mitigate hidden biases in argumentation, improving the intrinsic bias detection and reduction in computational argumentation systems."
+  },
+  {
+    "qid": 25,
+    "condition": "recombine_relevant",
+    "name": "Zero-Shot Abusive Language Detection",
+    "why": "Combining it solves the problem by enabling the identification of abusive comments without the need for labeled data, making it adaptable to new forms of abuse and rapidly changing contexts.",
+    "raw": "NAME: Zero-Shot Abusive Language Detection\nWHY: Combining it solves the problem by enabling the identification of abusive comments without the need for labeled data, making it adaptable to new forms of abuse and rapidly changing contexts."
+  },
+  {
+    "qid": 26,
+    "condition": "recombine_relevant",
+    "name": "Document-Level NLI Dataset",
+    "why": "Creating a document-level NLI dataset aligns the input granularity of NLI models with the requirements of inconsistency detection, improving their performance in this task.",
+    "raw": "NAME: Document-Level NLI Dataset\nWHY: Creating a document-level NLI dataset aligns the input granularity of NLI models with the requirements of inconsistency detection, improving their performance in this task."
+  },
+  {
+    "qid": 27,
+    "condition": "recombine_relevant",
+    "name": "Classification of Abusive Short-Texts",
+    "why": "Combining it with troll meme classification leverages existing models trained on identifying abusive and provocative language, enhancing the accuracy in detecting memes used for trolling.",
+    "raw": "NAME: Classification of Abusive Short-Texts\nWHY: Combining it with troll meme classification leverages existing models trained on identifying abusive and provocative language, enhancing the accuracy in detecting memes used for trolling."
+  },
+  {
+    "qid": 28,
+    "condition": "recombine_relevant",
+    "name": "Morpho-Semantic Lexical Rules (MSLRs)",
+    "why": "Combining MSLRs with subword segmentation can effectively capture the rich morphological structure of Shipibo-Konibo, addressing data sparsity by leveraging semantic and morphological patterns.",
+    "raw": "NAME: Morpho-Semantic Lexical Rules (MSLRs)\nWHY: Combining MSLRs with subword segmentation can effectively capture the rich morphological structure of Shipibo-Konibo, addressing data sparsity by leveraging semantic and morphological patterns."
+  },
+  {
+    "qid": 29,
+    "condition": "recombine_relevant",
+    "name": "Emotional Dialogue Exchange Patterns",
+    "why": "Combining emotional dialogue exchange patterns with existing dialogue systems enables the system to recognize and respond appropriately to the emotional state of the interlocutor, enhancing empathetic and comforting communication.",
+    "raw": "NAME: Emotional Dialogue Exchange Patterns\nWHY: Combining emotional dialogue exchange patterns with existing dialogue systems enables the system to recognize and respond appropriately to the emotional state of the interlocutor, enhancing empathetic and comforting communication."
+  },
+  {
+    "qid": 30,
+    "condition": "recombine_relevant",
+    "name": "Fine-grained question-answer features",
+    "why": "Combining fine-grained question-answer features enhances the classifier's ability to capture nuanced and comprehensive information in long-form answers, improving its accuracy and relevance.",
+    "raw": "NAME: Fine-grained question-answer features\nWHY: Combining fine-grained question-answer features enhances the classifier's ability to capture nuanced and comprehensive information in long-form answers, improving its accuracy and relevance."
+  },
+  {
+    "qid": 31,
+    "condition": "recombine_relevant",
+    "name": "Positional Attention Weights",
+    "why": "By dynamically adjusting attention weights to account for the position of source words, this mechanism can mitigate the position bias, ensuring that the model pays appropriate attention to all parts of the input, not just the front positions.",
+    "raw": "NAME: Positional Attention Weights\nWHY: By dynamically adjusting attention weights to account for the position of source words, this mechanism can mitigate the position bias, ensuring that the model pays appropriate attention to all parts of the input, not just the front positions."
+  },
+  {
+    "qid": 32,
+    "condition": "recombine_relevant",
+    "name": "Contrastive Learning",
+    "why": "Combining contrastive learning with pre-trained language models can enhance their ability to capture nuanced semantic relationships by distinguishing between similar and dissimilar contexts during pre-training.",
+    "raw": "NAME: Contrastive Learning\nWHY: Combining contrastive learning with pre-trained language models can enhance their ability to capture nuanced semantic relationships by distinguishing between similar and dissimilar contexts during pre-training."
+  },
+  {
+    "qid": 33,
+    "condition": "recombine_relevant",
+    "name": "Document-Level Relation Extraction (DRE)",
+    "why": "Combining DRE with coverage prediction enhances the selection of documents rich in relational tuples, improving the efficiency and effectiveness of relation extraction for knowledge base construction.",
+    "raw": "NAME: Document-Level Relation Extraction (DRE)\nWHY: Combining DRE with coverage prediction enhances the selection of documents rich in relational tuples, improving the efficiency and effectiveness of relation extraction for knowledge base construction."
+  },
+  {
+    "qid": 34,
+    "condition": "recombine_relevant",
+    "name": "Word Importance Scoring",
+    "why": "Integrating a word importance scoring mechanism, derived from natural language processing techniques, into caption evaluation metrics ensures that the relative significance of words in the transcript is considered, enhancing the meaningfulness and user preference alignment of the captions.",
+    "raw": "NAME: Word Importance Scoring\nWHY: Integrating a word importance scoring mechanism, derived from natural language processing techniques, into caption evaluation metrics ensures that the relative significance of words in the transcript is considered, enhancing the meaningfulness and user preference alignment of the captions."
+  },
+  {
+    "qid": 35,
+    "condition": "recombine_relevant",
+    "name": "Decoder-Only Pre-Training",
+    "why": "Combining decoder-only pre-training with code representation models ensures efficient and effective auto-regressive tasks, such as code completion, by leveraging the strengths of decoder architectures for sequential generation.",
+    "raw": "NAME: Decoder-Only Pre-Training\nWHY: Combining decoder-only pre-training with code representation models ensures efficient and effective auto-regressive tasks, such as code completion, by leveraging the strengths of decoder architectures for sequential generation."
+  },
+  {
+    "qid": 36,
+    "condition": "recombine_relevant",
+    "name": "Contextual Augmentation of Pretrained Language Models",
+    "why": "Contextual augmentation enhances the discriminative PLMs by providing additional context through prompt tuning, allowing them to better adapt to specific NLP tasks.",
+    "raw": "NAME: Contextual Augmentation of Pretrained Language Models\nWHY: Contextual augmentation enhances the discriminative PLMs by providing additional context through prompt tuning, allowing them to better adapt to specific NLP tasks."
+  },
+  {
+    "qid": 37,
+    "condition": "recombine_relevant",
+    "name": "Differential Quantization",
+    "why": "Differential Quantization reduces the communication overhead and computational requirements, making it feasible to use larger models in cross-device federated learning.",
+    "raw": "NAME: Differential Quantization\nWHY: Differential Quantization reduces the communication overhead and computational requirements, making it feasible to use larger models in cross-device federated learning."
+  },
+  {
+    "qid": 38,
+    "condition": "recombine_relevant",
+    "name": "Underlying Representation Constraints (URCs)",
+    "why": "By applying URCs, we can directly enforce constraints on the learned representations to ensure they are independent of sensitive attributes, thus simplifying the optimization process and reducing the need for complex adversarial mechanisms.",
+    "raw": "NAME: Underlying Representation Constraints (URCs)\nWHY: By applying URCs, we can directly enforce constraints on the learned representations to ensure they are independent of sensitive attributes, thus simplifying the optimization process and reducing the need for complex adversarial mechanisms."
+  },
+  {
+    "qid": 39,
+    "condition": "recombine_relevant",
+    "name": "Multi-Party Dialogue Modeling",
+    "why": "Combining it with existing empathetic dialogue generation models enables the system to handle the complexity of interactions and emotional dynamics in multi-party conversations, enhancing the nuanced understanding and appropriate response generation.",
+    "raw": "NAME: Multi-Party Dialogue Modeling\nWHY: Combining it with existing empathetic dialogue generation models enables the system to handle the complexity of interactions and emotional dynamics in multi-party conversations, enhancing the nuanced understanding and appropriate response generation."
+  },
+  {
+    "qid": 40,
+    "condition": "recombine_relevant",
+    "name": "Multi-Task Text Classification",
+    "why": "Combining it with graph neural networks enhances the model's ability to learn shared representations across multiple related tasks, improving generalization and performance in the inductive text classification setting.",
+    "raw": "NAME: Multi-Task Text Classification\nWHY: Combining it with graph neural networks enhances the model's ability to learn shared representations across multiple related tasks, improving generalization and performance in the inductive text classification setting."
+  },
+  {
+    "qid": 41,
+    "condition": "recombine_relevant",
+    "name": "Cross-lingual Transfer Learning",
+    "why": "Combining cross-lingual transfer learning with existing multilingual datasets can significantly expand the coverage of languages and improve the quality of dialogue entities by leveraging pre-trained models that generalize across languages.",
+    "raw": "NAME: Cross-lingual Transfer Learning\nWHY: Combining cross-lingual transfer learning with existing multilingual datasets can significantly expand the coverage of languages and improve the quality of dialogue entities by leveraging pre-trained models that generalize across languages."
+  },
+  {
+    "qid": 42,
+    "condition": "recombine_relevant",
+    "name": "High-Level Science Domain Inference Patterns",
+    "why": "Combining high-level science domain inference patterns with foundation models enhances their ability to understand and generate content specific to chemistry, improving their applicability and effectiveness in science and security applications.",
+    "raw": "NAME: High-Level Science Domain Inference Patterns\nWHY: Combining high-level science domain inference patterns with foundation models enhances their ability to understand and generate content specific to chemistry, improving their applicability and effectiveness in science and security applications."
+  },
+  {
+    "qid": 43,
+    "condition": "recombine_relevant",
+    "name": "Game-Specific Sentiment Lexicon",
+    "why": "Combining a game-specific sentiment lexicon with deep reinforcement learning can enhance the agent's understanding of the game environment, leading to more efficient exploration and better action selection.",
+    "raw": "NAME: Game-Specific Sentiment Lexicon\nWHY: Combining a game-specific sentiment lexicon with deep reinforcement learning can enhance the agent's understanding of the game environment, leading to more efficient exploration and better action selection."
+  },
+  {
+    "qid": 44,
+    "condition": "recombine_relevant",
+    "name": "Ethical Bias Mitigation Framework",
+    "why": "Combining it with existing AI tasks ensures that the development and deployment of these systems are guided by ethical principles, reducing adverse outcomes for marginalized groups.",
+    "raw": "NAME: Ethical Bias Mitigation Framework\nWHY: Combining it with existing AI tasks ensures that the development and deployment of these systems are guided by ethical principles, reducing adverse outcomes for marginalized groups."
+  },
+  {
+    "qid": 45,
+    "condition": "recombine_relevant",
+    "name": "Unified Data Augmentation Framework",
+    "why": "Combining a unified data augmentation framework allows for a standardized evaluation of various data augmentation methods, clarifying their impacts and facilitating the identification of the most effective techniques for NLP tasks.",
+    "raw": "NAME: Unified Data Augmentation Framework\nWHY: Combining a unified data augmentation framework allows for a standardized evaluation of various data augmentation methods, clarifying their impacts and facilitating the identification of the most effective techniques for NLP tasks."
+  },
+  {
+    "qid": 46,
+    "condition": "recombine_relevant",
+    "name": "User-Provided Helpfulness Assessment",
+    "why": "Incorporating user feedback on the helpfulness of explanations can guide the system to generate more personalized and relevant justifications, reducing noise and improving transparency.",
+    "raw": "NAME: User-Provided Helpfulness Assessment\nWHY: Incorporating user feedback on the helpfulness of explanations can guide the system to generate more personalized and relevant justifications, reducing noise and improving transparency."
+  },
+  {
+    "qid": 47,
+    "condition": "recombine_relevant",
+    "name": "Evidence-Based Fact Checking of Claims",
+    "why": "Combining evidence-based fact checking with domain-specific inference patterns can enhance the accuracy and reliability of verifying atomic and verifiable scientific claims.",
+    "raw": "NAME: Evidence-Based Fact Checking of Claims\nWHY: Combining evidence-based fact checking with domain-specific inference patterns can enhance the accuracy and reliability of verifying atomic and verifiable scientific claims."
+  },
+  {
+    "qid": 48,
+    "condition": "recombine_relevant",
+    "name": "Code Synonym Augmentation",
+    "why": "Incorporating code synonyms into the training data enriches the contextual understanding of medical terms, leading to more accurate and robust code representation learning.",
+    "raw": "NAME: Code Synonym Augmentation\nWHY: Incorporating code synonyms into the training data enriches the contextual understanding of medical terms, leading to more accurate and robust code representation learning."
+  },
+  {
+    "qid": 49,
+    "condition": "recombine_relevant",
+    "name": "Tutorial Question Generation",
+    "why": "Combining a tutorial question generation system with existing QA models enables the automatic creation of targeted questions that enhance students' narrative understanding, aligning with educational goals.",
+    "raw": "NAME: Tutorial Question Generation\nWHY: Combining a tutorial question generation system with existing QA models enables the automatic creation of targeted questions that enhance students' narrative understanding, aligning with educational goals."
+  },
+  {
+    "qid": 50,
+    "condition": "recombine_relevant",
+    "name": "Sign Language Recognition",
+    "why": "Combining sign language recognition with a multi-language dictionary allows for the automatic identification and translation of gestures, making it easier for learners to look up and understand sign language terms.",
+    "raw": "NAME: Sign Language Recognition\nWHY: Combining sign language recognition with a multi-language dictionary allows for the automatic identification and translation of gestures, making it easier for learners to look up and understand sign language terms."
+  },
+  {
+    "qid": 51,
+    "condition": "recombine_relevant",
+    "name": "Gesture Recognition Algorithm",
+    "why": "Integrating a gesture recognition algorithm enables the system to accurately identify and translate sign language gestures, facilitating an intuitive and accessible lookup process for sign language learners.",
+    "raw": "NAME: Gesture Recognition Algorithm\nWHY: Integrating a gesture recognition algorithm enables the system to accurately identify and translate sign language gestures, facilitating an intuitive and accessible lookup process for sign language learners."
+  },
+  {
+    "qid": 52,
+    "condition": "recombine_relevant",
+    "name": "Fine-Grained Translation Quality Assessment",
+    "why": "Combining this approach allows for detailed, task-specific evaluation of MT output, enabling more informed decisions and better quality management in LSPs' workflows.",
+    "raw": "NAME: Fine-Grained Translation Quality Assessment\nWHY: Combining this approach allows for detailed, task-specific evaluation of MT output, enabling more informed decisions and better quality management in LSPs' workflows."
+  },
+  {
+    "qid": 53,
+    "condition": "recombine_relevant",
+    "name": "Concept-to-Text Generation",
+    "why": "Concept-to-Text Generation can automatically convert structured health data into coherent and contextually relevant text, improving the efficiency and accuracy of health outcome generation without the need for manually designed prompts.",
+    "raw": "NAME: Concept-to-Text Generation\nWHY: Concept-to-Text Generation can automatically convert structured health data into coherent and contextually relevant text, improving the efficiency and accuracy of health outcome generation without the need for manually designed prompts."
+  },
+  {
+    "qid": 54,
+    "condition": "recombine_relevant",
+    "name": "Positional Encoding Adaptation",
+    "why": "Adapting positional encodings to dynamically align with the linguistic patterns of prompts enhances the model's ability to capture and utilize positional information, making the probing task more efficient and less reliant on manually designed templates.",
+    "raw": "NAME: Positional Encoding Adaptation\nWHY: Adapting positional encodings to dynamically align with the linguistic patterns of prompts enhances the model's ability to capture and utilize positional information, making the probing task more efficient and less reliant on manually designed templates."
+  },
+  {
+    "qid": 55,
+    "condition": "recombine_relevant",
+    "name": "Adaptive Ontology Modules",
+    "why": "Integrating adaptive ontology modules allows the OIE graph to dynamically adjust to the specific information types required by different tasks, enhancing its adaptability and effectiveness.",
+    "raw": "NAME: Adaptive Ontology Modules\nWHY: Integrating adaptive ontology modules allows the OIE graph to dynamically adjust to the specific information types required by different tasks, enhancing its adaptability and effectiveness."
+  },
+  {
+    "qid": 56,
+    "condition": "recombine_relevant",
+    "name": "Semi-Structured Data Parsing",
+    "why": "Combining a robust semi-structured data parsing mechanism with existing product question answering systems will enable the extraction and utilization of key-value pairs, lists, tables, and other semi-structured data, significantly enhancing the accuracy and comprehensiveness of answers.",
+    "raw": "NAME: Semi-Structured Data Parsing\nWHY: Combining a robust semi-structured data parsing mechanism with existing product question answering systems will enable the extraction and utilization of key-value pairs, lists, tables, and other semi-structured data, significantly enhancing the accuracy and comprehensiveness of answers."
+  },
+  {
+    "qid": 57,
+    "condition": "recombine_relevant",
+    "name": "Contextual News Environment Analysis",
+    "why": "Integrating this building block enables the detection system to consider the broader media and public attention context, helping to identify discrepancies between a news post and the prevailing narrative, which is crucial for spotting fake news designed to exploit popular events.",
+    "raw": "NAME: Contextual News Environment Analysis\nWHY: Integrating this building block enables the detection system to consider the broader media and public attention context, helping to identify discrepancies between a news post and the prevailing narrative, which is crucial for spotting fake news designed to exploit popular events."
+  },
+  {
+    "qid": 58,
+    "condition": "recombine_relevant",
+    "name": "End-to-End Automatic Speech Translation",
+    "why": "Combining this building block solves the problem by directly translating English speech into German, Japanese, and Chinese text in a single step, improving efficiency and reducing error propagation.",
+    "raw": "NAME: End-to-End Automatic Speech Translation\nWHY: Combining this building block solves the problem by directly translating English speech into German, Japanese, and Chinese text in a single step, improving efficiency and reducing error propagation."
+  },
+  {
+    "qid": 59,
+    "condition": "recombine_relevant",
+    "name": "Context-Aware Sentiment Analysis",
+    "why": "Combining context-aware sentiment analysis with existing moderation tools can more accurately identify and filter out homophobic content, improving the detection and mitigation of hate speech on social media platforms.",
+    "raw": "NAME: Context-Aware Sentiment Analysis\nWHY: Combining context-aware sentiment analysis with existing moderation tools can more accurately identify and filter out homophobic content, improving the detection and mitigation of hate speech on social media platforms."
+  },
+  {
+    "qid": 60,
+    "condition": "recombine_relevant",
+    "name": "Multilingual Transfer Learning",
+    "why": "Leveraging multilingual transfer learning can improve \"hope-speech\" detection in low-resource languages by utilizing pre-trained models that generalize across languages, thereby enhancing the detection of positive and supportive content.",
+    "raw": "NAME: Multilingual Transfer Learning\nWHY: Leveraging multilingual transfer learning can improve \"hope-speech\" detection in low-resource languages by utilizing pre-trained models that generalize across languages, thereby enhancing the detection of positive and supportive content."
+  },
+  {
+    "qid": 61,
+    "condition": "recombine_relevant",
+    "name": "Zero-Shot Relation Classification",
+    "why": "Combining zero-shot relation classification with CLIP's pre-trained vision-language capabilities can enhance its few-shot learning for VQA tasks by effectively understanding and reasoning about the relationships between visual elements and their textual descriptions.",
+    "raw": "NAME: Zero-Shot Relation Classification\nWHY: Combining zero-shot relation classification with CLIP's pre-trained vision-language capabilities can enhance its few-shot learning for VQA tasks by effectively understanding and reasoning about the relationships between visual elements and their textual descriptions."
+  },
+  {
+    "qid": 62,
+    "condition": "recombine_relevant",
+    "name": "Accented Speech Datasets",
+    "why": "Combining accented speech datasets with existing ASR models enhances the system's ability to recognize and adapt to regional language variations, improving accuracy for less-common languages and dialects.",
+    "raw": "NAME: Accented Speech Datasets\nWHY: Combining accented speech datasets with existing ASR models enhances the system's ability to recognize and adapt to regional language variations, improving accuracy for less-common languages and dialects."
+  },
+  {
+    "qid": 63,
+    "condition": "recombine_relevant",
+    "name": "Clinical Note Sentence Embeddings",
+    "why": "Combining this with transformer models enables the conversion of unstructured sentences into numerical vectors that can be directly used in quantitative analysis for large-scale studies.",
+    "raw": "NAME: Clinical Note Sentence Embeddings\nWHY: Combining this with transformer models enables the conversion of unstructured sentences into numerical vectors that can be directly used in quantitative analysis for large-scale studies."
+  },
+  {
+    "qid": 64,
+    "condition": "recombine_relevant",
+    "name": "Large-scale Pretrained Language Models",
+    "why": "Combining large-scale pretrained language models with targeted commonsense reasoning datasets enhances the model's ability to encode and predict commonsense knowledge, improving word prediction accuracy in contexts that require understanding of commonsense.",
+    "raw": "NAME: Large-scale Pretrained Language Models\nWHY: Combining large-scale pretrained language models with targeted commonsense reasoning datasets enhances the model's ability to encode and predict commonsense knowledge, improving word prediction accuracy in contexts that require understanding of commonsense."
+  },
+  {
+    "qid": 65,
+    "condition": "recombine_relevant",
+    "name": "Domain-Adaptive Resampling",
+    "why": "By combining domain-adaptive resampling techniques, we can balance the distribution of samples across different domains and classes, thereby improving the performance of the model in multi-domain imbalanced learning scenarios.",
+    "raw": "NAME: Domain-Adaptive Resampling\nWHY: By combining domain-adaptive resampling techniques, we can balance the distribution of samples across different domains and classes, thereby improving the performance of the model in multi-domain imbalanced learning scenarios."
+  },
+  {
+    "qid": 66,
+    "condition": "recombine_relevant",
+    "name": "Cross-lingual Sentence Similarity Scores",
+    "why": "Combining cross-lingual sentence similarity scores with existing methods enhances the precision of aligning parallel sentences by accurately measuring the semantic similarity across languages.",
+    "raw": "NAME: Cross-lingual Sentence Similarity Scores\nWHY: Combining cross-lingual sentence similarity scores with existing methods enhances the precision of aligning parallel sentences by accurately measuring the semantic similarity across languages."
+  },
+  {
+    "qid": 67,
+    "condition": "recombine_relevant",
+    "name": "Unsupervised Text Segmentation Algorithm",
+    "why": "Combining it with a neural language model can enable simultaneous text segmentation and word discovery in open-domain Chinese texts by leveraging context-aware representations.",
+    "raw": "NAME: Unsupervised Text Segmentation Algorithm\nWHY: Combining it with a neural language model can enable simultaneous text segmentation and word discovery in open-domain Chinese texts by leveraging context-aware representations."
+  },
+  {
+    "qid": 68,
+    "condition": "recombine_relevant",
+    "name": "Natural Language Inference",
+    "why": "Combining natural language inference can help filter out spurious correlations by ensuring that the model learns from logical relationships and contextually relevant information.",
+    "raw": "NAME: Natural Language Inference\nWHY: Combining natural language inference can help filter out spurious correlations by ensuring that the model learns from logical relationships and contextually relevant information."
+  },
+  {
+    "qid": 69,
+    "condition": "recombine_relevant",
+    "name": "Multi-level Annotated Corpus",
+    "why": "Combining a multi-level annotated corpus of scientific papers with NLI models allows for the training of algorithms that can better understand and represent variables based on their defining context, thereby improving the interpretation of mathematical knowledge in natural language.",
+    "raw": "NAME: Multi-level Annotated Corpus\nWHY: Combining a multi-level annotated corpus of scientific papers with NLI models allows for the training of algorithms that can better understand and represent variables based on their defining context, thereby improving the interpretation of mathematical knowledge in natural language."
+  },
+  {
+    "qid": 70,
+    "condition": "recombine_relevant",
+    "name": "Story Ending Generation",
+    "why": "Combining it with a story comprehension model can enhance the system's ability to generate coherent and emotionally resonant endings, improving story completion.",
+    "raw": "NAME: Story Ending Generation\nWHY: Combining it with a story comprehension model can enhance the system's ability to generate coherent and emotionally resonant endings, improving story completion."
+  },
+  {
+    "qid": 71,
+    "condition": "recombine_relevant",
+    "name": "German-Specific MT Quality Metrics",
+    "why": "Combining this with existing machine translation models allows for more accurate evaluation and improvement of German MT outputs by specifically addressing language-specific nuances and errors.",
+    "raw": "NAME: German-Specific MT Quality Metrics\nWHY: Combining this with existing machine translation models allows for more accurate evaluation and improvement of German MT outputs by specifically addressing language-specific nuances and errors."
+  },
+  {
+    "qid": 72,
+    "condition": "recombine_relevant",
+    "name": "Legal-decision corpora",
+    "why": "Combining legal-decision corpora with state bills enables the analysis and improvement of legislative processes by providing historical context and precedents that inform policy formation.",
+    "raw": "NAME: Legal-decision corpora\nWHY: Combining legal-decision corpora with state bills enables the analysis and improvement of legislative processes by providing historical context and precedents that inform policy formation."
+  },
+  {
+    "qid": 73,
+    "condition": "recombine_relevant",
+    "name": "Multi-Instance Learning",
+    "why": "Multi-Instance Learning can help reduce false negatives by considering multiple instances of the same entity across different contexts, thus improving the robustness of the multi-class classifier under distant supervision.",
+    "raw": "NAME: Multi-Instance Learning\nWHY: Multi-Instance Learning can help reduce false negatives by considering multiple instances of the same entity across different contexts, thus improving the robustness of the multi-class classifier under distant supervision."
+  },
+  {
+    "qid": 74,
+    "condition": "recombine_relevant",
+    "name": "Adaptive Quantization Schemes",
+    "why": "Adaptive quantization schemes adjust the quantization levels based on the dynamic range of the weights, thus preserving the varied distribution and reducing the impact of homogeneous word embeddings in generative tasks.",
+    "raw": "NAME: Adaptive Quantization Schemes\nWHY: Adaptive quantization schemes adjust the quantization levels based on the dynamic range of the weights, thus preserving the varied distribution and reducing the impact of homogeneous word embeddings in generative tasks."
+  },
+  {
+    "qid": 75,
+    "condition": "recombine_relevant",
+    "name": "Corpus of Comments",
+    "why": "Combining a corpus of comments with natural language processing techniques enables the extraction of patterns and insights, improving the handling and management of comments in collaborative documents.",
+    "raw": "NAME: Corpus of Comments\nWHY: Combining a corpus of comments with natural language processing techniques enables the extraction of patterns and insights, improving the handling and management of comments in collaborative documents."
+  },
+  {
+    "qid": 76,
+    "condition": "recombine_relevant",
+    "name": "Context-Aware Discriminative Phrase Selection",
+    "why": "Combining it enhances phrase representations by capturing context-specific importance, improving topic mining accuracy.",
+    "raw": "NAME: Context-Aware Discriminative Phrase Selection\nWHY: Combining it enhances phrase representations by capturing context-specific importance, improving topic mining accuracy."
+  },
+  {
+    "qid": 77,
+    "condition": "recombine_relevant",
+    "name": "Disfluency-Preserving ASR",
+    "why": "Combining this building block with speech transcripts preserves disfluencies, enabling the analysis of verbal disfluencies for predictive models of dementia while maintaining the integrity of the speech data.",
+    "raw": "NAME: Disfluency-Preserving ASR\nWHY: Combining this building block with speech transcripts preserves disfluencies, enabling the analysis of verbal disfluencies for predictive models of dementia while maintaining the integrity of the speech data."
+  },
+  {
+    "qid": 78,
+    "condition": "recombine_relevant",
+    "name": "Adaptive Clustering Mechanism",
+    "why": "Combining an adaptive clustering mechanism with the transformer allows for dynamic and task-specific word selection, improving the effectiveness of sparse patterns by integrating the clustering process directly into the training.",
+    "raw": "NAME: Adaptive Clustering Mechanism\nWHY: Combining an adaptive clustering mechanism with the transformer allows for dynamic and task-specific word selection, improving the effectiveness of sparse patterns by integrating the clustering process directly into the training."
+  },
+  {
+    "qid": 79,
+    "condition": "recombine_relevant",
+    "name": "Fairness-Aware Knowledge Distillation",
+    "why": "Combining fairness constraints with knowledge distillation ensures that the distilled model not only retains the performance of the teacher model but also mitigates biases, such as gender stereotypes in gender-neutral professions.",
+    "raw": "NAME: Fairness-Aware Knowledge Distillation\nWHY: Combining fairness constraints with knowledge distillation ensures that the distilled model not only retains the performance of the teacher model but also mitigates biases, such as gender stereotypes in gender-neutral professions."
+  },
+  {
+    "qid": 80,
+    "condition": "recombine_relevant",
+    "name": "Domain-Specific Pre-Training",
+    "why": "Pre-training on domain-specific mental health corpora enhances the model's ability to understand and assess mental health-related language, improving performance on human-level NLP tasks.",
+    "raw": "NAME: Domain-Specific Pre-Training\nWHY: Pre-training on domain-specific mental health corpora enhances the model's ability to understand and assess mental health-related language, improving performance on human-level NLP tasks."
+  },
+  {
+    "qid": 81,
+    "condition": "recombine_relevant",
+    "name": "Fairness-aware AI models",
+    "why": "Combining fairness-aware AI models ensures that the assistive technologies are designed to minimize and mitigate biases, thereby promoting equitable and unbiased support for users with sensory disabilities.",
+    "raw": "NAME: Fairness-aware AI models\nWHY: Combining fairness-aware AI models ensures that the assistive technologies are designed to minimize and mitigate biases, thereby promoting equitable and unbiased support for users with sensory disabilities."
+  },
+  {
+    "qid": 82,
+    "condition": "recombine_relevant",
+    "name": "Cross-Lingual Sentiment Analysis Tool",
+    "why": "Combining this tool with code-switched data allows for effective sentiment analysis by leveraging pre-trained models that understand multiple languages and their interactions, thus addressing the irregularities in sentence structuring and ordering.",
+    "raw": "NAME: Cross-Lingual Sentiment Analysis Tool\nWHY: Combining this tool with code-switched data allows for effective sentiment analysis by leveraging pre-trained models that understand multiple languages and their interactions, thus addressing the irregularities in sentence structuring and ordering."
+  },
+  {
+    "qid": 83,
+    "condition": "recombine_relevant",
+    "name": "Enhanced Language Representation Model (ERNIE)",
+    "why": "Combining ERNIE with the ELM architecture enhances the model's ability to understand and process code-switched languages, improving sentiment analysis by capturing complex linguistic patterns and irregularities.",
+    "raw": "NAME: Enhanced Language Representation Model (ERNIE)\nWHY: Combining ERNIE with the ELM architecture enhances the model's ability to understand and process code-switched languages, improving sentiment analysis by capturing complex linguistic patterns and irregularities."
+  },
+  {
+    "qid": 84,
+    "condition": "recombine_relevant",
+    "name": "Incremental Knowledge Graph Embedding",
+    "why": "Incremental Knowledge Graph Embedding allows for the dynamic updating and refinement of embeddings as new data is added, reducing memory costs and improving the efficiency of optimization gradients in large-scale KGs.",
+    "raw": "NAME: Incremental Knowledge Graph Embedding\nWHY: Incremental Knowledge Graph Embedding allows for the dynamic updating and refinement of embeddings as new data is added, reducing memory costs and improving the efficiency of optimization gradients in large-scale KGs."
+  },
+  {
+    "qid": 85,
+    "condition": "recombine_relevant",
+    "name": "Secure Multi-Party Computation (SMPC)",
+    "why": "Combining SMPC with homomorphic encryption allows for efficient and secure computation on encrypted data, enabling privacy-preserving inference of transformer models without exposing plaintext user data.",
+    "raw": "NAME: Secure Multi-Party Computation (SMPC)\nWHY: Combining SMPC with homomorphic encryption allows for efficient and secure computation on encrypted data, enabling privacy-preserving inference of transformer models without exposing plaintext user data."
+  },
+  {
+    "qid": 86,
+    "condition": "recombine_relevant",
+    "name": "Secure Multi-Party Computation",
+    "why": "Combining Secure Multi-Party Computation with transformer models allows for privacy-preserving inference by distributing the computation across multiple parties without revealing the plaintext data, thus enabling secure and efficient processing of sensitive information.",
+    "raw": "NAME: Secure Multi-Party Computation\nWHY: Combining Secure Multi-Party Computation with transformer models allows for privacy-preserving inference by distributing the computation across multiple parties without revealing the plaintext data, thus enabling secure and efficient processing of sensitive information."
+  },
+  {
+    "qid": 87,
+    "condition": "recombine_relevant",
+    "name": "End-to-End Speech Translation",
+    "why": "Combining this with simultaneous processing techniques allows real-time translation without the need for explicit transcription, improving latency and fluency in the simultaneous speech translation task.",
+    "raw": "NAME: End-to-End Speech Translation\nWHY: Combining this with simultaneous processing techniques allows real-time translation without the need for explicit transcription, improving latency and fluency in the simultaneous speech translation task."
+  },
+  {
+    "qid": 88,
+    "condition": "recombine_relevant",
+    "name": "Fine-grained Opinion Extraction",
+    "why": "Combining fine-grained opinion extraction with a single-document summarizer allows for the precise identification and aggregation of key opinion components, enhancing the representativeness of the generated summaries.",
+    "raw": "NAME: Fine-grained Opinion Extraction\nWHY: Combining fine-grained opinion extraction with a single-document summarizer allows for the precise identification and aggregation of key opinion components, enhancing the representativeness of the generated summaries."
+  },
+  {
+    "qid": 89,
+    "condition": "recombine_relevant",
+    "name": "Low-resource universal dependency parsing",
+    "why": "Combining this approach with a small treebank from a closely related language can leverage transfer learning to improve dependency parsing accuracy in low-resource settings.",
+    "raw": "NAME: Low-resource universal dependency parsing\nWHY: Combining this approach with a small treebank from a closely related language can leverage transfer learning to improve dependency parsing accuracy in low-resource settings."
+  },
+  {
+    "qid": 90,
+    "condition": "recombine_relevant",
+    "name": "Contextualized Embeddings",
+    "why": "Combining contextualized embeddings with existing hate speech detection models can help capture the nuanced meaning of words in context, reducing false positives when minority group mentions are benign.",
+    "raw": "NAME: Contextualized Embeddings\nWHY: Combining contextualized embeddings with existing hate speech detection models can help capture the nuanced meaning of words in context, reducing false positives when minority group mentions are benign."
+  },
+  {
+    "qid": 91,
+    "condition": "recombine_relevant",
+    "name": "Text-to-SQL Parsing",
+    "why": "Combining text-to-SQL parsing with the NLI task allows for the automatic generation of SQL queries that can perform numerical operations like counting, thereby improving the model's ability to handle numerical inferences in semi-structured tables.",
+    "raw": "NAME: Text-to-SQL Parsing\nWHY: Combining text-to-SQL parsing with the NLI task allows for the automatic generation of SQL queries that can perform numerical operations like counting, thereby improving the model's ability to handle numerical inferences in semi-structured tables."
+  },
+  {
+    "qid": 92,
+    "condition": "recombine_relevant",
+    "name": "Graph Neural Networks",
+    "why": "Graph Neural Networks can model the interactions between mentions in a document as a graph, enabling the model to capture complex dependencies beyond simple pair-wise decisions, thus improving coreference resolution.",
+    "raw": "NAME: Graph Neural Networks\nWHY: Graph Neural Networks can model the interactions between mentions in a document as a graph, enabling the model to capture complex dependencies beyond simple pair-wise decisions, thus improving coreference resolution."
+  },
+  {
+    "qid": 93,
+    "condition": "recombine_relevant",
+    "name": "Multi-Domain Semantic Interpretation",
+    "why": "Combining multi-domain semantic interpretation with commonsense transformers enhances the coverage and expressive diversity of the knowledge graphs, leading to improved representation quality and more robust commonsense inference.",
+    "raw": "NAME: Multi-Domain Semantic Interpretation\nWHY: Combining multi-domain semantic interpretation with commonsense transformers enhances the coverage and expressive diversity of the knowledge graphs, leading to improved representation quality and more robust commonsense inference."
+  },
+  {
+    "qid": 94,
+    "condition": "recombine_relevant",
+    "name": "Detecting the Negation Scope",
+    "why": "Combining this with transformer models can help them accurately identify and process the scope of negation, improving their ability to reason with negation as studied in developmental psychology.",
+    "raw": "NAME: Detecting the Negation Scope\nWHY: Combining this with transformer models can help them accurately identify and process the scope of negation, improving their ability to reason with negation as studied in developmental psychology."
+  },
+  {
+    "qid": 95,
+    "condition": "recombine_relevant",
+    "name": "Document-Level Neural Machine Translation",
+    "why": "Combining it with MWEs allows the model to leverage context beyond sentence boundaries, improving the handling of multi-word expressions and thus enhancing translation accuracy.",
+    "raw": "NAME: Document-Level Neural Machine Translation\nWHY: Combining it with MWEs allows the model to leverage context beyond sentence boundaries, improving the handling of multi-word expressions and thus enhancing translation accuracy."
+  },
+  {
+    "qid": 96,
+    "condition": "recombine_relevant",
+    "name": "Cross-Domain Answer Selection",
+    "why": "Combining cross-domain answer selection leverages its ability to handle diverse and heterogeneous sources, improving evidence selection by effectively ranking and selecting relevant information from varied web product page content.",
+    "raw": "NAME: Cross-Domain Answer Selection\nWHY: Combining cross-domain answer selection leverages its ability to handle diverse and heterogeneous sources, improving evidence selection by effectively ranking and selecting relevant information from varied web product page content."
+  },
+  {
+    "qid": 97,
+    "condition": "recombine_relevant",
+    "name": "Multi-Source Fusion Network",
+    "why": "Combining it solves the problem by integrating information from diverse sources, enabling coherent answer generation through effective evidence ranking and source selection.",
+    "raw": "NAME: Multi-Source Fusion Network\nWHY: Combining it solves the problem by integrating information from diverse sources, enabling coherent answer generation through effective evidence ranking and source selection."
+  },
+  {
+    "qid": 98,
+    "condition": "recombine_relevant",
+    "name": "BERT for Sentiment Analysis",
+    "why": "Combining BERT's deep contextual understanding with sentiment analysis enhances the vectorization of comments, effectively capturing nuanced homophobia/transphobia in social media texts.",
+    "raw": "NAME: BERT for Sentiment Analysis\nWHY: Combining BERT's deep contextual understanding with sentiment analysis enhances the vectorization of comments, effectively capturing nuanced homophobia/transphobia in social media texts."
+  },
+  {
+    "qid": 99,
+    "condition": "recombine_relevant",
+    "name": "Diverse Entity Sampling",
+    "why": "By incorporating a mechanism that samples a diverse set of entities, including rare ones, during the retrieval process, it mitigates the bias towards popular entities and improves the recall of rare entities for ambiguous mentions.",
+    "raw": "NAME: Diverse Entity Sampling\nWHY: By incorporating a mechanism that samples a diverse set of entities, including rare ones, during the retrieval process, it mitigates the bias towards popular entities and improves the recall of rare entities for ambiguous mentions."
+  },
+  {
+    "qid": 100,
+    "condition": "recombine_relevant",
+    "name": "Context-Aware Abusive Language Detection",
+    "why": "Combining context-aware models with existing abusive language detection techniques can better identify and filter out abusive content by understanding the nuanced social and cultural contexts in which the language is used.",
+    "raw": "NAME: Context-Aware Abusive Language Detection\nWHY: Combining context-aware models with existing abusive language detection techniques can better identify and filter out abusive content by understanding the nuanced social and cultural contexts in which the language is used."
+  },
+  {
+    "qid": 101,
+    "condition": "recombine_relevant",
+    "name": "Semi-Supervised Short Text Classification",
+    "why": "Combining it with pre-trained models like BERT leverages unlabeled data to improve classification performance in data-scarce scenarios.",
+    "raw": "NAME: Semi-Supervised Short Text Classification\nWHY: Combining it with pre-trained models like BERT leverages unlabeled data to improve classification performance in data-scarce scenarios."
+  },
+  {
+    "qid": 102,
+    "condition": "recombine_relevant",
+    "name": "Multi-Domain Text Classification (MDTC)",
+    "why": "Combining MDTC with pre-trained models like BERT leverages shared knowledge across domains to improve performance on topical classification tasks with limited labeled data.",
+    "raw": "NAME: Multi-Domain Text Classification (MDTC)\nWHY: Combining MDTC with pre-trained models like BERT leverages shared knowledge across domains to improve performance on topical classification tasks with limited labeled data."
+  },
+  {
+    "qid": 103,
+    "condition": "recombine_relevant",
+    "name": "Creative Text Augmentation",
+    "why": "Combining Creative Text Augmentation with PEMT enhances the ability to generate diverse and contextually appropriate translations, improving the creative quality of post-edited outputs.",
+    "raw": "NAME: Creative Text Augmentation\nWHY: Combining Creative Text Augmentation with PEMT enhances the ability to generate diverse and contextually appropriate translations, improving the creative quality of post-edited outputs."
+  },
+  {
+    "qid": 104,
+    "condition": "recombine_relevant",
+    "name": "Automated Entity Type Representation (AutoETER)",
+    "why": "Combining AutoETER with fine-grained entity typing leverages automated feature extraction to reduce the need for large amounts of manually labeled data, especially in low-resource languages.",
+    "raw": "NAME: Automated Entity Type Representation (AutoETER)\nWHY: Combining AutoETER with fine-grained entity typing leverages automated feature extraction to reduce the need for large amounts of manually labeled data, especially in low-resource languages."
+  },
+  {
+    "qid": 105,
+    "condition": "recombine_relevant",
+    "name": "Aggregated Semantic Matching (ASM)",
+    "why": "Combining ASM with the existing models like BERT allows for the integration of different levels of matching granularity, effectively handling both keyword and intent matching in text semantic tasks.",
+    "raw": "NAME: Aggregated Semantic Matching (ASM)\nWHY: Combining ASM with the existing models like BERT allows for the integration of different levels of matching granularity, effectively handling both keyword and intent matching in text semantic tasks."
+  },
+  {
+    "qid": 106,
+    "condition": "recombine_relevant",
+    "name": "Semi-Supervised Training Approach",
+    "why": "Combining it with data augmentation techniques can effectively leverage large amounts of unlabeled data to improve the quality and quantity of labeled training data.",
+    "raw": "NAME: Semi-Supervised Training Approach\nWHY: Combining it with data augmentation techniques can effectively leverage large amounts of unlabeled data to improve the quality and quantity of labeled training data."
+  },
+  {
+    "qid": 107,
+    "condition": "recombine_relevant",
+    "name": "Hierarchical Attention Mechanism",
+    "why": "Combining it with pretrained language models allows for efficient processing and summarization of long input dialogues by focusing on relevant segments.",
+    "raw": "NAME: Hierarchical Attention Mechanism\nWHY: Combining it with pretrained language models allows for efficient processing and summarization of long input dialogues by focusing on relevant segments."
+  },
+  {
+    "qid": 108,
+    "condition": "recombine_relevant",
+    "name": "Transformer XLM-R",
+    "why": "Integrating the pre-trained cross-lingual language model XLM-R into the Transformer architecture enables the NMT model to effectively leverage bidirectional global context, enhancing translation accuracy.",
+    "raw": "NAME: Transformer XLM-R\nWHY: Integrating the pre-trained cross-lingual language model XLM-R into the Transformer architecture enables the NMT model to effectively leverage bidirectional global context, enhancing translation accuracy."
+  },
+  {
+    "qid": 109,
+    "condition": "recombine_relevant",
+    "name": "Domain-Specific Query Translation",
+    "why": "By translating queries into a domain-specific language, we can optimize the transformer's query strategy, reducing runtime overhead and enhancing text classification efficiency.",
+    "raw": "NAME: Domain-Specific Query Translation\nWHY: By translating queries into a domain-specific language, we can optimize the transformer's query strategy, reducing runtime overhead and enhancing text classification efficiency."
+  },
+  {
+    "qid": 110,
+    "condition": "recombine_relevant",
+    "name": "Adaptive Textual Data Augmentation",
+    "why": "Combining adaptive textual data augmentation with downstream tasks allows the system to dynamically generate and select the most relevant augmented data, optimizing the training process and reducing overfitting.",
+    "raw": "NAME: Adaptive Textual Data Augmentation\nWHY: Combining adaptive textual data augmentation with downstream tasks allows the system to dynamically generate and select the most relevant augmented data, optimizing the training process and reducing overfitting."
+  },
+  {
+    "qid": 111,
+    "condition": "recombine_relevant",
+    "name": "Adaptive Queue Length",
+    "why": "Adjusting the queue length dynamically based on the model's performance can optimize the balance between positive and negative samples, thereby improving the effectiveness of contrastive learning.",
+    "raw": "NAME: Adaptive Queue Length\nWHY: Adjusting the queue length dynamically based on the model's performance can optimize the balance between positive and negative samples, thereby improving the effectiveness of contrastive learning."
+  },
+  {
+    "qid": 112,
+    "condition": "recombine_relevant",
+    "name": "General-purpose sentence embeddings",
+    "why": "Combining general-purpose sentence embeddings with static word embeddings can capture broader contextual information, improving the generalization of bilexical co-occurrence probabilities.",
+    "raw": "NAME: General-purpose sentence embeddings\nWHY: Combining general-purpose sentence embeddings with static word embeddings can capture broader contextual information, improving the generalization of bilexical co-occurrence probabilities."
+  },
+  {
+    "qid": 113,
+    "condition": "recombine_relevant",
+    "name": "Adversarial Training",
+    "why": "Adversarial training enhances the model's robustness by explicitly incorporating variations and perturbations in named entities, thereby improving generalization to out-of-distribution examples.",
+    "raw": "NAME: Adversarial Training\nWHY: Adversarial training enhances the model's robustness by explicitly incorporating variations and perturbations in named entities, thereby improving generalization to out-of-distribution examples."
+  },
+  {
+    "qid": 114,
+    "condition": "recombine_relevant",
+    "name": "Pre-trained Multilingual Language Models",
+    "why": "Combining pre-trained multilingual language models with multilingual NMT can improve the model's ability to understand and generate text across different language pairs by leveraging rich pre-trained representations.",
+    "raw": "NAME: Pre-trained Multilingual Language Models\nWHY: Combining pre-trained multilingual language models with multilingual NMT can improve the model's ability to understand and generate text across different language pairs by leveraging rich pre-trained representations."
+  },
+  {
+    "qid": 115,
+    "condition": "recombine_relevant",
+    "name": "Sentence-Level Edit Detection",
+    "why": "Combining sentence-level edit detection with existing methods can identify subtle manipulations in news articles by pinpointing specific changes that deviate from the original text.",
+    "raw": "NAME: Sentence-Level Edit Detection\nWHY: Combining sentence-level edit detection with existing methods can identify subtle manipulations in news articles by pinpointing specific changes that deviate from the original text."
+  },
+  {
+    "qid": 116,
+    "condition": "recombine_relevant",
+    "name": "Self-Supervised Learning",
+    "why": "Self-Supervised Learning can leverage large amounts of unannotated dialog data to train evaluation metrics, reducing the reliance on costly human annotations and improving the scalability and accuracy of automatic dialog evaluation.",
+    "raw": "NAME: Self-Supervised Learning\nWHY: Self-Supervised Learning can leverage large amounts of unannotated dialog data to train evaluation metrics, reducing the reliance on costly human annotations and improving the scalability and accuracy of automatic dialog evaluation."
+  },
+  {
+    "qid": 117,
+    "condition": "recombine_relevant",
+    "name": "Cross-lingual Contextualized Word Embeddings",
+    "why": "Combining this with XLM-R enhances its ability to capture both static and contextual information, improving cross-lingual transfer and alignment.",
+    "raw": "NAME: Cross-lingual Contextualized Word Embeddings\nWHY: Combining this with XLM-R enhances its ability to capture both static and contextual information, improving cross-lingual transfer and alignment."
+  },
+  {
+    "qid": 118,
+    "condition": "recombine_relevant",
+    "name": "Image Caption Generation",
+    "why": "Combining image caption generation with e-commerce product copywriting can enhance the textual descriptions by leveraging visual features to highlight unique product characteristics, thus improving user engagement and purchase likelihood.",
+    "raw": "NAME: Image Caption Generation\nWHY: Combining image caption generation with e-commerce product copywriting can enhance the textual descriptions by leveraging visual features to highlight unique product characteristics, thus improving user engagement and purchase likelihood."
+  },
+  {
+    "qid": 119,
+    "condition": "recombine_relevant",
+    "name": "Image Paragraph Captioning (IMAP)",
+    "why": "Combining IMAP with product data allows for the generation of detailed and contextually rich product descriptions that enhance user engagement and purchase likelihood.",
+    "raw": "NAME: Image Paragraph Captioning (IMAP)\nWHY: Combining IMAP with product data allows for the generation of detailed and contextually rich product descriptions that enhance user engagement and purchase likelihood."
+  },
+  {
+    "qid": 120,
+    "condition": "recombine_relevant",
+    "name": "Sentence-Level Adaptation",
+    "why": "Combining sentence-level adaptation with prompting algorithms customizes the complexity and structure of instructions, making them easier for language models to follow.",
+    "raw": "NAME: Sentence-Level Adaptation\nWHY: Combining sentence-level adaptation with prompting algorithms customizes the complexity and structure of instructions, making them easier for language models to follow."
+  },
+  {
+    "qid": 121,
+    "condition": "recombine_relevant",
+    "name": "Domain-Adaptive Attention Mechanism",
+    "why": "Combining it enables the model to focus on domain-specific features, improving out-of-domain performance by learning domain-related contextualized representations.",
+    "raw": "NAME: Domain-Adaptive Attention Mechanism\nWHY: Combining it enables the model to focus on domain-specific features, improving out-of-domain performance by learning domain-related contextualized representations."
+  },
+  {
+    "qid": 122,
+    "condition": "recombine_relevant",
+    "name": "Fact-Verification Module",
+    "why": "Integrating a fact-verification module with the LFQA system ensures that generated answers are cross-checked against reliable sources, reducing hallucination and improving faithfulness.",
+    "raw": "NAME: Fact-Verification Module\nWHY: Integrating a fact-verification module with the LFQA system ensures that generated answers are cross-checked against reliable sources, reducing hallucination and improving faithfulness."
+  },
+  {
+    "qid": 123,
+    "condition": "recombine_relevant",
+    "name": "Semi-supervised semantic parsing",
+    "why": "Combining semi-supervised semantic parsing with substructure distribution projection can generate more accurate and contextually relevant soft silver labels by leveraging both labeled and unlabeled data to refine the projection.",
+    "raw": "NAME: Semi-supervised semantic parsing\nWHY: Combining semi-supervised semantic parsing with substructure distribution projection can generate more accurate and contextually relevant soft silver labels by leveraging both labeled and unlabeled data to refine the projection."
+  },
+  {
+    "qid": 124,
+    "condition": "recombine_relevant",
+    "name": "Temperature Scaling",
+    "why": "Temperature scaling adjusts the logits of the model to produce better-calibrated probabilities without significantly impacting classification accuracy.",
+    "raw": "NAME: Temperature Scaling\nWHY: Temperature scaling adjusts the logits of the model to produce better-calibrated probabilities without significantly impacting classification accuracy."
+  },
+  {
+    "qid": 125,
+    "condition": "recombine_relevant",
+    "name": "Fine-Grained Interest Matching",
+    "why": "Fine-Grained Interest Matching can enhance the alignment between visual and textual features by identifying and focusing on specific, relevant regions in medical images and corresponding text segments, improving the quality and accuracy of radiology report generation.",
+    "raw": "NAME: Fine-Grained Interest Matching\nWHY: Fine-Grained Interest Matching can enhance the alignment between visual and textual features by identifying and focusing on specific, relevant regions in medical images and corresponding text segments, improving the quality and accuracy of radiology report generation."
+  },
+  {
+    "qid": 126,
+    "condition": "recombine_relevant",
+    "name": "Self-Supervised Cross-Modal Alignment",
+    "why": "Combining self-supervised learning with cross-modal alignment can automatically discover and leverage latent correspondences between medical images and text, improving the accuracy and quality of radiology report generation without requiring explicit annotations.",
+    "raw": "NAME: Self-Supervised Cross-Modal Alignment\nWHY: Combining self-supervised learning with cross-modal alignment can automatically discover and leverage latent correspondences between medical images and text, improving the accuracy and quality of radiology report generation without requiring explicit annotations."
+  },
+  {
+    "qid": 127,
+    "condition": "recombine_relevant",
+    "name": "Isotropic Variational Autoencoder",
+    "why": "Combining isotropic properties with the variational autoencoder framework ensures more efficient and uniform utilization of the representation space, addressing the sub-optimal utilization issue while injecting desired geometric properties.",
+    "raw": "NAME: Isotropic Variational Autoencoder\nWHY: Combining isotropic properties with the variational autoencoder framework ensures more efficient and uniform utilization of the representation space, addressing the sub-optimal utilization issue while injecting desired geometric properties."
+  },
+  {
+    "qid": 128,
+    "condition": "recombine_relevant",
+    "name": "Biomedical Event Extraction System",
+    "why": "Combining it with advanced natural language processing techniques can enhance the precision and recall of event structures extraction from biomedical texts.",
+    "raw": "NAME: Biomedical Event Extraction System\nWHY: Combining it with advanced natural language processing techniques can enhance the precision and recall of event structures extraction from biomedical texts."
+  },
+  {
+    "qid": 129,
+    "condition": "recombine_relevant",
+    "name": "Positional Encoding",
+    "why": "Positional Encoding allows the model to retain and utilize word order information even when text is shuffled, by adding a unique positional signal to each token.",
+    "raw": "NAME: Positional Encoding\nWHY: Positional Encoding allows the model to retain and utilize word order information even when text is shuffled, by adding a unique positional signal to each token."
+  },
+  {
+    "qid": 130,
+    "condition": "recombine_relevant",
+    "name": "Open-Source NLP Toolkit",
+    "why": "Combining an open-source NLP toolkit with the task of summarizing and promoting NLP preprints on Twitter leverages existing robust text processing capabilities to automate and enhance the quality of these summaries, making them more accessible and engaging.",
+    "raw": "NAME: Open-Source NLP Toolkit\nWHY: Combining an open-source NLP toolkit with the task of summarizing and promoting NLP preprints on Twitter leverages existing robust text processing capabilities to automate and enhance the quality of these summaries, making them more accessible and engaging."
+  },
+  {
+    "qid": 131,
+    "condition": "recombine_relevant",
+    "name": "Cross-linguistic resources",
+    "why": "Combining cross-linguistic resources addresses methodological limitations by leveraging diverse linguistic data to improve the robustness and generalizability of the linguistic property in question.",
+    "raw": "NAME: Cross-linguistic resources\nWHY: Combining cross-linguistic resources addresses methodological limitations by leveraging diverse linguistic data to improve the robustness and generalizability of the linguistic property in question."
+  },
+  {
+    "qid": 132,
+    "condition": "recombine_relevant",
+    "name": "Contextualized Embedding Models",
+    "why": "Combining contextualized embedding models with named entity recognition tasks can improve the identification of ambiguous names in noisy and colloquial text by capturing semantic and syntactic information effectively.",
+    "raw": "NAME: Contextualized Embedding Models\nWHY: Combining contextualized embedding models with named entity recognition tasks can improve the identification of ambiguous names in noisy and colloquial text by capturing semantic and syntactic information effectively."
+  },
+  {
+    "qid": 133,
+    "condition": "recombine_relevant",
+    "name": "Transferable Dialogue State Generator (TRADE)",
+    "why": "Combining TRADE with a chit-chat model enables the system to maintain context and state across both casual and task-oriented interactions, enhancing natural and coherent dialogue flow.",
+    "raw": "NAME: Transferable Dialogue State Generator (TRADE)\nWHY: Combining TRADE with a chit-chat model enables the system to maintain context and state across both casual and task-oriented interactions, enhancing natural and coherent dialogue flow."
+  },
+  {
+    "qid": 134,
+    "condition": "recombine_relevant",
+    "name": "Multi-Domain Task-Oriented Dialogues",
+    "why": "Combining this with a sequential dialogue encoder network can enable a unified system that captures both the task-oriented and chit-chat aspects, improving natural interaction.",
+    "raw": "NAME: Multi-Domain Task-Oriented Dialogues\nWHY: Combining this with a sequential dialogue encoder network can enable a unified system that captures both the task-oriented and chit-chat aspects, improving natural interaction."
+  },
+  {
+    "qid": 135,
+    "condition": "recombine_relevant",
+    "name": "Mixture-of-Experts Formulation",
+    "why": "By using a mixture-of-experts formulation, we can maintain diverse hidden representations while sharing a common set of parameters, thus reducing memory and inference costs without sacrificing the benefits of ensemble diversity.",
+    "raw": "NAME: Mixture-of-Experts Formulation\nWHY: By using a mixture-of-experts formulation, we can maintain diverse hidden representations while sharing a common set of parameters, thus reducing memory and inference costs without sacrificing the benefits of ensemble diversity."
+  },
+  {
+    "qid": 136,
+    "condition": "recombine_relevant",
+    "name": "Personality-Infused Language Models",
+    "why": "By integrating personality traits into the language model, it can generate responses that are tailored to the individual's personality, thus creating more realistic and engaging conversations.",
+    "raw": "NAME: Personality-Infused Language Models\nWHY: By integrating personality traits into the language model, it can generate responses that are tailored to the individual's personality, thus creating more realistic and engaging conversations."
+  },
+  {
+    "qid": 137,
+    "condition": "recombine_relevant",
+    "name": "Adversarial Task Design",
+    "why": "Introducing adversarially designed tasks challenges pretrained language models to improve their natural language understanding by focusing on subtleties and complexities that current benchmarks overlook.",
+    "raw": "NAME: Adversarial Task Design\nWHY: Introducing adversarially designed tasks challenges pretrained language models to improve their natural language understanding by focusing on subtleties and complexities that current benchmarks overlook."
+  },
+  {
+    "qid": 138,
+    "condition": "recombine_relevant",
+    "name": "Elastic Weight Consolidation",
+    "why": "Elastic Weight Consolidation (EWC) can prevent catastrophic forgetting by selectively protecting important parameters for previously learned tasks while allowing the model to learn new ones, thus improving dialog state tracking over time.",
+    "raw": "NAME: Elastic Weight Consolidation\nWHY: Elastic Weight Consolidation (EWC) can prevent catastrophic forgetting by selectively protecting important parameters for previously learned tasks while allowing the model to learn new ones, thus improving dialog state tracking over time."
+  },
+  {
+    "qid": 139,
+    "condition": "recombine_relevant",
+    "name": "Smoothed Representation from Pre-trained Masked LM",
+    "why": "Combining the smoothed representation from a pre-trained masked language model with the one-hot token representation enriches the input with more contextual and probabilistic information, enhancing the performance of text classification tasks.",
+    "raw": "NAME: Smoothed Representation from Pre-trained Masked LM\nWHY: Combining the smoothed representation from a pre-trained masked language model with the one-hot token representation enriches the input with more contextual and probabilistic information, enhancing the performance of text classification tasks."
+  },
+  {
+    "qid": 140,
+    "condition": "recombine_relevant",
+    "name": "Multi-Task Learning Framework",
+    "why": "Combining it with existing NER systems allows the model to leverage shared features across different biomedical tasks, enhancing the recognition accuracy and robustness.",
+    "raw": "NAME: Multi-Task Learning Framework\nWHY: Combining it with existing NER systems allows the model to leverage shared features across different biomedical tasks, enhancing the recognition accuracy and robustness."
+  },
+  {
+    "qid": 141,
+    "condition": "recombine_relevant",
+    "name": "Contextualized Embedding with Diverse Beam Search",
+    "why": "Combining contextualized embeddings with diverse beam search mitigates exposure bias and repetitive outputs, ensuring more accurate and varied AMR-to-text generation.",
+    "raw": "NAME: Contextualized Embedding with Diverse Beam Search\nWHY: Combining contextualized embeddings with diverse beam search mitigates exposure bias and repetitive outputs, ensuring more accurate and varied AMR-to-text generation."
+  },
+  {
+    "qid": 142,
+    "condition": "recombine_relevant",
+    "name": "Extractive Multi-Document Summarization",
+    "why": "Combining it with a relevant article search engine ensures that journalists receive concise, contextually rich summaries from multiple sources, improving the relevance and depth of their content.",
+    "raw": "NAME: Extractive Multi-Document Summarization\nWHY: Combining it with a relevant article search engine ensures that journalists receive concise, contextually rich summaries from multiple sources, improving the relevance and depth of their content."
+  },
+  {
+    "qid": 143,
+    "condition": "recombine_relevant",
+    "name": "Cost-Sensitive Learning",
+    "why": "By assigning higher misclassification costs to the minority class (offensive content), cost-sensitive learning helps address the class imbalance issue, improving the detection of rare but harmful content in social media texts.",
+    "raw": "NAME: Cost-Sensitive Learning\nWHY: By assigning higher misclassification costs to the minority class (offensive content), cost-sensitive learning helps address the class imbalance issue, improving the detection of rare but harmful content in social media texts."
+  },
+  {
+    "qid": 144,
+    "condition": "recombine_relevant",
+    "name": "Predicate-Argument Structure Analysis (PASA)",
+    "why": "Combining PASA with manual annotation of tense and aspect can accelerate the process of data collection and analysis for Nepal Bhasa complement clauses by providing a structured framework for identifying and annotating the relationships between predicates and their arguments.",
+    "raw": "NAME: Predicate-Argument Structure Analysis (PASA)\nWHY: Combining PASA with manual annotation of tense and aspect can accelerate the process of data collection and analysis for Nepal Bhasa complement clauses by providing a structured framework for identifying and annotating the relationships between predicates and their arguments."
+  },
+  {
+    "qid": 145,
+    "condition": "recombine_relevant",
+    "name": "Finite-state morphological analyser",
+    "why": "Combining it with an annotation system automates the initial segmentation and feature labeling, reducing the time and linguistic expertise required while increasing consistency.",
+    "raw": "NAME: Finite-state morphological analyser\nWHY: Combining it with an annotation system automates the initial segmentation and feature labeling, reducing the time and linguistic expertise required while increasing consistency."
+  },
+  {
+    "qid": 146,
+    "condition": "recombine_relevant",
+    "name": "Tone-based and Tune-based Approach",
+    "why": "Combining this approach allows for precise control over the lyric format at the word level, ensuring that generated Chinese lyrics match the melody and rhyme requirements, while also addressing the format constraints and open-ended inspiration inputs.",
+    "raw": "NAME: Tone-based and Tune-based Approach\nWHY: Combining this approach allows for precise control over the lyric format at the word level, ensuring that generated Chinese lyrics match the melody and rhyme requirements, while also addressing the format constraints and open-ended inspiration inputs."
+  },
+  {
+    "qid": 147,
+    "condition": "recombine_relevant",
+    "name": "Entity Centric Expansion (ENTICE)",
+    "why": "Combining ENTICE with vaccine side-effect detection enhances the model's ability to recognize and normalize rare symptoms by leveraging contextually similar entities, effectively addressing the long-tail distribution challenge.",
+    "raw": "NAME: Entity Centric Expansion (ENTICE)\nWHY: Combining ENTICE with vaccine side-effect detection enhances the model's ability to recognize and normalize rare symptoms by leveraging contextually similar entities, effectively addressing the long-tail distribution challenge."
+  },
+  {
+    "qid": 148,
+    "condition": "recombine_relevant",
+    "name": "Community-Driven Corpus Development",
+    "why": "This approach involves local speakers in the creation and validation of language resources, ensuring relevance and accuracy while empowering the community.",
+    "raw": "NAME: Community-Driven Corpus Development\nWHY: This approach involves local speakers in the creation and validation of language resources, ensuring relevance and accuracy while empowering the community."
+  },
+  {
+    "qid": 149,
+    "condition": "recombine_relevant",
+    "name": "Sentence-BERT (SBERT)",
+    "why": "Combining SBERT with a paraphrase database (PPDB) enhances the model's ability to capture semantic similarities, improving paraphrase identification while maintaining computational efficiency.",
+    "raw": "NAME: Sentence-BERT (SBERT)\nWHY: Combining SBERT with a paraphrase database (PPDB) enhances the model's ability to capture semantic similarities, improving paraphrase identification while maintaining computational efficiency."
+  },
+  {
+    "qid": 150,
+    "condition": "recombine_relevant",
+    "name": "Large-scale Pretrained Language Models",
+    "why": "Combining large-scale pretrained language models with well-calibrated neural models can significantly improve the performance and reliability of NLU tasks by leveraging the rich contextual representations and fine-tuning them for specific applications.",
+    "raw": "NAME: Large-scale Pretrained Language Models\nWHY: Combining large-scale pretrained language models with well-calibrated neural models can significantly improve the performance and reliability of NLU tasks by leveraging the rich contextual representations and fine-tuning them for specific applications."
+  },
+  {
+    "qid": 151,
+    "condition": "recombine_relevant",
+    "name": "Counterfactual Augmentation Module",
+    "why": "Integrating a counterfactual augmentation module into the TAGOP framework enhances its ability to generate and reason about hypothetical scenarios, thereby improving performance on hypothetical questions.",
+    "raw": "NAME: Counterfactual Augmentation Module\nWHY: Integrating a counterfactual augmentation module into the TAGOP framework enhances its ability to generate and reason about hypothetical scenarios, thereby improving performance on hypothetical questions."
+  },
+  {
+    "qid": 152,
+    "condition": "recombine_relevant",
+    "name": "Generating Natural Language Adversarial Examples",
+    "why": "Combining this method with pre-trained language models can create more realistic and diverse adversarial samples, enhancing the robustness of the models by exposing them to a wider range of natural perturbations.",
+    "raw": "NAME: Generating Natural Language Adversarial Examples\nWHY: Combining this method with pre-trained language models can create more realistic and diverse adversarial samples, enhancing the robustness of the models by exposing them to a wider range of natural perturbations."
+  },
+  {
+    "qid": 153,
+    "condition": "recombine_relevant",
+    "name": "Multi-Modal Fusion Network",
+    "why": "Combining it integrates visual and phonological features to enhance the detection and correction of misspelled characters, addressing the limitations of context-only methods.",
+    "raw": "NAME: Multi-Modal Fusion Network\nWHY: Combining it integrates visual and phonological features to enhance the detection and correction of misspelled characters, addressing the limitations of context-only methods."
+  },
+  {
+    "qid": 154,
+    "condition": "recombine_relevant",
+    "name": "Aligned Multimodal and Multilingual Corpus",
+    "why": "Combining it with existing multimodal vision and language models ensures that the system can learn from and align with multiple languages, addressing the issue of latent multilingual multimodal misalignment.",
+    "raw": "NAME: Aligned Multimodal and Multilingual Corpus\nWHY: Combining it with existing multimodal vision and language models ensures that the system can learn from and align with multiple languages, addressing the issue of latent multilingual multimodal misalignment."
+  },
+  {
+    "qid": 155,
+    "condition": "recombine_relevant",
+    "name": "Context-Aware Word Embeddings",
+    "why": "Integrating context-aware word embeddings into NLU models enhances their sensitivity to word order, thereby improving their performance on tasks where word order is critical.",
+    "raw": "NAME: Context-Aware Word Embeddings\nWHY: Integrating context-aware word embeddings into NLU models enhances their sensitivity to word order, thereby improving their performance on tasks where word order is critical."
+  },
+  {
+    "qid": 156,
+    "condition": "recombine_relevant",
+    "name": "Sentence-Level Polarity Classification",
+    "why": "Combining it allows for precise identification and manipulation of sentiment at the sentence level, facilitating effective positive reframing while preserving the original meaning.",
+    "raw": "NAME: Sentence-Level Polarity Classification\nWHY: Combining it allows for precise identification and manipulation of sentiment at the sentence level, facilitating effective positive reframing while preserving the original meaning."
+  },
+  {
+    "qid": 157,
+    "condition": "recombine_relevant",
+    "name": "Paraphrase Augmented Response Generation (PARG)",
+    "why": "Combining PARG enables the model to generate multiple variations of responses for the same structured meaning representation, improving few-shot generalization and pseudo-response selection for novel MRs.",
+    "raw": "NAME: Paraphrase Augmented Response Generation (PARG)\nWHY: Combining PARG enables the model to generate multiple variations of responses for the same structured meaning representation, improving few-shot generalization and pseudo-response selection for novel MRs."
+  },
+  {
+    "qid": 158,
+    "condition": "recombine_relevant",
+    "name": "Multi-modal Grounded Language Learning",
+    "why": "Combining it with a sentence-plan-ranker (SPR) can enhance the model's ability to understand and sequence multimodal procedural instructions by grounding the language in visual context and leveraging temporal common sense.",
+    "raw": "NAME: Multi-modal Grounded Language Learning\nWHY: Combining it with a sentence-plan-ranker (SPR) can enhance the model's ability to understand and sequence multimodal procedural instructions by grounding the language in visual context and leveraging temporal common sense."
+  },
+  {
+    "qid": 159,
+    "condition": "recombine_relevant",
+    "name": "Mutual K-Nearest Neighbor Graphs",
+    "why": "Combining mutual K-nearest neighbor graphs with interpolation-based regularization methods enhances the similarity measures by ensuring that the generated virtual samples are more representative of the underlying data distribution, leading to improved model generalization.",
+    "raw": "NAME: Mutual K-Nearest Neighbor Graphs\nWHY: Combining mutual K-nearest neighbor graphs with interpolation-based regularization methods enhances the similarity measures by ensuring that the generated virtual samples are more representative of the underlying data distribution, leading to improved model generalization."
+  }
+]

@@ -1,0 +1,4 @@
+condition,fidelity_specter,fidelity_mpnet,novelty_ctx,novelty_kb,echo_rate,j_novelty,j_feasibility,j_relevance
+direct,0.786,0.264,0.282,0.041,0.0,5.97,7.81,8.28
+recombine_relevant,0.78,0.237,0.216,0.023,0.156,5.89,7.57,8.12
+recombine_structured,0.775,0.247,0.257,0.066,0.0,6.62,6.96,8.32
